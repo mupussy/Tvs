@@ -425,114 +425,6 @@
     <display-name>ESPN+ 6 [1080p]</display-name>
     <icon src="https://m.media-amazon.com/images/I/41lChb5Q+KL.png" />
   </channel>
-  <programme start="20261128104000 +0000" stop="20261128104200 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Sommaire Premier League</title>
-    <desc>12e journéeSommaire Premier League.</desc>
-  </programme>
-  <programme start="20261128104200 +0000" stop="20261128122400 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Nottingham Forest / Chelsea</title>
-    <desc>Football. Premier League. 12e journéeNottingham Forest / Chelsea.</desc>
-  </programme>
-  <programme start="20261128122400 +0000" stop="20261128142700 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Sommaire Premier League</title>
-    <desc>12e journéeSommaire Premier League.</desc>
-  </programme>
-  <programme start="20261128142700 +0000" stop="20261128145500 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Match of ze Day</title>
-    <desc>Match of ze Day.</desc>
-  </programme>
-  <programme start="20261128145500 +0000" stop="20261128170200 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Manchester United / Brentford</title>
-    <desc>Football. Premier League. 12e journéeManchester United / Brentford.</desc>
-  </programme>
-  <programme start="20261128170200 +0000" stop="20261128172500 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Match of ze Day</title>
-    <desc>Match of ze Day.</desc>
-  </programme>
-  <programme start="20261128172500 +0000" stop="20261128193000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Ipswich / Aston Villa</title>
-    <desc>Football. Premier League. 12e journéeIpswich / Aston Villa.</desc>
-  </programme>
-  <programme start="20261128193000 +0000" stop="20261128193100 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Sommaire Premier League</title>
-    <desc>12e journéeSommaire Premier League.</desc>
-  </programme>
-  <programme start="20261128193100 +0000" stop="20261128211300 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Manchester United / Brentford</title>
-    <desc>Football. Premier League. 12e journéeManchester United / Brentford.</desc>
-  </programme>
-  <programme start="20261128211300 +0000" stop="20261128211500 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Sommaire Premier League</title>
-    <desc>12e journéeSommaire Premier League.</desc>
-  </programme>
-  <programme start="20261128211500 +0000" stop="20261128225700 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Leeds / Coventry</title>
-    <desc>Football. Premier League. 12e journéeLeeds / Coventry.</desc>
-  </programme>
-  <programme start="20261128225700 +0000" stop="20261128225800 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Sommaire Premier League</title>
-    <desc>12e journéeSommaire Premier League.</desc>
-  </programme>
-  <programme start="20261128225800 +0000" stop="20261128230000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Ipswich / Aston Villa</title>
-    <desc>Football. Premier League. 12e journéeIpswich / Aston Villa.</desc>
-  </programme>
-  <programme start="20261129000000 +0000" stop="20261129050000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261129010800 +0000" stop="20261129014800 +0000" channel="CanalPlusSport.fr">
-    <title>24h de Boulleau</title>
-    <sub-title>Laure Au Maroc</sub-title>
-    <desc>Tout au long de l'année, Laure Boulleau, consultante du Canal Football Club, se rend dans les clubs de l'Hexagone pour découvrir, de l'intérieur, ces lieux d'ordinaire préservés des caméras. On y découvre des atmosphères, des joueurs, des dirigeants, mais aussi et surtout des personnes de l'ombre, toujours passionnées, qui font aussi la vie des clubs.</desc>
-  </programme>
-  <programme start="20261129014800 +0000" stop="20261129022300 +0000" channel="CanalPlusSport.fr">
-    <title>Baby foot, neuf mois dans la vie d'Amel Majri</title>
-    <sub-title>Doc. Sport</sub-title>
-    <desc>Amel Majri est devenue la première joueuse de l'Equipe de France de football à devenir maman durant sa carrière. Un bouleversement dans sa vie, mais aussi dans le football féminin qui ne compte pas beaucoup d'exemple de ce type. Comment son club de l'Olympique Lyonnais l'a-t-il accompagnée dans ce changement ? Comment envisager un retour au plus haut niveau ? Jessica Houara, ancienne coéquipière d'Amel Majri, a suivi la footballeuse durant ces premiers mois de maman. Elle est également allée à la rencontre d'autres joueuses devenues mères durant leur carrière.</desc>
-  </programme>
-  <programme start="20261129022300 +0000" stop="20261129063100 +0000" channel="CanalPlusSport.fr">
-    <title>Fin des programmes</title>
-    <sub-title>Divers</sub-title>
-    <desc>Fermeture de l'antenne à la fin des diffusions de la journée.</desc>
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129080000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261129063100 +0000" stop="20261129064300 +0000" channel="CanalPlusSport.fr">
-    <title>La compile Zapsport 360</title>
-    <desc>A découvrir, une compilation d'images marquantes et spectaculaires extraites d'événements sportifs concoctée par des spécialistes du groupe Canal+.</desc>
-  </programme>
-  <programme start="20261129064300 +0000" stop="20261129082700 +0000" channel="CanalPlusSport.fr">
-    <title>La Rochelle / Perpignan</title>
-    <sub-title>Top 14 10e Journée</sub-title>
-    <desc>Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.</desc>
-  </programme>
-  <programme start="20261129080000 +0000" stop="20261129125500 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261129082700 +0000" stop="20261129100000 +0000" channel="CanalPlusSport.fr">
-    <title>1er jour</title>
-    <sub-title>Grand Prix D'abu Dhabi</sub-title>
-    <desc>C'est l'heure de la grande finale de la saison du Sail Grand Prix à Abu Dhabi, ultime rendez-vous de l'année, où sera attribué le titre 2026. Championne en titre, la Grande-Bretagne tentera de conserver sa couronne, mais devra faire face à une équipe australienne particulièrement compétitive tout au long de l'année, mais aussi l'Espagne ou la Nouvelle-Zélande. La France, emmenée par Quentin Delapierre, tentera de jouer sa carte au milieu des favoris.</desc>
-  </programme>
-  <programme start="20261129100000 +0000" stop="20261129113000 +0000" channel="CanalPlusSport.fr">
-    <title>2e jour</title>
-    <sub-title>Grand Prix D'abu Dhabi</sub-title>
-    <desc>Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat.</desc>
-  </programme>
-  <programme start="20261129113000 +0000" stop="20261129115000 +0000" channel="CanalPlusSport.fr">
-    <title>Fractionné F1</title>
-    <sub-title>Emission Du 06 Nov. 2026</sub-title>
-    <desc>A la découverte des anecdotes surprenantes et des belles histoires liées au monde de la F1, chez les pilotes et chez les écuries, à travers le temps.</desc>
-  </programme>
-  <programme start="20261129115000 +0000" stop="20261129130100 +0000" channel="CanalPlusSport.fr">
-    <title>Feature Race</title>
-    <sub-title>Grand Prix Du Qatar</sub-title>
-    <desc>Le Grand Prix du Qatar est une des manches du championnat du monde de Formule 2 et se dispute aux alentours de Doha sur le circuit de Losail.</desc>
-  </programme>
   <programme start="20261129125500 +0000" stop="20261129125700 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
     <desc>12e journéeSommaire Premier League.</desc>
@@ -541,11 +433,6 @@
     <title>Nottingham Forest / Chelsea</title>
     <desc>Football. Premier League. 12e journéeNottingham Forest / Chelsea.</desc>
   </programme>
-  <programme start="20261129130100 +0000" stop="20261129144400 +0000" channel="CanalPlusSport.fr">
-    <title>Bayonne / Castres</title>
-    <sub-title>Top 14 10e Journée</sub-title>
-    <desc>Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.</desc>
-  </programme>
   <programme start="20261129143900 +0000" stop="20261129144000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
     <desc>12e journéeSommaire Premier League.</desc>
@@ -553,11 +440,6 @@
   <programme start="20261129144000 +0000" stop="20261129145500 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Match of ze Day</title>
     <desc>Match of ze Day.</desc>
-  </programme>
-  <programme start="20261129144400 +0000" stop="20261129162600 +0000" channel="CanalPlusSport.fr">
-    <title>Racing 92 / Pau</title>
-    <sub-title>Top 14 10e Journée</sub-title>
-    <desc>Meilleure attaque du championnat, Pau ne vient pas en touriste sur le terrain du Racing 92, et entend bien ramener des points précieux de ce déplacement. A l'issue de la 9e journée, la Section Paloise pointait ainsi au deuxième rang à un petit point du leader toulousain. En face, le Racing 92 a connu un début de saison plus compliqué, et occupait le 11e rang, à la limite de la zone rouge.</desc>
   </programme>
   <programme start="20261129145500 +0000" stop="20261129170200 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Manchester United / Brentford</title>
@@ -597,11 +479,6 @@ Suivez les plus belles affiches de la Bundesliga, le championnat de football all
     <icon src="https://iptv-epg.org/images/dnQTGRYhFrO7kanJM55hMhzK8o_uCXOBbvBbMtdlTByLSQeDqt7AMsWd5v3jWiO-_Vor6t5QXhWV-2WZWTZI7-aVQTjeDWFikAWIdCCNq7bW3tQsQmsV" />
     <title lang="fr">Football : Bundesliga</title>
     <live />
-  </programme>
-  <programme start="20261129162600 +0000" stop="20261129173500 +0000" channel="CanalPlusSport.fr">
-    <title>Cesta Punta : Open international</title>
-    <sub-title>Cesta Punta</sub-title>
-    <desc>La troisième édition de l'Open International se déroulait du 19 au 28 octobre à l'Euskal Jaï de Biarritz, et réunissait les meilleurs joueurs de Cesta Punta.</desc>
   </programme>
   <programme start="20261129163000 +0000" stop="20261129183000 +0000" channel="SkySportBundesliga2.de">
     <category lang="de">Sport</category>
@@ -650,11 +527,6 @@ Previa Liga Española. 1ª División.</desc>
   <programme start="20261129172500 +0000" stop="20261129193000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Ipswich / Aston Villa</title>
     <desc>Football. Premier League. 12e journéeIpswich / Aston Villa.</desc>
-  </programme>
-  <programme start="20261129173500 +0000" stop="20261129190500 +0000" channel="CanalPlusSport.fr">
-    <title>2e jour</title>
-    <sub-title>Grand Prix D'abu Dhabi</sub-title>
-    <desc>Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat.</desc>
   </programme>
   <programme start="20261129174000 +0000" stop="20261129181000 +0000" channel="WillowSports.us">
     <category lang="en">Cricket</category>
@@ -853,11 +725,6 @@ Highlights of all the action from international cricket tournaments, where teams
     <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
   </programme>
-  <programme start="20261129190500 +0000" stop="20261129200000 +0000" channel="CanalPlusSport.fr">
-    <title>La grille</title>
-    <sub-title>Emission Du 29 Nov. 2026</sub-title>
-    <desc>Près d'une heure avant le départ, les journalistes de la chaîne sont en place pour faire vivre de l'intérieur l'arrivée sur la grille des pilotes et de leurs monoplaces, avec interviews, analyses techniques, sujets mag et portraits.</desc>
-  </programme>
   <programme start="20261129193000 +0000" stop="20261129193100 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
     <desc>12e journéeSommaire Premier League.</desc>
@@ -922,11 +789,6 @@ Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz vo
   <programme start="20261129200000 +0000" stop="20261129230000 +0000" channel="CANAL+ Sport 8 HD.sk">
     <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
     <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129200000 +0000" stop="20261129214600 +0000" channel="CanalPlusSport.fr">
-    <title>La course</title>
-    <sub-title>Grand Prix Du Qatar</sub-title>
-    <desc>Place à l'avant-dernier Grand Prix de la saison sur le circuit de Losail, au Qatar, et une bataille toujours indécise pour la deuxième place du championnat derrière le champion Kimi Antonelli (Mercedes).</desc>
   </programme>
   <programme start="20261129200000 +0000" stop="20261129212600 +0000" channel="Ligue1+.fr">
     <category lang="en">Magazine sportif</category>
@@ -1108,16 +970,6 @@ Terminado el Mundial de España 82, aterrizó en la provincia más sureña de la
     <title>WTA 500 Brisbane: 1. semifinále</title>
     <desc>WTA 500 Brisbane: 1. semifinále</desc>
   </programme>
-  <programme start="20261129214600 +0000" stop="20261129215700 +0000" channel="CanalPlusSport.fr">
-    <title>Le podium</title>
-    <sub-title>Emission Du 29 Nov. 2026</sub-title>
-    <desc>Les hymnes, la remise des trophées aux pilotes ayant terminé aux trois premières places, le traditionnel champagne qui coule à flots : toute la cérémonie du podium du Grand Prix de Formule 1 du jour à suivre avec les équipes de Canal+ !</desc>
-  </programme>
-  <programme start="20261129215700 +0000" stop="20261129222700 +0000" channel="CanalPlusSport.fr">
-    <title>Formula One, le mag</title>
-    <sub-title>Emission Du 08 Nov. 2026</sub-title>
-    <desc>"Formula One, le mag" présente les actualités de la Formule 1. Derniers résultats, prochaines courses, interviews des pilotes, analyses des résultats avec l'équipe des experts de la chaîne, tout est à découvrir dans "Formula One, le mag".</desc>
-  </programme>
   <programme start="20261129220000 +0000" stop="20261129231500 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
     <category lang="es">Sports</category>
@@ -1172,11 +1024,6 @@ Highlights of all the action from international cricket tournaments, where teams
   <programme start="20261129220000 +0000" stop="20261130020000 +0000" channel="blueSport5Live.ch">
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 5 Live</title>
-  </programme>
-  <programme start="20261129222700 +0000" stop="20261130002700 +0000" channel="CanalPlusSport.fr">
-    <title>ASM Clermont / Toulon</title>
-    <sub-title>Top 14 10e Journée</sub-title>
-    <desc>Pour clôturer cette 10e journée, Clermont reçoit Toulon. Malheureusement, le début de saison des Clermontois est loin de leurs attentes initiales.</desc>
   </programme>
   <programme start="20261129223000 +0000" stop="20261130050000 +0000" channel="SkySportBundesliga2.de">
     <date>2005</date>
@@ -9291,6 +9138,10 @@ Jorge Valdano visita al jugador del Real Madrid, Dani Ceballos.  El andaluz habl
     <icon src="https://iptv-epg.org/images/mqKgtTPx48UevUU0oUw1JLvZcNDbpOuwIsVDglNg0g7JKZScivSVIYtl5gGBQyMzrFYrsnmuidjUe5f0vmACHrBOucnd2ruiozgC80O79_qxiccCQy1sN3f0ns0-uMGEJEz_PQ1c" />
     <title lang="es">Universo Valdano</title>
   </programme>
+  <programme start="20261130234200 +0000" stop="20261201012600 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Fulham / Bournemouth</title>
+    <desc>Football. Premier League. 12e journéeFulham / Bournemouth.</desc>
+  </programme>
   <programme start="20261130234500 +0000" stop="20261130235600 +0000" channel="CanalPlusSport.fr">
     <title>Le podium</title>
     <sub-title>Emission Du 29 Nov. 2026</sub-title>
@@ -9329,10 +9180,6 @@ Vanuit het Etihad Stadium in Manchester, Engeland.</desc>
     <title>Formula One, le mag</title>
     <sub-title>Emission Du 08 Nov. 2026</sub-title>
     <desc>"Formula One, le mag" présente les actualités de la Formule 1. Derniers résultats, prochaines courses, interviews des pilotes, analyses des résultats avec l'équipe des experts de la chaîne, tout est à découvrir dans "Formula One, le mag".</desc>
-  </programme>
-  <programme start="20261201000000 +0000" stop="20261201050000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261201000000 +0000" stop="20261201010000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -9771,6 +9618,10 @@ Highlights of all the action from international cricket tournaments, where teams
 Featuring all the action and highlights from Formula 1 racing.</desc>
     <icon src="https://iptv-epg.org/images/_Xn6yt0GwLb6kmvK5okpsvTbkNKfEd-A5S-bCZZLWk5LyEs1pUdarRtPgg2Esi403pNMrmKp-wyPWa3aie_1Vf_VBFIniNzEAMPZ5B7fRiUfRshHoYbp8wvqXaP-Gi_U611PeCOfxfdz_2myQpCjqq8yV_AHCKzoEsNtJdPeVXbgBwdT84Fn6HDb1izdL9aeYb7vnk8YEhTdmMLCWozKl_PI_S6l3St2GcfLqN2pP2UKwm7cwiaB_gMagKjqBRU_ccigLInJxFW_v4bjPetfugKrNf0AqC3n0DDcavCm790Y41Hf6lTZRU5Cn539DTgTC_hCdIUQ" />
     <title lang="en">Formula 1</title>
+  </programme>
+  <programme start="20261201012600 +0000" stop="20261201030800 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sunderland / Tottenham</title>
+    <desc>Football. Premier League. 12e journéeSunderland / Tottenham.</desc>
   </programme>
   <programme start="20261201013000 +0000" stop="20261201020000 +0000" channel="MUTV.uk">
     <category lang="en">Sports</category>
@@ -10280,6 +10131,10 @@ Highlights of all the action from international cricket tournaments, where teams
     <desc lang="cs">Záznam 14. kola německé Opel Handball-Bundesligy.</desc>
     <title lang="cs">SC Magdeburg - ThSV Eisenach</title>
   </programme>
+  <programme start="20261201030800 +0000" stop="20261201080000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
   <programme start="20261201031500 +0000" stop="20261201041500 +0000" channel="CANAL+ Sport 2 HD.sk">
     <title>WTA 500 Stuttgart: Alexandrova - Nosková, 2. kolo</title>
     <desc>WTA 500 Stuttgart: Alexandrova - Nosková, 2. kolo</desc>
@@ -10746,10 +10601,6 @@ Set in the Bavarian Alps, Ruhpolding has hosted epic biathlon races. We revisit 
   <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="CANAL+ Sport 8 HD.sk">
     <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
     <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261201050000 +0000" stop="20261201060000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -13554,6 +13405,11 @@ Action from the UCI Cyclo-cross World Cup in Tabor, Czechia, as the world's lead
     <icon src="https://iptv-epg.org/images/0oxTaoO3362cdmx5zUcatOKifCPXeo1dgAI2ZVG7ktUkQCMJ28z-LUtl6CGtY-e7VhvBmZX9g1l0nopEwmmIjKSjUIQR3UfFbT0cKV8ELl_zUQsBbsxym9_pXpZI6FvSGPe_SAcDU51qdSkIs-oYLBrm7eAcI4UWuHR-rxSMMP2OVuzlFdCBtLg4UGBFZXw4m7iSV_I-4rvkdQhx_1rnlJXu8BKzU-1IiZ-5pdYImdz6CddFbE9l1p5soE-SLDZkO4kegKVebRwaRwGF48fHglB7u7ooNUHEGZxGx9rdTPoO3SGZV2Onw60VhGc0kjRgWO8AtYOV" />
     <title lang="en">UCI Cyclo-Cross World Cup</title>
   </programme>
+  <programme start="20261201122400 +0000" stop="20261201142600 +0000" channel="CanalPlusSport.fr">
+    <title>Les meilleurs moments</title>
+    <sub-title>Rugby's Greatest Rivalry</sub-title>
+    <desc>La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme "la plus grande rivalité du rugby", est une tournée internationale programmée pour la première fois en 2026. L'événement se déroulera en Afrique du Sud durant les mois d'août et septembre 2026. Les All Blacks y disputeront un total de huit rencontres : quatre matchs face aux franchises sud-africaines des Stormers, Sharks, Bulls et Lions, ainsi que quatre tests-matchs contre les Springboks.</desc>
+  </programme>
   <programme start="20261201122700 +0000" stop="20261201123900 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
     <category lang="es">Sports</category>
@@ -14088,6 +13944,11 @@ Action from the DP World ILT20 showdown between Gulf Giants and Sharjah Warriorz
     <title lang="en">International League T20 Cricket</title>
     <live />
   </programme>
+  <programme start="20261201142600 +0000" stop="20261201160800 +0000" channel="CanalPlusSport.fr">
+    <title>Colomiers / Nevers</title>
+    <sub-title>Pro D2 12e Journée</sub-title>
+    <desc>Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depuis 1924, le championnat de deuxième division a longtemps été amateur avant d'obtenir le statut professionnel en 2000 et comporte maintenant seize clubs qui se battent pour l'accession dans l'élite du rugby français.</desc>
+  </programme>
   <programme start="20261201143000 +0000" stop="20261201151500 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -14425,6 +14286,10 @@ West Brom play host to Bristol City at the Hawthorns in the Sky Bet Championship
     <icon src="https://iptv-epg.org/images/jWXw-uwKpG0pIR7alHBL7R8ezYvtGzSrE08DFMnAoXkJsacDC2SEflFuU-evASivFxLP5_vEBcmljsSqkH63dwBFTEYF0WePsXPEK32mgXzAIH0lDjeu" />
     <title lang="en">Yassine, un défi de taille</title>
   </programme>
+  <programme start="20261201160000 +0000" stop="20261201200000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
   <programme start="20261201160000 +0000" stop="20261201170000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -14555,6 +14420,11 @@ In the match that resulted in Serena Williams' 14-year boycott of Indian Wells, 
   <programme start="20261201160000 +0000" stop="20261201200000 +0000" channel="blueSport4Live.ch">
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 4 Live</title>
+  </programme>
+  <programme start="20261201160800 +0000" stop="20261201171800 +0000" channel="CanalPlusSport.fr">
+    <title>Feature Race</title>
+    <sub-title>Grand Prix Du Qatar</sub-title>
+    <desc>Le Grand Prix du Qatar est une des manches du championnat du monde de Formule 2 et se dispute aux alentours de Doha sur le circuit de Losail.</desc>
   </programme>
   <programme start="20261201161500 +0000" stop="20261201162000 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
@@ -14969,6 +14839,11 @@ Highlights from Wednesday's UEFA Champions League fixtures, including Man City v
     <episode-num>S26 E11</episode-num>
     <icon src="https://iptv-epg.org/images/ZZrGTPY4-45hFSlTAfjgy_-DCfLSLaMc-rXCd2g3hgWgIx-Zc60o_B7hzhnZJlXz4IHj4HckLM50ilZTSZ-eWgFcA2OE9QwAbG3zFmUGgefgTusJqTeDwoU1CR0LaUeQIyagYDD1WGBfapQ8FkQqlqdjH5HMrTeAZA9p-vESMWsmdxvFvGA1di0PuWg8Mskl38tDkE8Uxm95eOcrGX9Rrt1fH3naBATeUcdzVmX_7jyuJqe6YU5nFyB_F4uH2d1u4boRFCtQDac__YQeB_FMKXzhSHG2bjLMqnNqMgtzhud7jyvWH-wSUcYxMZF5aDJFMX4b1euT" />
     <title lang="en">UEFA Champions League Highlights Show</title>
+  </programme>
+  <programme start="20261201171800 +0000" stop="20261201190400 +0000" channel="CanalPlusSport.fr">
+    <title>La course</title>
+    <sub-title>Grand Prix Du Qatar</sub-title>
+    <desc>Place à l'avant-dernier Grand Prix de la saison sur le circuit de Losail, au Qatar, et une bataille toujours indécise pour la deuxième place du championnat derrière le champion Kimi Antonelli (Mercedes).</desc>
   </programme>
   <programme start="20261201172000 +0000" stop="20261201175000 +0000" channel="SkySportPremierLeague.de">
     <category lang="de">Sport</category>
@@ -15629,6 +15504,11 @@ Action from cricket matches around the world.</desc>
     <icon src="https://iptv-epg.org/images/gJStwgQ29iOJa0EbAiG_dfz2dxmhtN0-DWOzqc1XLjyV96HmokwkZwjkxWojf5SPW6Kc8EjenXv9b63NXOGmPlnjAit2VGCHR90aHQKrSTU" />
     <title lang="en">SIGN OFF</title>
   </programme>
+  <programme start="20261201190400 +0000" stop="20261201193500 +0000" channel="CanalPlusSport.fr">
+    <title>Formula One, le mag</title>
+    <sub-title>Emission Du 08 Nov. 2026</sub-title>
+    <desc>"Formula One, le mag" présente les actualités de la Formule 1. Derniers résultats, prochaines courses, interviews des pilotes, analyses des résultats avec l'équipe des experts de la chaîne, tout est à découvrir dans "Formula One, le mag".</desc>
+  </programme>
   <programme start="20261201191000 +0000" stop="20261201192000 +0000" channel="PremierSports1.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -15785,6 +15665,11 @@ Highlights of all the action from international cricket tournaments, where teams
     <previously-shown />
     <title lang="en">Cricket Highlights</title>
   </programme>
+  <programme start="20261201193500 +0000" stop="20261201200000 +0000" channel="CanalPlusSport.fr">
+    <title>Fractionné Rugby</title>
+    <sub-title>Emission Du 10 Nov. 2026</sub-title>
+    <desc>Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritables émotions sous leurs impressionnantes carapaces. Découvres des belles histoires liées au monde de l'ovalie dans ce magazine consacré à ce sport.</desc>
+  </programme>
   <programme start="20261201194000 +0000" stop="20261201220000 +0000" channel="NOVASPORT1.cz">
     <desc lang="cs">Přímý přenos osmifinále německého fotbalového poháru DFB-Pokal (v přest.: Sportovní noviny).</desc>
     <title lang="cs">Bayern Mnichov - Hertha BSC</title>
@@ -15930,6 +15815,15 @@ Coverage of the Coppa Italia.</desc>
   <programme start="20261201200000 +0000" stop="20261201230000 +0000" channel="CANAL+ Sport 8 HD.sk">
     <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
     <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201220000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201213100 +0000" channel="CanalPlusSport.fr">
+    <title>2e jour</title>
+    <sub-title>Grand Prix D'abu Dhabi</sub-title>
+    <desc>Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat.</desc>
   </programme>
   <programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -16272,6 +16166,11 @@ It is lights out on the Strip for the 2026 Las Vegas Grand Prix.</desc>
     <icon src="https://iptv-epg.org/images/YoBSwSUiCi7ZT2M3QUARJtch4XSjXdYZJs500RxOhN2J3YpI3W0juVfVlF2gUPl-mRpwgw9oEYJy3dG98kn0Hxth3I0wQ5CbVv9OsVLhbjsoWMTytzLCAQlKxn4oKQsBhQ5xrRFExc7I2RocEbrXoVI6wb_w-cx-5sGT4UtLRrSklv116uqUrP9wTJP7BADiOn--Ue8qgBQ9YYslsPBDjgPXNYqJeM-CBOBR6d_P05o3n4VlPPvUf0ruYfM3FLmaIwP7p83pHrfMz2_xGwaLVVil-g6bR4WVtnD0zOKJEdTMtRr6reR5DHXjYEC6Wo8JrBaQ9uO0" />
     <title lang="en">Formula 1</title>
   </programme>
+  <programme start="20261201213100 +0000" stop="20261201231300 +0000" channel="CanalPlusSport.fr">
+    <title>Racing 92 / Pau</title>
+    <sub-title>Top 14 10e Journée</sub-title>
+    <desc>Meilleure attaque du championnat, Pau ne vient pas en touriste sur le terrain du Racing 92, et entend bien ramener des points précieux de ce déplacement. A l'issue de la 9e journée, la Section Paloise pointait ainsi au deuxième rang à un petit point du leader toulousain. En face, le Racing 92 a connu un début de saison plus compliqué, et occupait le 11e rang, à la limite de la zone rouge.</desc>
+  </programme>
   <programme start="20261201215000 +0000" stop="20261201230500 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
     <category lang="es">Sports</category>
@@ -16305,6 +16204,10 @@ Un lugar donde cabe todo el deporte que se juega en el planeta. La emoción y la
 Man. City nam na tien uiterst succesvolle jaren afscheid van Pep Guardiola, die de Cityzens een decennium lang naar zijn hand zette. Hoe pakt zijn opvolger, Enzo Maresca, het aan?</desc>
     <icon src="https://iptv-epg.org/images/xYiaFdRVIf2laQ8L4KYATthJKxkiyl7MI12Fdf7D7fmCGFqLLCjQ6GJm9ONgQq2Rjqq4LTY51OfCMYFbny3dzKy-VnOiDnyGqh76sASmXDdGxOcXXo_Lzr2hmyCdfjE3xCEatSjnUVeKJyzx7OSx-TkwLIIqkW10LvaqcmE8VxpyT4T1LTQkRkq2MK0dM3oTdhrmDodVYlozLm0J13k17cj8b-DwpHKsrEog7sdOG6S-HKU68rFfjco-liz8QaXBfH0nywFomNMR_WGnHGXJFMT6ArD7-vJMabJS5p9gpOuGpRqUw_c" />
     <title lang="nl">Meester Tacticus</title>
+  </programme>
+  <programme start="20261201220000 +0000" stop="20261201230000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261201220000 +0000" stop="20261201230000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -16880,6 +16783,11 @@ Highlights of all the action from international cricket tournaments, where teams
     <icon src="https://iptv-epg.org/images/CmbF3gl9MfIYmtHzfyXYHsx5eGyo7HCVZRJMGhU90hMYBesOd_F4dw0XTrRbgptzllMOYMORrNAH8H9y6LNebngItncG2sELciFFEtrrTK008ReIB0Z6pQZ-l2yjXFuBbLI1" />
     <title lang="es">Informe Plus+. Prosinecki</title>
   </programme>
+  <programme start="20261201231300 +0000" stop="20261202001100 +0000" channel="CanalPlusSport.fr">
+    <title>Golf+, le mag</title>
+    <sub-title>Marco Penge Sacré Au Rsm Classic, Débriefing Et Preview Dp World Tour 2027</sub-title>
+    <desc>Toute l'actualité golfique des tours mondiaux : les plus beaux coups des circuits américain et européen, portraits de joueurs, analyses et résultats avec les journalistes et consultants de la rédaction. Toutes les informations du PGA Tour, du PGA Tour Champions et des tournois féminins sont également abordées dans le magazine, qui revient aussi sur les derniers résultats et les classements.</desc>
+  </programme>
   <programme start="20261201231500 +0000" stop="20261201233000 +0000" channel="PremierSports1.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -17050,6 +16958,10 @@ Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.</desc>
   <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="CANAL+ Sport 7 HD.sk">
     <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
     <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202050000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -17295,6 +17207,11 @@ Verslag van de wedstrijd Ajax - ADO Den Haag uit de 13e speelronde van de Vriend
     <icon src="https://iptv-epg.org/images/4rQVJSfxrV0y-gWxo33fhjd9hq43fzCljFVNs9l1Wi_DpE83FzOTdkIONdghEV6LTKyCa7s3S5vWdkeBToIcNaH4cYEFpkTEI1hb_-nYSpwlvX1j" />
     <title lang="es">LALIGA EA SPORTS (T26/27): Real Madrid - Deportivo Alavés</title>
     <live />
+  </programme>
+  <programme start="20261202001100 +0000" stop="20261202062900 +0000" channel="CanalPlusSport.fr">
+    <title>Fin des programmes</title>
+    <sub-title>Divers</sub-title>
+    <desc>Fermeture de l'antenne à la fin des diffusions de la journée.</desc>
   </programme>
   <programme start="20261202001500 +0000" stop="20261202003000 +0000" channel="SkySportsMix.uk">
     <category lang="en">Sports</category>
@@ -18677,6 +18594,10 @@ We revisit the 2004/05 quarter-final first leg between Liverpool and Juventus at
     <icon src="https://iptv-epg.org/images/_Us6dvAmRL3ylfeQEprtFLO4TF2QDo_MP41N5StpKSpnM9PZloKxA7g12igtjaqc8IaHM65KaGkIqVUilx5nx8bB4J0uaLLn0_Fy9X7m8258ncJwdqw-iC9eF4s" />
     <title lang="es">M+ LALIGA 3</title>
   </programme>
+  <programme start="20261202050000 +0000" stop="20261202080000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
   <programme start="20261202050000 +0000" stop="20261202060000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -19262,6 +19183,11 @@ Vanuit The City Ground in Nottingham, England.</desc>
     <icon src="https://iptv-epg.org/images/MMojyHguUkaXPbkxokv9mU3z-biJ48qQogZ9SxLCqlGCUNW-p02C69F0C_HBFZgnCUQDoqDZtLWoM0zfHEzcoT7t1jxwmU-dWLvEMmNVI7SRoJT4EnUzAQaURbwdsuFlgW28FszDZoK3rPVEbv7t3AN6iHS9R-_N-ubJl_7O01_dx9ouL5vZDVIpY_YeBIi9DVCCyBw5YIxGbjqp4lszJSohKzMs3nGgMzZxNGcT-7jngwfrAMvNJBgbm99bIhHBkY6_p-rHK7Pt44-hEahickvujm_nYErQpaDF-E6sVTQOsHfbqAs" />
     <title lang="nl">Premier League</title>
   </programme>
+  <programme start="20261202062900 +0000" stop="20261202081000 +0000" channel="CanalPlusSport.fr">
+    <title>Valence-Romans / Aurillac</title>
+    <sub-title>Pro D2 12e Journée</sub-title>
+    <desc>Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depuis 1924, le championnat de deuxième division a longtemps été amateur avant d'obtenir le statut professionnel en 2000 et comporte maintenant seize clubs qui se battent pour l'accession dans l'élite du rugby français.</desc>
+  </programme>
   <programme start="20261202063000 +0000" stop="20261202064500 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -19715,6 +19641,10 @@ Verslag van de wedstrijd Hajduk Split - STVV, gespeeld in de competitiefase van 
     <icon src="https://iptv-epg.org/images/wHua5Lw-sCVJPvbkrg0olwd-nvhmTLqOivusi3VtHucIysqlh4nSncE-Ki_QotPHUdlRK42nuUek1ePYnKzu7d4JZs5GibEQMmTJQemTARnYHNDBhCrcpuC6cv1i9X2ZR1Gkd9fPrw8kc5cvG-qfem8P5wfamsLx8HCyYyITkbNSYSg0oX24gW5WHnlIfGPIkQI_BVPYVPrTKFgv5PFBi0ACz0IeCnHW19q4mmowOfzKlmINJgVuw2jqNzjyt9t9zLf1vzRGMD9gZKEbaoUv9ar3PL15qpTR0JTUMzH3YtO03dlzHPY" />
     <title lang="nl">UEFA Conference League</title>
   </programme>
+  <programme start="20261202080000 +0000" stop="20261202110000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
   <programme start="20261202080000 +0000" stop="20261202090000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -19967,6 +19897,11 @@ Highlights of all the action from international cricket tournaments, where teams
 Vanuit het Portman Road Stadium in Ipswich, Engeland.</desc>
     <icon src="https://iptv-epg.org/images/7Aggd0BsDbWxsGI0Dpho-8kb3na-btBJZ_2TmnyzVFPzQxqmt2ZIqMTq2jbCtsbpHW_kLSwQoX2RrwQGRFuY6PdjNBp9MmTIJ8NKZTz259CICN0eroJ58vO4TE0W9lrjVzQUK-hvyNgY2jE-ZBRgsZ27g89JTsYR090YfLNe_WFc936N4Y82_WgIjuP-wHgGJoovtCHEK0wPyhfyD3PlPkTE8O9XJJ37bcu7CvEu9h7tJpwKa67-nQHTsDzFHN-3ZPrlS5YAXv0UO2iNwtkhjl6VSMBclSB7MsTTc7_KHGRduvzPkHo" />
     <title lang="nl">Premier League</title>
+  </programme>
+  <programme start="20261202081000 +0000" stop="20261202095200 +0000" channel="CanalPlusSport.fr">
+    <title>Bayonne / Castres</title>
+    <sub-title>Top 14 10e Journée</sub-title>
+    <desc>Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.</desc>
   </programme>
   <programme start="20261202081000 +0000" stop="20261202083300 +0000" channel="Ligue1+.fr">
     <category lang="en">Magazine sportif</category>
@@ -20339,6 +20274,11 @@ Remember some classic matches from English football. Here, Brentford face Swindo
     <icon src="https://iptv-epg.org/images/A4oVbOxSIb3JqzMy3RbxLu8KkR3od7mEWkeMiZQXLkttdbBgB96Ct1Ze-AOha61LjUcBBjUh60fIIKl0pZf64UcN_7G_hgei354ikGcwMxg" />
     <title lang="en">International League T20 Cricket</title>
     <live />
+  </programme>
+  <programme start="20261202095200 +0000" stop="20261202113500 +0000" channel="CanalPlusSport.fr">
+    <title>La Rochelle / Perpignan</title>
+    <sub-title>Top 14 10e Journée</sub-title>
+    <desc>Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.</desc>
   </programme>
   <programme start="20261202100000 +0000" stop="20261202110000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -20727,6 +20667,10 @@ LALIGA match highlights.</desc>
     <title lang="es">LALIGA EA SPORTS (T26/27): Elche CF - Atlético de Madrid</title>
     <live />
   </programme>
+  <programme start="20261202110000 +0000" stop="20261202160000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
   <programme start="20261202110000 +0000" stop="20261202120000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -20997,6 +20941,11 @@ LALIGA match highlights.</desc>
 A look back at the pulsating 1997/98 UEFA Champions League group stage clash between competition debutants Newcastle United and Louis van Gaal's Barcelona at St James' Park.</desc>
     <icon src="https://iptv-epg.org/images/A6q68bpVC7vg_xXTxjMwXDtBQIlddEwWD6yzesMOXZtT-w3iRMEH2LCHT78ToNTH4TbzAiyNPCsLcpJn1JOA8uDNOuI4lNgHjrfkk9Yr_VkAhgKUO7qFqr0ILMdpQxPbBNlWbE1ySgRk5_RMoUi7cRLCvuDBDRwy7DR3dltMcE2RyN73TFuTwsjp2n5Jrp38lF1FSFSqETIrU1LhTzPXXEDTJvg6TV11am2hbY_Za_uOjodhAiZ2rJZlAm2ogRQcPu8eV5pK-7FcD96BeWggCxoctT6uV0eGDVpSjlk9_6Nv1tTMQnxqMHdhz4RBx82yjMF0zUpd" />
     <title lang="en">UEFA Champions League Classics</title>
+  </programme>
+  <programme start="20261202113500 +0000" stop="20261202123600 +0000" channel="CanalPlusSport.fr">
+    <title>Golf+, le mag</title>
+    <sub-title>Marco Penge Sacré Au Rsm Classic, Débriefing Et Preview Dp World Tour 2027</sub-title>
+    <desc>Toute l'actualité golfique des tours mondiaux : les plus beaux coups des circuits américain et européen, portraits de joueurs, analyses et résultats avec les journalistes et consultants de la rédaction. Toutes les informations du PGA Tour, du PGA Tour Champions et des tournois féminins sont également abordées dans le magazine, qui revient aussi sur les derniers résultats et les classements.</desc>
   </programme>
   <programme start="20261202114000 +0000" stop="20261202115000 +0000" channel="PremierSports1.uk">
     <category lang="en">Sports</category>
@@ -21358,6 +21307,11 @@ Revisit a classic Premier League Darts contest from the Motorpoint Arena where M
     <episode-num>E3</episode-num>
     <icon src="https://iptv-epg.org/images/iYQ7naCDG8Md3YH4K_xLYFcBXvU2u_h61v2bNblHLMx9RwT88Rx6zsQjn-BQ_nPaonQX1eqVoaWGuhDFuE9nh-IlU_pwdSTVZ9R0AAhGiCgK8dKwGIpqIXEGHTNwqSJmhtlt91ZiBn6W8mZ6gUo7HLVJtu81VpEbOk5UyxcUqe8osx7E4QcCgFSkiEnwepl00Vnlrl2YfXXKOMyF6erP1PfIF26jDt4hFu8Z9aiwqQIJJ6WWsOjGFSWZSQYsVTu1cu3s5AWMCnQ48vXLvzEWp0U7uUxmUDUqWrZS3d62UT3k4jtQ2R0PQwFxazt70p3KlVpcPYbL" />
     <title lang="en">PDC Classics</title>
+  </programme>
+  <programme start="20261202123600 +0000" stop="20261202142200 +0000" channel="CanalPlusSport.fr">
+    <title>La course</title>
+    <sub-title>Grand Prix Du Qatar</sub-title>
+    <desc>Place à l'avant-dernier Grand Prix de la saison sur le circuit de Losail, au Qatar, et une bataille toujours indécise pour la deuxième place du championnat derrière le champion Kimi Antonelli (Mercedes).</desc>
   </programme>
   <programme start="20261202124500 +0000" stop="20261202130000 +0000" channel="SkySportsFootball.uk">
     <category lang="en">Sports</category>
@@ -21971,6 +21925,11 @@ Vanuit de Stuttgart Arena in Stuttgart, Duitsland.</desc>
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 1 Live</title>
   </programme>
+  <programme start="20261202142200 +0000" stop="20261202143200 +0000" channel="CanalPlusSport.fr">
+    <title>Le podium</title>
+    <sub-title>Emission Du 29 Nov. 2026</sub-title>
+    <desc>Les hymnes, la remise des trophées aux pilotes ayant terminé aux trois premières places, le traditionnel champagne qui coule à flots : toute la cérémonie du podium du Grand Prix de Formule 1 du jour à suivre avec les équipes de Canal+ !</desc>
+  </programme>
   <programme start="20261202143000 +0000" stop="20261202154500 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">History</category>
@@ -22015,6 +21974,11 @@ Highlights of all the action from international cricket tournaments, where teams
     <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
     <previously-shown />
     <title lang="en">Cricket Highlights</title>
+  </programme>
+  <programme start="20261202143200 +0000" stop="20261202150100 +0000" channel="CanalPlusSport.fr">
+    <title>Formula One, le mag</title>
+    <sub-title>Emission Du 08 Nov. 2026</sub-title>
+    <desc>"Formula One, le mag" présente les actualités de la Formule 1. Derniers résultats, prochaines courses, interviews des pilotes, analyses des résultats avec l'équipe des experts de la chaîne, tout est à découvrir dans "Formula One, le mag".</desc>
   </programme>
   <programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -22190,6 +22154,11 @@ Highlights of all the action from international cricket tournaments, where teams
     <icon src="https://iptv-epg.org/images/gJStwgQ29iOJa0EbAiG_dfz2dxmhtN0-DWOzqc1XLjyV96HmokwkZwjkxWojf5SPW6Kc8EjenXv9b63NXOGmPlnjAit2VGCHR90aHQKrSTU" />
     <title lang="en">SIGN OFF</title>
   </programme>
+  <programme start="20261202150100 +0000" stop="20261202153300 +0000" channel="CanalPlusSport.fr">
+    <title>Kimi Antonelli : La nouvelle étoile</title>
+    <sub-title>Doc. Sport</sub-title>
+    <desc>À 20 ans, Kimi Antonelli est devenu en 2026 le plus jeune champion du monde de l’histoire de la Formule 1, après seulement deux saisons. Retour sur la trajectoire exceptionnelle et fulgurante de ce gamin italien, couvé par Mercedes, aussi rapide que rayonnant.</desc>
+  </programme>
   <programme start="20261202150500 +0000" stop="20261202151500 +0000" channel="SkySportsF1.uk">
     <category lang="en">Sports</category>
     <category lang="en">Motorsport</category>
@@ -22288,6 +22257,11 @@ Highlights of all the action from international cricket tournaments, where teams
     <previously-shown />
     <title lang="en">Cricket Highlights</title>
   </programme>
+  <programme start="20261202153300 +0000" stop="20261202171400 +0000" channel="CanalPlusSport.fr">
+    <title>Lyon / Toulouse</title>
+    <sub-title>Top 14 10e Journée</sub-title>
+    <desc>Leader du Top 14 après 9 journées, Toulouse se déplace sur la pelouse de Lyon, pour le compte de la 10e journée, avec des Toulousains qui sont logiquement favoris de ce duel.</desc>
+  </programme>
   <programme start="20261202154500 +0000" stop="20261202160000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -22323,6 +22297,10 @@ MI London face London Spirit in the Men's Hundred.</desc>
 Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.</desc>
     <icon src="https://iptv-epg.org/images/1SixI89UiV_qpeJeHSexl-ZQR5MBLluZUbPZ821yh1XphJMO4joEMCrE08BX_mHOkGkeOmgYrDoqECdPkkZBboYLpnf6Shlzp5Wg9HIpRbmSy-YPqGMycIo802bG5qZqoO6gOqUR64ia6HjHShhMm7YsiUBOt9W1AazwQH0x0M_ihatPwc1SWjWXrXlqoyvYzMbGdPffjGiMxEaRPIPdgrW6g9-8q89_Cae9ddJmU1IuoGITE7K5ESMKfMfSlrGYrdvfpDZVv7mSIxIa6F8s6xA-aHrAPKKm1arDrCFTK2nlL852uDM" />
     <title lang="nl">Bundesliga</title>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202171600 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261202160000 +0000" stop="20261202170000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
