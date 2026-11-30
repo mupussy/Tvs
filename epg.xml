@@ -453,10 +453,6 @@
     <title>Ipswich / Aston Villa</title>
     <desc>Football. Premier League. 12e journéeIpswich / Aston Villa.</desc>
   </programme>
-  <programme start="20261128190000 +0000" stop="20261128230000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
   <programme start="20261128193000 +0000" stop="20261128193100 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
     <desc>12e journéeSommaire Premier League.</desc>
@@ -464,30 +460,6 @@
   <programme start="20261128193100 +0000" stop="20261128211300 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Manchester United / Brentford</title>
     <desc>Football. Premier League. 12e journéeManchester United / Brentford.</desc>
-  </programme>
-  <programme start="20261128200000 +0000" stop="20261128230000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261128200000 +0000" stop="20261128230000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261128200000 +0000" stop="20261128230000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261128200000 +0000" stop="20261128230000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261128203500 +0000" stop="20261128224500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Kostyuk - M. Andreeva, 4. čtvrtfinále</title>
-    <desc>WTA 500 Brisbane: Kostyuk - M. Andreeva, 4. čtvrtfinále</desc>
-  </programme>
-  <programme start="20261128210000 +0000" stop="20261128220000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261128211300 +0000" stop="20261128211500 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
@@ -497,14 +469,6 @@
     <title>Leeds / Coventry</title>
     <desc>Football. Premier League. 12e journéeLeeds / Coventry.</desc>
   </programme>
-  <programme start="20261128220000 +0000" stop="20261128230000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>GNP Mexico Major Premier Padel: semifinále žen</title>
-    <desc>GNP Mexico Major Premier Padel: semifinále žen</desc>
-  </programme>
-  <programme start="20261128224500 +0000" stop="20261128232500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Muchová - Rybakina, 1. čtvrtfinále</title>
-    <desc>WTA 500 Brisbane: Muchová - Rybakina, 1. čtvrtfinále</desc>
-  </programme>
   <programme start="20261128225700 +0000" stop="20261128225800 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
     <desc>12e journéeSommaire Premier League.</desc>
@@ -512,34 +476,6 @@
   <programme start="20261128225800 +0000" stop="20261128230000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Ipswich / Aston Villa</title>
     <desc>Football. Premier League. 12e journéeIpswich / Aston Villa.</desc>
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129020000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>GNP Mexico Major Premier Padel: finále žen</title>
-    <desc>GNP Mexico Major Premier Padel: finále žen</desc>
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129020000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129020000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129020000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129020000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129020000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261128232500 +0000" stop="20261129003500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Pegula - Kostyuk, 2. semifinále</title>
-    <desc>WTA 500 Brisbane: Pegula - Kostyuk, 2. semifinále</desc>
   </programme>
   <programme start="20261129000000 +0000" stop="20261129050000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
@@ -666,10 +602,6 @@ Diffusion d'un match de NCAA, le championnat universitaire de football américai
     <icon src="https://iptv-epg.org/images/q60g46K8VRQayNY0Or2RD60hBCFO0m2mdADiHCdoaQFAZEz19EhDW1qPLtlHRVttln9ZEhDIKERNRbc5VhegRKc-DFNH2LAS8sQZ70DOJP6s9eLtELc7" />
     <title lang="fr">Football américain : NCAA</title>
     <new />
-  </programme>
-  <programme start="20261129003500 +0000" stop="20261129015500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Hsieh, Ostapenko - Bucsa, Perez, finále čtyřhry</title>
-    <desc>WTA 500 Brisbane: Hsieh, Ostapenko - Bucsa, Perez, finále čtyřhry</desc>
   </programme>
   <programme start="20261129003500 +0000" stop="20261129031500 +0000" channel="NOVASPORT2.cz">
     <desc lang="cs">Přímý přenos utkání zámořské hokejové ligy NHL.</desc>
@@ -930,34 +862,6 @@ Action from the Jaecoo PWR as Trailfinders take on Harlequins at Trailfinders Sp
     <desc lang="en">Retrouvez les 10 plus beaux buts de Steve Savidan en Ligue 1 McDonald's.</desc>
     <icon src="https://iptv-epg.org/images/6yiwn5AOxTYdmvEOyHu1LmWMlxjq77lYnPC4_q-Grb-Lb-B35HLAgCnt-gTYtAlp_WJb6SL7hgoDG9S2hvo27ZuZkooZ0NL86CtJ6MvP6qQ_4lTyx2LX" />
     <title lang="en">Best of Ligue 1</title>
-  </programme>
-  <programme start="20261129015500 +0000" stop="20261129034000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Sabalenka - Kostyuk, finále</title>
-    <desc>WTA 500 Brisbane: Sabalenka - Kostyuk, finále</desc>
-  </programme>
-  <programme start="20261129020000 +0000" stop="20261129040000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>GNP Mexico Major Premier Padel: semifinále žen</title>
-    <desc>GNP Mexico Major Premier Padel: semifinále žen</desc>
-  </programme>
-  <programme start="20261129020000 +0000" stop="20261129050000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129020000 +0000" stop="20261129050000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129020000 +0000" stop="20261129050000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129020000 +0000" stop="20261129050000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129020000 +0000" stop="20261129050000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261129020000 +0000" stop="20261129040000 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
@@ -1384,10 +1288,6 @@ This episode of The Football Archives takes a look at the 1998/99 UEFA Champions
     <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
   </programme>
-  <programme start="20261129034000 +0000" stop="20261129060000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Muchová - Rybakina, 1. čtvrtfinále</title>
-    <desc>WTA 500 Brisbane: Muchová - Rybakina, 1. čtvrtfinále</desc>
-  </programme>
   <programme start="20261129034500 +0000" stop="20261129040000 +0000" channel="SkySportsFootball.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -1412,10 +1312,6 @@ Enjoy the greatest Premier League game for each of the league's 47 clubs, as vot
     <desc lang="en">Clément Grenier est allé retrouver celui qu'il a connu pendant 10 ans à l'OL, et les sujets de discussion ne manquent pas : son choix d'entraîner l'OM, le mercato atone des olympiens, ses objectifs cette saison, mais aussi sa personnalité et ses principes de jeu et de management.</desc>
     <icon src="https://iptv-epg.org/images/79N5uOUFiaIy_jOS9Py-ZhSa7aFFQ_muvzQIAmEeKhl7lcSqqtLTtLtjk3Ublse8yU0LJo3yxZfhSSpJkyIiu3AUG1jxxxL0aXqkHwQvhEBIwcmLo7Zi" />
     <title lang="en">Les retrouvailles</title>
-  </programme>
-  <programme start="20261129040000 +0000" stop="20261129080000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>GNP Mexico Major Premier Padel: semifinále mužů</title>
-    <desc>GNP Mexico Major Premier Padel: semifinále mužů</desc>
   </programme>
   <programme start="20261129040000 +0000" stop="20261129050500 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
@@ -1705,26 +1601,6 @@ Action from the 2026 bp Adelaide Grand Final and race 37 of the Repco Supercars 
     <title lang="en">Australia Championship Supercars</title>
     <live />
   </programme>
-  <programme start="20261129050000 +0000" stop="20261129080000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129080000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129080000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129080000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129080000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
   <programme start="20261129050000 +0000" stop="20261129080000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
     <desc>La Premier League sur Canal+.</desc>
@@ -1940,10 +1816,6 @@ A chance to relive some classic darts matches. Here is Ronnie Baxter against Rod
 Verslag van de wedstrijd KuPS - KAA Gent, gespeeld in de competitiefase van de UEFA Conference League.</desc>
     <icon src="https://iptv-epg.org/images/85EaX921QEIYXPzoQvLmYFLW7Gub36gO3JYIWrhbSE5Lundc0ASBd7M67Nx04CPrBE7YO2hUx1PqCOTKyjkq_aLTWx1d50hgDsRBT3h4OPAIi3PRcC3wAHwttb10Qa1i76qCq50ikV6dyNyEdijG7WPlI9JYzneKX_HYOstj6kSalxYmFo6GhCAq7bPB-gQ-ycaAooZ1ZHx8qOeFHWjRx6CPAv0hhVBvq5nXFuvj2qFZsMelQaqmReeQYVUPoiKBFa6xTA2fnsgj_Z0MNsoRn8EfHvW0G4YX8ZF1bfw00Uji9d8rYYA" />
     <title lang="nl">UEFA Conference League</title>
-  </programme>
-  <programme start="20261129060000 +0000" stop="20261129074500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: 1. semifinále</title>
-    <desc>WTA 500 Brisbane: 1. semifinále</desc>
   </programme>
   <programme start="20261129060000 +0000" stop="20261129063000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
@@ -2661,10 +2533,6 @@ Verslag van de wedstrijd PSV - Feyenoord uit de 10e speelronde van de VriendenLo
     <icon src="https://iptv-epg.org/images/uBEgnHpTQimBX01wWOF_5OldaYOLgkj0uAmUec1T06FQ9rtfhYB_QLcmapQE1Q1LiZTF4tBAe6Knk3iRdtHJjhz10a0yQTnbtktPGY6S5k_Xt0AySHhi2PUuc_8r8t45pOfNpcpjRHjacr5hz8Jhvhe9oV79cakZRSyvBJR3W81mINhO4DPg1LpRpUzU3wat3nwSHjWPgymY6s8r6TIa7EVUo8KY-FOW2dzJ6-y3SZ4l8yH8q29J88OopkRmrR3u_38uclHKpo9OH9FfGJwQsn_n086ju_qBfbyvgv_5EQFR67YcFQU" />
     <title lang="nl">Eredivisie</title>
   </programme>
-  <programme start="20261129074500 +0000" stop="20261129100500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Muchová - Rybakina, 1. čtvrtfinále</title>
-    <desc>WTA 500 Brisbane: Muchová - Rybakina, 1. čtvrtfinále</desc>
-  </programme>
   <programme start="20261129074500 +0000" stop="20261129092000 +0000" channel="NOVASPORT1.cz">
     <desc lang="cs">Záznam utkání zámořské hokejové ligy NHL.</desc>
     <title lang="cs">Pittsburgh Penguins - Toronto Maple Leafs</title>
@@ -2708,30 +2576,6 @@ Action from the men's mass start 10km at the FIS Nordic Combined Skiing World Cu
     <desc lang="en">Ma Super Ligue 1 - Saison 2 Episode 9.</desc>
     <icon src="https://iptv-epg.org/images/GAqNxgcwzpfeiAI25173uFMRMdSW1IYGAQMFrqaLyk_DJFi-_ZIa8_4RgMlDCFQkSYJVMMoIpvQHm5hP5LUoPoo06sWxjGuBWG7S0uiz4Fr8zXFIK6OR" />
     <title lang="en">Ma super Ligue 1</title>
-  </programme>
-  <programme start="20261129080000 +0000" stop="20261129110000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129080000 +0000" stop="20261129110000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129080000 +0000" stop="20261129110000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129080000 +0000" stop="20261129110000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129080000 +0000" stop="20261129110000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129080000 +0000" stop="20261129110000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261129080000 +0000" stop="20261129125500 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
@@ -3533,10 +3377,6 @@ From Doha, Qatar.</desc>
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 5 Live</title>
   </programme>
-  <programme start="20261129100500 +0000" stop="20261129112500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Hsieh, Ostapenko - Bucsa, Perez, finále čtyřhry</title>
-    <desc>WTA 500 Brisbane: Hsieh, Ostapenko - Bucsa, Perez, finále čtyřhry</desc>
-  </programme>
   <programme start="20261129101500 +0000" stop="20261129104500 +0000" channel="SkySportsF1.uk">
     <category lang="en">Sports</category>
     <category lang="en">Motorsport</category>
@@ -3664,30 +3504,6 @@ Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz vo
     <episode-num>S6 E24</episode-num>
     <icon src="https://iptv-epg.org/images/DXkduwaFxyniyJ3fplHggj3nhU7WdCn4b8tgcggQ_IJG2WzClD-98cfWSKSHb1-1wtVa3VH0HQOx3OmqvAWu9HH1Go6QcWPyg7yERN3zWiMtlQbAlhF5jMQIW-_x4gaWulbJf91Ixn59v9LU74njG7JbWWdbsE6F" />
     <title lang="de">PL: PL Stories (Arteta's Arsenal)</title>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129140000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129140000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129140000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129140000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129140000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129140000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261129110000 +0000" stop="20261129230000 +0000" channel="M+LaLigaTV3.es">
     <desc lang="es">M+ LALIGA 3.</desc>
@@ -3879,10 +3695,6 @@ Wrexham play host to Portsmouth at the SToK Racecourse in the Sky Bet Championsh
     <desc lang="de">Legendäre Duelle, die niemand mehr vergisst: In Classic Match Rewind werden einige der besten Partien in der Geschichte der Premier League gezeigt.</desc>
     <icon src="https://iptv-epg.org/images/m3Be6gnCKx315ov6p5Cgz8YoCJqi7OnREV6aSVcGx_NGUWBeY-JVK-JhOXZnVPawdlcJ0miQvhfqxeQkoT4m3qil7n5lBbupO7ktqfLR5VN7SUCVuW-bivQxfOMeIixNQ7JOXbgfSdAF2PHyDxTTCRY8u_bQpFM" />
     <title lang="de">PL: Classic Match Rewind: Everton - Liverpool (2000/01)</title>
-  </programme>
-  <programme start="20261129112500 +0000" stop="20261129123500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Pegula - Kostyuk, 2. semifinále</title>
-    <desc>WTA 500 Brisbane: Pegula - Kostyuk, 2. semifinále</desc>
   </programme>
   <programme start="20261129113000 +0000" stop="20261129115000 +0000" channel="CanalPlusSport.fr">
     <title>Fractionné F1</title>
@@ -4284,10 +4096,6 @@ A compilation of the latest news and updates from the Italian Serie A league, wh
     <icon src="https://iptv-epg.org/images/CCvgMdo2AUMSsJ5pVJ9a-C5pCZ6N1yyp_lRYMAYEYLWqRYtunWx2bTGaU1K7-piHCR4RRdfS9elEruIcqSagt5PuxymGmSbWJnqhx-Y1g73Na9ip7xfUwNo5vHxoAxuqSE8-goiDsI1Fnh4cr6dg_iIXeoeayoPBT72xCIy2mwKWQ7lrDW0ABn7jcOT5TFIeOCf3SJqYPcl0Y_3AYTgtfcFwXvaKJsSIbf-S4Zc9eTacerxE5O--gag7VGF71qe8fyloA_Ka3HpFh3Yb7EVeFvYmG7W90yC44geZXCwABZFJQ5ZKixEAZBzkGkdtlwv5FFqRUl4o" />
     <title lang="en">Inside Serie A</title>
   </programme>
-  <programme start="20261129123500 +0000" stop="20261129135500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Hsieh, Ostapenko - Bucsa, Perez, finále čtyřhry</title>
-    <desc>WTA 500 Brisbane: Hsieh, Ostapenko - Bucsa, Perez, finále čtyřhry</desc>
-  </programme>
   <programme start="20261129124500 +0000" stop="20261129130000 +0000" channel="SkySportsCricket.uk">
     <category lang="en">Sports</category>
     <category lang="en">Cricket</category>
@@ -4546,10 +4354,6 @@ From Municipal Stadium in Poznań in Poznan, Poland.</desc>
     <icon src="https://iptv-epg.org/images/7rvlxYtot0flttfEgkqGgI_EhiWORUSynaJjv7pyNXmN7s65eM0WQO3QXkb1fD-iCzqVXwdTWgIBrN2GR9TNfy5Exya1LqQzj6oOIVM0utrj43Zu6plabf_0WlSn2h71l7Q7ECnde14_46lMlxmEufON38zMHkifRHA1yOxOz4dxmehkAS7UO9DkqeYdz9vx2yA8JaX6CiRSRdZc8w3bFPoSA_e6R45sKnqh5eNvAtsnyw9UWo8ftmX0Qqd7E1Y_lIU2p30t3lahcs8o_l_cg8OQEkepxlEPdxuD3s35HOwUaqAwZo4-GwyI2Cr6WAzcFVxzD5Weq7t88BUINdQ9Z90" />
     <title lang="en">Kimi Antonelli: World Champion</title>
   </programme>
-  <programme start="20261129135500 +0000" stop="20261129154000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Sabalenka - Kostyuk, finále</title>
-    <desc>WTA 500 Brisbane: Sabalenka - Kostyuk, finále</desc>
-  </programme>
   <programme start="20261129135500 +0000" stop="20261129160000 +0000" channel="MUTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -4569,30 +4373,6 @@ Coverage of a fixture from the Professional Development League for under-23 age 
 Vanuit Old Trafford in Manchester, Engeland.</desc>
     <icon src="https://iptv-epg.org/images/VakH2JGWq0y2TEpRu04uQ1WsdUiKCsaP6eCTnzhM1pen_3hXKOrXvzrsQ3-ox7Ml8ejmPc4ntVk9K8F7kATjvk1sCJl6Uc3UOvLPyBOwTML83YqR6unELqqSHvuc77508OA13Jx0UrgzzO-dvlJ94Dji8UZ6wbKL-Xj3QQ7l4otzk95AtRWamQ7LCpSg0xNs3JqI6PISfLq1DJbKx4l_C3Rax_BERJp0ov5cq6ERM4D4jKNB-YHUwQc7Dj1SbHh5SqqgmfGqN-UOl0yUm2VOq2Q9tG3XtMdFW03JEOiRvChChUr6TJ4" />
     <title lang="nl">Premier League</title>
-  </programme>
-  <programme start="20261129140000 +0000" stop="20261129170000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129140000 +0000" stop="20261129180000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>PL: Konferenční přenos</title>
-    <desc>PL: Konferenční přenos</desc>
-  </programme>
-  <programme start="20261129140000 +0000" stop="20261129170000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129140000 +0000" stop="20261129180000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>PL: Fulham - Bournemouth</title>
-    <desc>PL: Fulham - Bournemouth</desc>
-  </programme>
-  <programme start="20261129140000 +0000" stop="20261129180000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>PL: Crystal Palace - Hull</title>
-    <desc>PL: Crystal Palace - Hull</desc>
-  </programme>
-  <programme start="20261129140000 +0000" stop="20261129180000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>PL: Brighton - Newcastle</title>
-    <desc>PL: Brighton - Newcastle</desc>
   </programme>
   <programme start="20261129140000 +0000" stop="20261129151000 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
@@ -5083,10 +4863,6 @@ Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuu
     <icon src="https://iptv-epg.org/images/2XHuCFTJ7_fMWuDI6c4iqnjEo76ZGgRg2cwwQgDBMHGJiDsDIRkQdsusZCKU7Kje41lpgpn380GlLWD_Y47fS0SZQjoN04sVeP29mKqEYmaWTeu0T0eEJICV3_J87EeCWqjoIzWSaqYCePVmdIV358yEul8uboJeQsOVMpZo0iajM_n7aAoc6QdMfk6CuEPZMLeHY1Bpj8lV86uYL87SVNWNv7pthptSytdx3XJ_1SAuOgx3vCdQoMYDE-R41C1Xu1IIvLUBMMnrPvCwSKa0HdO7WbGnQZPfkYk4kn_BD8ZBYgIxwhk" />
     <title lang="nl">MIDMID</title>
   </programme>
-  <programme start="20261129154000 +0000" stop="20261129172500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: 1. semifinále</title>
-    <desc>WTA 500 Brisbane: 1. semifinále</desc>
-  </programme>
   <programme start="20261129154000 +0000" stop="20261129181000 +0000" channel="PlaySports3.be">
     <category lang="nl">Sport</category>
     <category lang="nl">Motorsport</category>
@@ -5497,14 +5273,6 @@ Diffusion d'un match de qualifications à la Coupe du monde de basketball mascul
     <title lang="fr">Basket-ball : Qualifications à la Coupe du monde masculine</title>
     <live />
   </programme>
-  <programme start="20261129170000 +0000" stop="20261129200000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129170000 +0000" stop="20261129200000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
   <programme start="20261129170000 +0000" stop="20261129190000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -5657,10 +5425,6 @@ Verslag van de Nitto ATP Finals 2026, gespeeld in Turijn, Italië.</desc>
     <title lang="es">LALIGA EA SPORTS (T26/27): RC Celta - Villarreal CF</title>
     <live />
   </programme>
-  <programme start="20261129172500 +0000" stop="20261129183500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Pegula - Kostyuk, 2. semifinále</title>
-    <desc>WTA 500 Brisbane: Pegula - Kostyuk, 2. semifinále</desc>
-  </programme>
   <programme start="20261129172500 +0000" stop="20261129193000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Ipswich / Aston Villa</title>
     <desc>Football. Premier League. 12e journéeIpswich / Aston Villa.</desc>
@@ -5760,22 +5524,6 @@ Action from cricket matches around the world.</desc>
   <programme start="20261129175500 +0000" stop="20261129212000 +0000" channel="NOVASPORT6.cz">
     <desc lang="cs">Přímý přenos 12. kola nejvyšší profesionální ligy amerického fotbalu NFL.</desc>
     <title lang="cs">Cincinnati Bengals - New Orleans Saints</title>
-  </programme>
-  <programme start="20261129180000 +0000" stop="20261129200000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129180000 +0000" stop="20261129200000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129180000 +0000" stop="20261129200000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261129180000 +0000" stop="20261129200000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261129180000 +0000" stop="20261129210000 +0000" channel="Ligue1+2.fr">
     <category lang="en">Magazine sportif</category>
@@ -6089,10 +5837,6 @@ Highlights of all the action from international cricket tournaments, where teams
     <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
   </programme>
-  <programme start="20261129183500 +0000" stop="20261129195500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Hsieh, Ostapenko - Bucsa, Perez, finále čtyřhry</title>
-    <desc>WTA 500 Brisbane: Hsieh, Ostapenko - Bucsa, Perez, finále čtyřhry</desc>
-  </programme>
   <programme start="20261129184000 +0000" stop="20261129185300 +0000" channel="PlaySports3.be">
     <category lang="nl">Sport</category>
     <category lang="nl">Voetbal</category>
@@ -6396,10 +6140,6 @@ Action from run two of the giant slalom, part of the 2026 men's FIS Alpine Skiin
     <desc lang="en">Les 30 plus beaux buts en Ligue 1 de Mamadou Niang.</desc>
     <icon src="https://iptv-epg.org/images/6yiwn5AOxTYdmvEOyHu1LmWMlxjq77lYnPC4_q-Grb-Lb-B35HLAgCnt-gTYtAlp_WJb6SL7hgoDG9S2hvo27ZuZkooZ0NL86CtJ6MvP6qQ_4lTyx2LX" />
     <title lang="en">Best of Ligue 1</title>
-  </programme>
-  <programme start="20261129195500 +0000" stop="20261129214000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 500 Brisbane: Sabalenka - Kostyuk, finále</title>
-    <desc>WTA 500 Brisbane: Sabalenka - Kostyuk, finále</desc>
   </programme>
   <programme start="20261129195500 +0000" stop="20261129220500 +0000" channel="NOVASPORT4.cz">
     <desc lang="cs">Přímý přenos 14. kola španělské fotbalové ligy LaLiga EA Sports.</desc>
@@ -16507,6 +16247,10 @@ Highlights of all the action from international cricket tournaments, where teams
     <desc lang="cs">Záznam 14. kola německé Opel Handball-Bundesligy.</desc>
     <title lang="cs">SC Magdeburg - ThSV Eisenach</title>
   </programme>
+  <programme start="20261201031500 +0000" stop="20261201041500 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Alexandrova - Nosková, 2. kolo</title>
+    <desc>WTA 500 Stuttgart: Alexandrova - Nosková, 2. kolo</desc>
+  </programme>
   <programme start="20261201031500 +0000" stop="20261201060000 +0000" channel="NOVASPORT1.cz">
     <desc lang="cs">Záznam utkání o 3. místo mezinárodního ragbyového turnaje Nations Championship 2026.</desc>
     <title lang="cs">Anglie - Nový Zéland</title>
@@ -16865,6 +16609,10 @@ Highlights of all the action from international cricket tournaments, where teams
     <icon src="https://iptv-epg.org/images/P6k0IMDBokLO-gYcV7wFgB4Er76yMYssCFRLtV6HI-pPte6yX4oSLgaBkKMei9Q5GF6ANkN8V_akq1G4_tya8JsijYqk_FJS7-47NFLj1PMyOiiE" />
     <title lang="es">Resúmenes LALIGA EA Sports (T26/27): Elche CF - Atlético de Madrid</title>
   </programme>
+  <programme start="20261201041500 +0000" stop="20261201050000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Rybakina - Shnaider, 2. kolo</title>
+    <desc>WTA 500 Stuttgart: Rybakina - Shnaider, 2. kolo</desc>
+  </programme>
   <programme start="20261201042600 +0000" stop="20261201043800 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
     <category lang="es">Sports</category>
@@ -16936,6 +16684,34 @@ Set in the Bavarian Alps, Ruhpolding has hosted epic biathlon races. We revisit 
     <desc lang="es">El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.</desc>
     <icon src="https://iptv-epg.org/images/P6k0IMDBokLO-gYcV7wFgB4Er76yMYssCFRLtV6HI-pPte6yX4oSLgaBkKMei9Q5GF6ANkN8V_akq1G4_tya8JsijYqk_FJS7-47NFLj1PMyOiiE" />
     <title lang="es">Resúmenes LALIGA EA Sports (T26/27): Málaga CF - Athletic Club</title>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201072500 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Linec: M. Andreeva - Potapova, finále</title>
+    <desc>WTA 500 Linec: M. Andreeva - Potapova, finále</desc>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
@@ -17866,6 +17642,10 @@ All the goals from Liverpool's Premier League season so far.</desc>
     <icon src="https://iptv-epg.org/images/GAqNxgcwzpfeiAI25173uFMRMdSW1IYGAQMFrqaLyk_DJFi-_ZIa8_4RgMlDCFQkSYJVMMoIpvQHm5hP5LUoPoo06sWxjGuBWG7S0uiz4Fr8zXFIK6OR" />
     <title lang="en">Ma super Ligue 1</title>
   </programme>
+  <programme start="20261201072500 +0000" stop="20261201090500 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Muchová - Sasnovich, 1. kolo</title>
+    <desc>WTA 500 Stuttgart: Muchová - Sasnovich, 1. kolo</desc>
+  </programme>
   <programme start="20261201073000 +0000" stop="20261201093000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -17998,6 +17778,30 @@ Trent Rockets face Birmingham Phoenix in the Men's Hundred.</desc>
   <programme start="20261201075000 +0000" stop="20261201083000 +0000" channel="NOVASPORT3.cz">
     <desc lang="cs">(13) Magazín s nejzajímavějšími momenty Ligy mistrů UEFA.</desc>
     <title lang="cs">Magazín Ligy mistrů UEFA</title>
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
@@ -18547,6 +18351,10 @@ Highlights of all the action from international cricket tournaments, where teams
     <previously-shown />
     <title lang="en">Cricket Highlights</title>
   </programme>
+  <programme start="20261201090500 +0000" stop="20261201110000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Nosková - S. Zhang, 1. kolo</title>
+    <desc>WTA 500 Stuttgart: Nosková - S. Zhang, 1. kolo</desc>
+  </programme>
   <programme start="20261201091000 +0000" stop="20261201092000 +0000" channel="PremierSports1.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -19048,6 +18856,34 @@ The 2013/14 UEFA Champions League final in Lisbon saw Real Madrid go head-to-hea
 Verslag van de wedstrijd Hajduk Split - STVV, gespeeld in de competitiefase van de UEFA Conference League.</desc>
     <icon src="https://iptv-epg.org/images/6kGMv5ojhVIBVvBhfJE-lQdLrI19nEwl6xkzwrQWHySRxx28uup2dP-6o9NHU6W-EKw6tAL9sS-mklCdC5x5-LPLr_2OroHg5fRYnpzqqLe-g1Jfpc32i_WcAqqJc6OfH_rRYV5mK8QeSgYPApt9dnvJYaSxKreNTuFmvunezQeQJJRv6YNut9CtEPFEcsKN4pXs3ZCM8bYLXXLx3k9yvLAqrmJlT_MQbQ8ZcJsG6qmfGYgvX-bDnSnEBkVToYZ-SayKlQ4NUfxgcam4Lnzj3BRwJDrWRWWpA1NgIHxAs6yBiqhe9pk" />
     <title lang="nl">UEFA Conference League</title>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201130000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Swiatek - Siegemund, 2. kolo</title>
+    <desc>WTA 500 Stuttgart: Swiatek - Siegemund, 2. kolo</desc>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201140000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201140000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201140000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201140000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201140000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201140000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261201110000 +0000" stop="20261201160000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
@@ -19768,6 +19604,10 @@ Verslag van de wedstrijd Celta de Vigo - Bournemouth, gespeeld in de competitief
     <icon src="https://iptv-epg.org/images/P6k0IMDBokLO-gYcV7wFgB4Er76yMYssCFRLtV6HI-pPte6yX4oSLgaBkKMei9Q5GF6ANkN8V_akq1G4_tya8JsijYqk_FJS7-47NFLj1PMyOiiE" />
     <title lang="es">Resúmenes LALIGA EA Sports (T26/27): Real Sociedad - Sevilla FC</title>
   </programme>
+  <programme start="20261201130000 +0000" stop="20261201151500 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Muchová - Mertens, 2. kolo</title>
+    <desc>WTA 500 Stuttgart: Muchová - Mertens, 2. kolo</desc>
+  </programme>
   <programme start="20261201130000 +0000" stop="20261201140000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -19997,6 +19837,30 @@ Watch our salute to creativity; a countdown of United's greatest assists in Prem
   <programme start="20261201135000 +0000" stop="20261201162000 +0000" channel="NOVASPORT6.cz">
     <desc lang="cs">Záznam galavečera nejprestižnější světové organizace smíšených bojových umění UFC (Las Vegas, Nevada).</desc>
     <title lang="cs">UFC Fight Night: Cortes Acosta vs. Walker</title>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201170000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201170000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201170000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201170000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201170000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201170000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261201140000 +0000" stop="20261201150000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -20402,6 +20266,10 @@ In his second year as a professional player, 19-year-old Andy Murray made his to
     <desc lang="en">Sign off.</desc>
     <icon src="https://iptv-epg.org/images/gJStwgQ29iOJa0EbAiG_dfz2dxmhtN0-DWOzqc1XLjyV96HmokwkZwjkxWojf5SPW6Kc8EjenXv9b63NXOGmPlnjAit2VGCHR90aHQKrSTU" />
     <title lang="en">SIGN OFF</title>
+  </programme>
+  <programme start="20261201151500 +0000" stop="20261201170000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Alexandrova - Nosková, 2. kolo</title>
+    <desc>WTA 500 Stuttgart: Alexandrova - Nosková, 2. kolo</desc>
   </programme>
   <programme start="20261201151500 +0000" stop="20261201153000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
@@ -20848,6 +20716,34 @@ Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz vo
   <programme start="20261201165500 +0000" stop="20261201194000 +0000" channel="NOVASPORT2.cz">
     <desc lang="cs">Přímý přenos osmifinále německého fotbalového poháru DFB-Pokal.</desc>
     <title lang="cs">Holstein Kiel - 1. FC Köln</title>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201190000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Rybakina - Shnaider, 2. kolo</title>
+    <desc>WTA 500 Stuttgart: Rybakina - Shnaider, 2. kolo</desc>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201200000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201200000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201200000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201200000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201200000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201200000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261201170000 +0000" stop="20261201180000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -21488,6 +21384,10 @@ A whirlwind catch-up from the week's Premier League matches, featuring all the g
     <icon src="https://iptv-epg.org/images/JlaAPL0k_MZe3EpavWfep9QNcRTHTK9PwRYR4qrOIo_1BnmvWtkjnNDOseGPZFNzQ-C3jJRXjGB5ONhldG179lJDm-WU9Nqq_XjDAlkcosR9CRFUaAIDca7HcvHfgY5vXQeTX4f6LjCfQRAaS6TrphhJCaKILl5fZgl1OFxNv1vOjl5ePDYOWRU8P0FQw8gHDNGYJ_m6iciLDEJ-_UCeVhvPJu8_vHrNFI0RykSBuMZEkUQWMLNFc3TNjYWYrUqXWG9DHgh7291UKFPjQNE1joOiCLK96uvUH3vGfY646VoDVlYzQUgBRZKz2e4PtJCmxn5tUIddBW7cvodhgM0HVR8" />
     <title lang="en">Kimi Antonelli: World Champion</title>
   </programme>
+  <programme start="20261201190000 +0000" stop="20261201210000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Muchová - Sasnovich, 1. kolo</title>
+    <desc>WTA 500 Stuttgart: Muchová - Sasnovich, 1. kolo</desc>
+  </programme>
   <programme start="20261201190000 +0000" stop="20261201200000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -21950,6 +21850,30 @@ Coverage of the Coppa Italia.</desc>
     <title lang="en">Coppa Italia</title>
     <live />
   </programme>
+  <programme start="20261201200000 +0000" stop="20261201230000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201230000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201230000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201230000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261202000000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201230000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
   <programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -22162,6 +22086,10 @@ Vanuit de Planet Group arena in Gent, België.</desc>
     <icon src="https://iptv-epg.org/images/OQ6RZ2QELIZomM2CD0hO4m1VuYr5aeAXVilDxFM-Qlvn9A_-HXUbF9MklRU28niV5JNyVbezQ_tPfGHwejcPE4R0nqsavvkmuNNBGk6WauGAH789y6B1yFukL8s0BAj4TKhFi9yQEKi_WOErwau6M3YVpXVKFCivK7_uvj1Bany0n2-gVQmSuHwbhIexYSkyk4aMNH2z2kG1L8hoIN1m-Fy2nsbHMUfVLdsvwAyeJ6AzmS7FgqOB-ROMvk3wBaDloydgZP0gaqerI7sJqudGNE6PrZWQFxzA1eaJLSpVYzKDPLl1BJpJh9xRSPk9NC9cGWGanOXO" />
     <title lang="en">Press Conference</title>
     <live />
+  </programme>
+  <programme start="20261201210000 +0000" stop="20261202005000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Nosková - S. Zhang, 1. kolo</title>
+    <desc>WTA 500 Stuttgart: Nosková - S. Zhang, 1. kolo</desc>
   </programme>
   <programme start="20261201210000 +0000" stop="20261201220000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -22702,6 +22630,26 @@ We revisit the 2008/09 last 16 second leg clash between Roma and Arsenal at the 
     <desc lang="cs">Záznam závodu třídy Moto3 (Circuit Ricardo Tormo, Valencie).</desc>
     <title lang="cs">Motul Grand Prix of Valencia (závod Moto3)</title>
   </programme>
+  <programme start="20261201230000 +0000" stop="20261202020000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201230000 +0000" stop="20261202020000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201230000 +0000" stop="20261202020000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201230000 +0000" stop="20261202020000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261201230000 +0000" stop="20261202020000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
   <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -23035,6 +22983,10 @@ A look back at the 2008/09 quarter-final second leg between Arsenal and Villarre
   <programme start="20261201235500 +0000" stop="20261202010500 +0000" channel="NOVASPORT6.cz">
     <desc lang="cs">Záznam závodu třídy Moto2 (Circuit Ricardo Tormo, Valencie).</desc>
     <title lang="cs">Motul Grand Prix of Valencia (závod Moto2)</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -23414,6 +23366,10 @@ A round-up of all the goals from Tuesday's UEFA Champions League fixtures, inclu
     <icon src="https://iptv-epg.org/images/3rt93FYQVQHLPWGgLzUD1DP8PArKn8M7H6h41herOCgU1chNyCzT6etfpSic_P__4QZpP_XIaw_9X0qhN-IZ6jjqk-H1dd4JGKakHrtU-7iEDAHUIurU_j4Kl2L58XWxLYYdixcKpZC1e65PNkwXoMa-rVWB_MpUhmC2h0XW8mcsx2FODQDcR3-42mjEdL3IwqdQDMNmH1xzk0x4hGcGWhdrNgd2TsLgf67doN_cg-F0OxmirrouIgeurqBb5-DUsJ1xRovmh692VfLZY-ROPEqWSbKKQihM3FejxVSPasAg4pn8sVbUfltOqtPLFqC5MMLXaLPW" />
     <title lang="en">UEFA Champions League Highlights Show</title>
   </programme>
+  <programme start="20261202005000 +0000" stop="20261202032500 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 500 Stuttgart: Svitolina - Muchová, 1. semifinále</title>
+    <desc>WTA 500 Stuttgart: Svitolina - Muchová, 1. semifinále</desc>
+  </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -23657,6 +23613,30 @@ Highlights from Wednesday's UEFA Champions League fixtures, including Man City v
     <desc lang="nl">Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.</desc>
     <icon src="https://iptv-epg.org/images/gfuW4D-EWC_oy-ttvr8CEnbKiBJbYKV-uglsOic-fPPcWiFxEwXF-kMLnEaf0rMAHLNc9TCScIAfeGN2ESl0aigwOFg-FI52a13L_CTdkvj2VQYL167HPT3_vgeA_QmaC20et8hehayPPk0K8-JyKHFTg893UaS-wnfIY5nza8FfWmX7ulwM-lbDQsWbcX8HbNqPZ2PXO_MKam8isscJcU2yx3sZ6zg-6C8aTVSeakJCxvoVN6tToTl8FvmZ5QCHDbiFvR2B2AIWa7BvL4DHJwAqkfPIlAAQzMoPgcJg5D_AL0ph5TXqiTAHu3gLntm0TA" />
     <title lang="nl">Play Sports</title>
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202050000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202050000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202050000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202050000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202050000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202050000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
