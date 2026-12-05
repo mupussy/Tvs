@@ -481,14 +481,6 @@
     <title>Golf+, le mag</title>
     <desc>Golf+, le mag.</desc>
   </programme>
-  <programme start="20261203162000 +0000" stop="20261203181500 +0000" channel="beINSPORTSMAX5.fr">
-    <category lang="fr">Handball</category>
-    <desc lang="fr">Slovénie v Islande
-Retransmission de matchs de l'Euro féminin de handball.</desc>
-    <icon src="https://iptv-epg.org/images/QIDYKcWLVY6ivJ1NPsgUMzZfh6EpZ3VCbGzI-bDYazJ_6Ni7csNJAIf9Gex72xkfIEvzX9mp0s9Vu2qXmIBwJK0OVeVUaIKCQHmxrtYLkQwblPd2NVL9" />
-    <title lang="fr">Handball : Euro féminin</title>
-    <new />
-  </programme>
   <programme start="20261203162700 +0000" stop="20261203162800 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
     <desc>13e journéeSommaire Premier League.</desc>
@@ -497,196 +489,9 @@ Retransmission de matchs de l'Euro féminin de handball.</desc>
     <title>Bournemouth / Brighton &amp; Hove Albion</title>
     <desc>Football. Premier League. 13e journéeBournemouth / Brighton &amp; Hove Albion.</desc>
   </programme>
-  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Dokumentation</category>
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">S6 E24 — Mikel Arteta
-Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz von Mikel Arteta bei Arsenal. Es wird gezeigt, wie seine Kindheit und Fußballausbildung im baskischen San Sebastián sein Denken geformt haben.</desc>
-    <episode-num>S6 E24</episode-num>
-    <icon src="https://iptv-epg.org/images/DXkduwaFxyniyJ3fplHggj3nhU7WdCn4b8tgcggQ_IJG2WzClD-98cfWSKSHb1-1wtVa3VH0HQOx3OmqvAWu9HH1Go6QcWPyg7yERN3zWiMtlQbAlhF5jMQIW-_x4gaWulbJf91Ixn59v9LU74njG7JbWWdbsE6F" />
-    <title lang="de">PL: PL Stories (Arteta's Arsenal)</title>
-  </programme>
-  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="Willow2.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Abu Dhabi T10 League 2026: Champions vs Lions - 14th Match
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203163200 +0000" stop="20261203171500 +0000" channel="M+LaLigaTV.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Cuatro años han pasado desde la llegada de Zidane al banquillo del Real Madrid y este reportaje analiza su figura: su personalidad, liderazgo y su filosofía como entrenador. Desde sus orígenes en Marsella hasta convertirse en leyenda del fútbol. Entrevistas a ex compañeros, amigos y personas que han estado cerca y han convivido con él.</desc>
-    <icon src="https://iptv-epg.org/images/9a8WhSB8hvjSRhBgJOr4i6ZDSmKYwvuhxOVf9tT0IxbRscMupLhqlAyDOimOt0qh1hBgWv0yfHma5AjfM8v_VDgkVp1DproUzN9Fw6ZALyV2FfugeGWhjOXf_U6fUa05B9_h" />
-    <title lang="es">Los Misterios de Zidane</title>
-  </programme>
-  <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Im Zentrum steht die Zusammenfassung des aktuellen Topspiels der englischen Premier League.</desc>
-    <icon src="https://iptv-epg.org/images/HfmkX3Jwbi5Wy5f1JA5PTxL9M84Y2pNvJvmA-xzvN1NZ7vMPLly3BXqDkpemijNvhl1rRLGepbe2vO2V_oW0T3miEaQLyCpQivIvEP9RKoteXL_PBA_OEfScgY2W88wO8HP1dtQHfh9LXDD-NnnmI-W-ZPzwoT0" />
-    <title lang="de">PL: 90in30: LIV - SUN, 13. Spieltag</title>
-  </programme>
-  <programme start="20261203170000 +0000" stop="20261203180000 +0000" channel="Willow2.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">India Women vs Zimbabwe Women: 2nd ODI
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Pakistan vs Sri Lanka: 1st Test, Day 4
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
   <programme start="20261203170500 +0000" stop="20261203184700 +0000" channel="CanalPlusSport.fr">
     <title>Provence Rugby / Montauban</title>
     <desc>Rugby. Pro D2. 12e journéeProvence Rugby / Montauban.</desc>
-  </programme>
-  <programme start="20261203171500 +0000" stop="20261203175000 +0000" channel="M+LaLigaTV.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Segunda ronda
-El fútbol de todos (T26/27): Segunda ronda.</desc>
-    <icon src="https://iptv-epg.org/images/8XavfFjh51gtZgcHRH8rQsswmvkimPvAMJ2YF9L8o02wbdjy27-b6-O6KvHWYAAyx1yOEWEbNLngCpLsriaVW6eXaIQf1y3-VOCVxj8cSkxo10om4yI0JOkMhnE" />
-    <title lang="es">El fútbol de todos (T26/27)</title>
-    <live />
-  </programme>
-  <programme start="20261203171500 +0000" stop="20261203175000 +0000" channel="M+LaLigaTV2.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Segunda ronda
-El fútbol de todos (T26/27): Segunda ronda.</desc>
-    <icon src="https://iptv-epg.org/images/8XavfFjh51gtZgcHRH8rQsswmvkimPvAMJ2YF9L8o02wbdjy27-b6-O6KvHWYAAyx1yOEWEbNLngCpLsriaVW6eXaIQf1y3-VOCVxj8cSkxo10om4yI0JOkMhnE" />
-    <title lang="es">El fútbol de todos (T26/27)</title>
-    <live />
-  </programme>
-  <programme start="20261203171500 +0000" stop="20261203175000 +0000" channel="beINSPORTSMAX6.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261203173000 +0000" stop="20261203180000 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Im Zentrum steht die Zusammenfassung des aktuellen Topspiels der englischen Premier League.</desc>
-    <icon src="https://iptv-epg.org/images/HfmkX3Jwbi5Wy5f1JA5PTxL9M84Y2pNvJvmA-xzvN1NZ7vMPLly3BXqDkpemijNvhl1rRLGepbe2vO2V_oW0T3miEaQLyCpQivIvEP9RKoteXL_PBA_OEfScgY2W88wO8HP1dtQHfh9LXDD-NnnmI-W-ZPzwoT0" />
-    <title lang="de">PL: 90in30: CHE - CRY, 13. Spieltag</title>
-  </programme>
-  <programme start="20261203173000 +0000" stop="20261203180000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Pakistan vs Sri Lanka: 1st Test, Day 5
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203175000 +0000" stop="20261203180000 +0000" channel="Ligue1+.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <desc lang="en">Retrouvez les 30 plus beaux buts de Djibril Cissé en Ligue 1 McDonald's.</desc>
-    <icon src="https://iptv-epg.org/images/ZkICHcPje8OkU30_O-X2DUEdjvEWtwyuCGb_EqpuCFGNfnhmAbZKGQQdyho9Nq0Ozq5igU4dK3jt5pDVEoelULNl0G8L9kSQWt84CxH_ZM0PvNjWMa7U" />
-    <title lang="en">Best of Ligue 1</title>
-  </programme>
-  <programme start="20261203175000 +0000" stop="20261203195000 +0000" channel="M+LaLigaTV.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">La Copa del Rey, el torneo con más historia del fútbol español, repite formato con eliminatorias a partido único. El Barcelona es el equipo con más títulos en su haber (32), seguido por el Athletic (24) y el Real Madrid (20). Los azulgranas defienden corona.</desc>
-    <icon src="https://iptv-epg.org/images/UMbDULR5IATVgbUUiE-EI026ggDt_JilfHduEL15gh0BurlYaHuH8jOSm-Zf-cZzUlgAEjQAekLvdwJEHds-iD2yVePSX58DyJwgrYYLjsmAzVhv" />
-    <title lang="es">Copa del Rey Mapfre (T26/27): Real Ávila CF - Getafe CF</title>
-    <live />
-  </programme>
-  <programme start="20261203175000 +0000" stop="20261203200000 +0000" channel="M+LaLigaTV2.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">El CD At.Paso está descolgado en el Grupo 5 de 2ªRFEF pero los de La Palma confían en reeditar ante el Sevilla el buen resultado obtenido ante el Córdoba en primera ronda. Luis García Plaza rotará a los suyos ante las exigencias del calendario.</desc>
-    <icon src="https://iptv-epg.org/images/LFuVGKcV7hVi8tnlvMVwDB4Jr7jfZMITUicoeUdmtC413f2IiBzS5MZMzSHP_QrCw5rtPFHTNcILIO-pWmJqYM2VuNbNwXzVcBJgLOWiLH_QVjwA" />
-    <title lang="es">Copa del Rey Mapfre (T26/27): Atlético Paso - Sevilla</title>
-    <live />
-  </programme>
-  <programme start="20261203175000 +0000" stop="20261203194500 +0000" channel="beINSPORTSMAX6.fr">
-    <category lang="fr">Handball</category>
-    <desc lang="fr">Danemark v Espagne
-Retransmission de matchs de l'Euro féminin de handball.</desc>
-    <icon src="https://iptv-epg.org/images/QIDYKcWLVY6ivJ1NPsgUMzZfh6EpZ3VCbGzI-bDYazJ_6Ni7csNJAIf9Gex72xkfIEvzX9mp0s9Vu2qXmIBwJK0OVeVUaIKCQHmxrtYLkQwblPd2NVL9" />
-    <title lang="fr">Handball : Euro féminin</title>
-    <new />
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203194500 +0000" channel="Ligue1+2.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/QBrlJsXjelqoGc5yxRd-UOPNixzYmMqQXrNUFlxhXqdphOYe8fZaYBIKmH83CMQ_3bKEYY5gaYr89E6NViB19SFFrRGb8Qq88w30yygsaI7pCOJMCws4" />
-    <title lang="en">Ligue 1+ 2</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203210000 +0000" channel="Ligue1+3.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/HkJYEeN5i7Hsupb-8gDjUbRYxn5q7ol_5DYbB7ru7oJeR4EWSE-n483uDAWbIElR4XjyLoN9kiyfiwzw5Tak9FhoBgwWO5LfhUaor_eCYpY-1AL9eNXY" />
-    <title lang="en">Ligue 1+ 3</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203210000 +0000" channel="Ligue1+4.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/DlqhsYZyJzbC_7H--qyv8onP5-nMtf3vYQaHWOvyQ058QsThrF3vhWUjc5u6onoup7WvKnarSDGP82q5lwt691-llnqh09Av9Ho14GMGxVbmdoWF7pZP" />
-    <title lang="en">Ligue 1+ 4</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203210000 +0000" channel="Ligue1+5.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/9nvOX4eLlxEczSpgzpZ0br3ivfyC1SM9-iZOrAZCOFxF2XwnMHsF6y-dksz6FMQXwaNq9rXgx5BUp4kK_vu3rEAlw7dYi7bSpwCli-mOd9Krc3EKf8kF" />
-    <title lang="en">Ligue 1+ 5</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203182000 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2010</date>
-    <desc lang="de">Die großartigsten Solo-Tore von den Fußballern der Premiere League stehen im Mittelpunkt.</desc>
-    <icon src="https://iptv-epg.org/images/Nlj-JqHXJW2glk5NKTn5ktCZH4wtU1wJ3EFjaZ2qEAfSooQFt-9JLHVGTewHnyhGSQt8b0O9km1g_NO6liKnrNFh-jhvxaLWaRJQBaRCUDgL7upnlZtTBj4k5aEZubmYcALC9fxSFJmLO9KrZcI3tilG6fLKtA" />
-    <title lang="de">PL: The Greatest Solo Goals</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203190000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">ODI Tri -- Series 2026 -- Afghanistan vs. Zimbabwe: 2nd Match
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203220000 +0000" channel="blueSport1Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 1 Live</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203220000 +0000" channel="blueSport2Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 2 Live</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203220000 +0000" channel="blueSport3Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 3 Live</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203220000 +0000" channel="blueSport5Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 5 Live</title>
   </programme>
   <programme start="20261203181000 +0000" stop="20261203181200 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
@@ -696,120 +501,13 @@ Highlights of all the action from international cricket tournaments, where teams
     <title>Newcastle United / Manchester United</title>
     <desc>Football. Premier League. 13e journéeNewcastle United / Manchester United.</desc>
   </programme>
-  <programme start="20261203181500 +0000" stop="20261203193500 +0000" channel="beINSPORTSMAX5.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261203182000 +0000" stop="20261203185000 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Im Zentrum steht die Zusammenfassung des aktuellen Topspiels der englischen Premier League.</desc>
-    <icon src="https://iptv-epg.org/images/HfmkX3Jwbi5Wy5f1JA5PTxL9M84Y2pNvJvmA-xzvN1NZ7vMPLly3BXqDkpemijNvhl1rRLGepbe2vO2V_oW0T3miEaQLyCpQivIvEP9RKoteXL_PBA_OEfScgY2W88wO8HP1dtQHfh9LXDD-NnnmI-W-ZPzwoT0" />
-    <title lang="de">PL: 90in30: CHE - CRY, 13. Spieltag</title>
-  </programme>
-  <programme start="20261203184000 +0000" stop="20261203213000 +0000" channel="beINSPORTSMAX4.fr">
-    <category lang="fr">Volley-ball</category>
-    <desc lang="fr">Poitiers v Royan
-Suivez les rencontres de l'Alterna VOLSTAR, le championnat de France masculin de volley-ball.</desc>
-    <icon src="https://iptv-epg.org/images/XBW3X1wXTQc6sOeaFLonT0IWRz9WSxs8D-7nwjJfW_UzhQa1f-X2UAXUDw2e4KFDEM--3BBB5S5YMJKMa47BOFAK1UwXY9S9z8U8DGiPLKyo1kZIVpQG" />
-    <title lang="fr">Volley-ball : Alterna VOLSTAR</title>
-    <new />
-  </programme>
   <programme start="20261203184700 +0000" stop="20261203195000 +0000" channel="CanalPlusSport.fr">
     <title>Soir de rugby</title>
     <desc>Soir de rugby.</desc>
   </programme>
-  <programme start="20261203185000 +0000" stop="20261203192000 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Im Zentrum steht die Zusammenfassung des aktuellen Topspiels der englischen Premier League.</desc>
-    <icon src="https://iptv-epg.org/images/HfmkX3Jwbi5Wy5f1JA5PTxL9M84Y2pNvJvmA-xzvN1NZ7vMPLly3BXqDkpemijNvhl1rRLGepbe2vO2V_oW0T3miEaQLyCpQivIvEP9RKoteXL_PBA_OEfScgY2W88wO8HP1dtQHfh9LXDD-NnnmI-W-ZPzwoT0" />
-    <title lang="de">PL: 90in30: BRE - ARS, 13. Spieltag</title>
-  </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="Willow2.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Pakistan vs Sri Lanka: 3rd T20I
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Afghanistan vs Zimbabwe: 1st T20I
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203191500 +0000" stop="20261203195000 +0000" channel="M+LaLigaTV3.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Segunda ronda
-El fútbol de todos (T26/27): Segunda ronda.</desc>
-    <icon src="https://iptv-epg.org/images/8XavfFjh51gtZgcHRH8rQsswmvkimPvAMJ2YF9L8o02wbdjy27-b6-O6KvHWYAAyx1yOEWEbNLngCpLsriaVW6eXaIQf1y3-VOCVxj8cSkxo10om4yI0JOkMhnE" />
-    <title lang="es">El fútbol de todos (T26/27)</title>
-    <live />
-  </programme>
-  <programme start="20261203192000 +0000" stop="20261203195000 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Im Zentrum steht die Zusammenfassung des aktuellen Topspiels der englischen Premier League.</desc>
-    <icon src="https://iptv-epg.org/images/HfmkX3Jwbi5Wy5f1JA5PTxL9M84Y2pNvJvmA-xzvN1NZ7vMPLly3BXqDkpemijNvhl1rRLGepbe2vO2V_oW0T3miEaQLyCpQivIvEP9RKoteXL_PBA_OEfScgY2W88wO8HP1dtQHfh9LXDD-NnnmI-W-ZPzwoT0" />
-    <title lang="de">PL: 90in30: NEW - MUN, 13. Spieltag</title>
-  </programme>
-  <programme start="20261203193500 +0000" stop="20261203214500 +0000" channel="beINSPORTSMAX5.fr">
-    <category lang="fr">Basketball</category>
-    <category>Sports</category>
-    <desc lang="fr">Real Madrid v Barcelone
-A suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
-    <icon src="https://iptv-epg.org/images/bVuKUILl5EM8yJiEavk1uIr1NjdK9_PLTNCNj2YfJBYvOaC2v8gJeO4i3dXnzK6z7tGOs4TQgLUQ4iOcMjMcDWSwNlUL45zEoTOLi3IXWaLjXA4wXYbI" />
-    <title lang="fr">Basket-ball : Euroligue masculine</title>
-    <live />
-  </programme>
-  <programme start="20261203194500 +0000" stop="20261204000000 +0000" channel="beINSPORTSMAX6.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
   <programme start="20261203195000 +0000" stop="20261203200000 +0000" channel="CanalPlusSport.fr">
     <title>Avant-match Pro D2</title>
     <desc>Brive / BiarritzAvant-match Pro D2.</desc>
-  </programme>
-  <programme start="20261203195000 +0000" stop="20261203215600 +0000" channel="M+LaLigaTV.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">El estadio de la Victoria es el escenario del partido de la segunda ronda de la Copa del Rey que enfrenta a Real Jaén CF y Valencia CF.</desc>
-    <icon src="https://iptv-epg.org/images/7NH-zAt7BTa-DVBP6cz0R1EM7K_T0cUSJjMeKGW1ZV0yUvRVvB_1lmE22ID2oatdX8BBrTvCnYmFrdmYagsfakppcxYHzjzoShc7Sf43H1Kk-N2X" />
-    <title lang="es">Copa del Rey Mapfre (T26/27): Real Jaén CF - Valencia CF</title>
-    <live />
-  </programme>
-  <programme start="20261203195000 +0000" stop="20261203215000 +0000" channel="M+LaLigaTV3.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">La Copa del Rey, el torneo con más historia del fútbol español, repite formato con eliminatorias a partido único. El Barcelona es el equipo con más títulos en su haber (32), seguido por el Athletic (24) y el Real Madrid (20). Los azulgranas defienden corona.</desc>
-    <icon src="https://iptv-epg.org/images/yw5gubLKvts8z4TffBo2Jel8HQi7cZOirLtbs0CpLR1FoyxA9QT9MxS_fMeZI7cc05Gd6No9IGpmRvCSs0xSpWcC3Ddh1PgaFK5Oh0DFb0yQoDe1" />
-    <title lang="es">Copa del Rey Mapfre (T26/27): CD Coria - Málaga CF</title>
-    <live />
-  </programme>
-  <programme start="20261203195000 +0000" stop="20261203220000 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Aus dem Tottenham Hotspur Stadion in London.</desc>
-    <icon src="https://iptv-epg.org/images/FH4EdWvDsmsyUiD0v_3w7RYxAQRJnpkTxIoX1wBXAxKT8VE9ZKvFEy9jq-STUUunIfQYswKsuMcL4ijSQyrjhvx-tRxhtuPVAkjGX6QVGGtJavlJrfnz1LMr100nNubL3r_E_tLYwEo8EDGL1dSo6PjzUQjpft8" />
-    <title lang="de">Live PL: Tottenham Hotspur - FC Fulham, 13. Spieltag</title>
-    <live />
   </programme>
   <programme start="20261203195400 +0000" stop="20261203195500 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
@@ -823,301 +521,21 @@ A suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement 
     <title>Biarritz / Provence Rugby</title>
     <desc>Rugby. Pro D2. 13e journéeBiarritz / Provence Rugby.</desc>
   </programme>
-  <programme start="20261203200000 +0000" stop="20261203221000 +0000" channel="M+LaLigaTV2.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">La Copa del Rey, el torneo con más historia del fútbol español, repite formato con eliminatorias a partido único. El Barcelona es el equipo con más títulos en su haber (32), seguido por el Athletic (24) y el Real Madrid (20). Los azulgranas defienden corona.</desc>
-    <icon src="https://iptv-epg.org/images/2gE0pNw3re7EQGzjNJpbfhUN26QAWPC-COrP5kneHTec5nSzElfF2NcJrBGiHjY-vzspGXiY-DUOO_xNqnmlf9IYol6aywJwDijp7duHgyKWeyRA" />
-    <title lang="es">Copa del Rey Mapfre (T26/27): SD Amorebieta - CA Osasuna</title>
-    <live />
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="Willow2.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">South Africa vs Bangladesh - 1st Test, Day 2
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/scpQ9rzLQmlQIpjKzjbkSPMJH6f16YQSSALkBAbhnvFiHqAnhz_8XoYhwhDGyXhaZwJe62bxoFGltMZsTLp1Ix5UO1S5KetPd0uDq3CM5Ws" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">India vs West Indies - 2nd ODI
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/scpQ9rzLQmlQIpjKzjbkSPMJH6f16YQSSALkBAbhnvFiHqAnhz_8XoYhwhDGyXhaZwJe62bxoFGltMZsTLp1Ix5UO1S5KetPd0uDq3CM5Ws" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261204000000 +0000" channel="beINSPORTSMAX7.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261204000000 +0000" channel="beINSPORTSMAX8.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261204000000 +0000" channel="beINSPORTSMAX9.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261204000000 +0000" channel="blueSport4Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 4 Live</title>
-  </programme>
-  <programme start="20261203202500 +0000" stop="20261204002500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Siniaková - McNally, 3. kolo</title>
-    <desc>WTA 1000 Madrid: Siniaková - McNally, 3. kolo</desc>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261204010000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261204010000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261204010000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261204010000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261204010000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261204010000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261204000000 +0000" channel="Ligue1+3.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/HkJYEeN5i7Hsupb-8gDjUbRYxn5q7ol_5DYbB7ru7oJeR4EWSE-n483uDAWbIElR4XjyLoN9kiyfiwzw5Tak9FhoBgwWO5LfhUaor_eCYpY-1AL9eNXY" />
-    <title lang="en">Ligue 1+ 3</title>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261204000000 +0000" channel="Ligue1+4.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/DlqhsYZyJzbC_7H--qyv8onP5-nMtf3vYQaHWOvyQ058QsThrF3vhWUjc5u6onoup7WvKnarSDGP82q5lwt691-llnqh09Av9Ho14GMGxVbmdoWF7pZP" />
-    <title lang="en">Ligue 1+ 4</title>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261204000000 +0000" channel="Ligue1+5.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/9nvOX4eLlxEczSpgzpZ0br3ivfyC1SM9-iZOrAZCOFxF2XwnMHsF6y-dksz6FMQXwaNq9rXgx5BUp4kK_vu3rEAlw7dYi7bSpwCli-mOd9Krc3EKf8kF" />
-    <title lang="en">Ligue 1+ 5</title>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261203220000 +0000" channel="Willow2.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Australia Women vs New Zealand Women: 2nd T20I
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261203220000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Sports talk</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">S02 E17 — Episode 17
-Mickey Arthur joins Carlos Brathwaite and Nikhil to revisit Australia's Homeworkgate, building South Africa's world No. 1 side with Graeme Smith and the dramatic finish to Pakistan's Test series in the Caribbean.</desc>
-    <episode-num>S02 E17</episode-num>
-    <icon src="https://iptv-epg.org/images/20JheOaOfjgRd5q7SgRq1q_M7LkVurs9yDZxX27MrCfGZMcjlSXHd7iDx6yeFFqGMQxmdj-5TeRqQupEYVa2vezwEIDKkMQOOn1SPAPoRwM" />
-    <previously-shown />
-    <title lang="en">The Super Over</title>
-  </programme>
-  <programme start="20261203213000 +0000" stop="20261204010000 +0000" channel="beINSPORTSMAX4.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261203214500 +0000" stop="20261204000000 +0000" channel="beINSPORTSMAX5.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261203215000 +0000" stop="20261204045000 +0000" channel="M+LaLigaTV3.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">M+ LALIGA 3.</desc>
-    <icon src="https://iptv-epg.org/images/_Us6dvAmRL3ylfeQEprtFLO4TF2QDo_MP41N5StpKSpnM9PZloKxA7g12igtjaqc8IaHM65KaGkIqVUilx5nx8bB4J0uaLLn0_Fy9X7m8258ncJwdqw-iC9eF4s" />
-    <title lang="es">M+ LALIGA 3</title>
-  </programme>
   <programme start="20261203215200 +0000" stop="20261203220300 +0000" channel="CanalPlusSport.fr">
     <title>Après-match Pro D2</title>
     <desc>13e journée : Biarritz - Provence RugbyAprès-match Pro D2.</desc>
-  </programme>
-  <programme start="20261203215600 +0000" stop="20261203222600 +0000" channel="M+LaLigaTV.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <date>2026</date>
-    <desc lang="es">E15
-La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.</desc>
-    <episode-num>E15</episode-num>
-    <icon src="https://iptv-epg.org/images/_eAtT_9dgB1MOnzD1SEpF4bwB0H_hs_6eW_4C9l8L7xbkAHtDOqQAWrGArnlb_WSDczqbs92XjsexU4TsUxsTR9_svI5r1EdMfI6FbEJlyJlDYfsi6dLkxVXXvM" />
-    <title lang="es">LALIGA Show (T26/27)</title>
   </programme>
   <programme start="20261203215700 +0000" stop="20261203230000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Brentford / Arsenal</title>
     <desc>Football. Premier League. 13e journéeBrentford / Arsenal.</desc>
   </programme>
-  <programme start="20261203220000 +0000" stop="20261203223500 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">S2026
-Die Spieltags-Highlights der Premier League in kompakter Form.</desc>
-    <episode-num>S2026</episode-num>
-    <icon src="https://iptv-epg.org/images/PyIdxUQF0mX_28H2OW0wJGSnxkZ-pVEyZsg20bf3RKwmwtbQ-LeVx_2xI7Zll9JJge4D07b1cvcfIv49GVgwvbE1nNEIL5q5NVH6vH_PdeZOZuGNyEQVmT5l2-iF7zl8jKjzcPmbE06EDiC8xcEuDOjlA0sfPE8" />
-    <title lang="de">PL: Highlights Donnerstag, 13. Spieltag</title>
-  </programme>
-  <programme start="20261203220000 +0000" stop="20261203230000 +0000" channel="Willow2.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">India vs West Indies - 3rd ODI
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/scpQ9rzLQmlQIpjKzjbkSPMJH6f16YQSSALkBAbhnvFiHqAnhz_8XoYhwhDGyXhaZwJe62bxoFGltMZsTLp1Ix5UO1S5KetPd0uDq3CM5Ws" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203220000 +0000" stop="20261203223000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Abu Dhabi T10 League 2026: Bulls vs Aces - 28th Match
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203220000 +0000" stop="20261204020000 +0000" channel="blueSport1Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 1 Live</title>
-  </programme>
-  <programme start="20261203220000 +0000" stop="20261204020000 +0000" channel="blueSport2Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 2 Live</title>
-  </programme>
-  <programme start="20261203220000 +0000" stop="20261204020000 +0000" channel="blueSport3Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 3 Live</title>
-  </programme>
-  <programme start="20261203220000 +0000" stop="20261204020000 +0000" channel="blueSport5Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 5 Live</title>
-  </programme>
   <programme start="20261203220300 +0000" stop="20261203230000 +0000" channel="CanalPlusSport.fr">
     <title>Golf : Hero World Challenge</title>
     <desc>Hero World Challenge. 1er tour. Circuit américainGolf : Hero World Challenge.</desc>
   </programme>
-  <programme start="20261203221000 +0000" stop="20261204051000 +0000" channel="M+LaLigaTV2.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">M+ LALIGA 2.</desc>
-    <icon src="https://iptv-epg.org/images/kx8-EBLommHyqGaEAv1C_mm-LX5O8q6GnVZISN12510uAd-nL1tpD4OMTsbc4AOFPaMy2e52qM-jw2YlwzFM2rAJKNggZtLUItpcWgvO8jxFHVz12L2Ld7eDhM0" />
-    <title lang="es">M+ LALIGA 2</title>
-  </programme>
-  <programme start="20261203222600 +0000" stop="20261204002500 +0000" channel="M+LaLigaTV.es">
-    <category lang="es">Deportes</category>
-    <category lang="es">Sports</category>
-    <desc lang="es">Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
-    <title lang="es">LALIGA EA SPORTS (T26/27): Elche CF - Atlético de Madrid</title>
-  </programme>
-  <programme start="20261203223000 +0000" stop="20261203230000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Abu Dhabi T10 League 2026: Lions vs Champions - 29th Match
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203223500 +0000" stop="20261203230500 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2022</date>
-    <desc lang="de">Große Persönlichkeiten der Premier League stellen sich in The Big Interview spannenden Fragen.</desc>
-    <icon src="https://iptv-epg.org/images/sPtvLnSAH5PUPfRVwM4_YiJr7rTM01foeNqD7xrFOXeZvaBTQu3F3czqpNiLnfzW41PIRv3pZF3fnxF8p42glTJS6Gxci2OTyWCQDiF-Yc-iGzl8Yad90fyMEI8NPDFPNd9SO-gOicJzhQUTuG6BFDh8t-2wIvuQ" />
-    <title lang="de">PL: The Big Interview</title>
-  </programme>
   <programme start="20261203230000 +0000" stop="20261204000000 +0000" channel="LALIGATVBAR.es">
     <title>LALIGA TV BAR</title>
     <desc>LALIGA TV BAR</desc>
-  </programme>
-  <programme start="20261203230000 +0000" stop="20261204003000 +0000" channel="NOVASPORT2.cz">
-    <desc lang="cs">Sestřih z pražského šipkového turnaje ČEZ Czech Open 2026.</desc>
-    <title lang="cs">ČEZ Czech Open 2026</title>
-  </programme>
-  <programme start="20261203230000 +0000" stop="20261204000000 +0000" channel="Willow2.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">ODI Tri -- Series 2026 -- Bangladesh vs. Zimbabwe: 1st Match
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203230000 +0000" stop="20261203233000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Abu Dhabi T10 League 2026: Eagles vs. Tigers -- 30th Match
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203230500 +0000" stop="20261204010500 +0000" channel="SkySportPremierLeague.de">
-    <category lang="de">Sport</category>
-    <category>Sports</category>
-    <date>2026</date>
-    <desc lang="de">Aus dem Tottenham Hotspur Stadion in London.</desc>
-    <icon src="https://iptv-epg.org/images/FH4EdWvDsmsyUiD0v_3w7RYxAQRJnpkTxIoX1wBXAxKT8VE9ZKvFEy9jq-STUUunIfQYswKsuMcL4ijSQyrjhvx-tRxhtuPVAkjGX6QVGGtJavlJrfnz1LMr100nNubL3r_E_tLYwEo8EDGL1dSo6PjzUQjpft8" />
-    <title lang="de">PL: Tottenham Hotspur - FC Fulham, 13. Spieltag</title>
-  </programme>
-  <programme start="20261203231500 +0000" stop="20261204000000 +0000" channel="Ligue1+2.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/QBrlJsXjelqoGc5yxRd-UOPNixzYmMqQXrNUFlxhXqdphOYe8fZaYBIKmH83CMQ_3bKEYY5gaYr89E6NViB19SFFrRGb8Qq88w30yygsaI7pCOJMCws4" />
-    <title lang="en">Ligue 1+ 2</title>
-  </programme>
-  <programme start="20261203233000 +0000" stop="20261204000000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">Afghanistan vs. Zimbabwe: 2nd Test, Day 5
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261203233000 +0000" stop="20261204030000 +0000" channel="beINSPORTS3.us">
-    <category lang="en">Entertainment</category>
-    <category lang="en">Special</category>
-    <date>2005</date>
-    <desc lang="en">Sign off.</desc>
-    <icon src="https://iptv-epg.org/images/gJStwgQ29iOJa0EbAiG_dfz2dxmhtN0-DWOzqc1XLjyV96HmokwkZwjkxWojf5SPW6Kc8EjenXv9b63NXOGmPlnjAit2VGCHR90aHQKrSTU" />
-    <title lang="en">SIGN OFF</title>
   </programme>
   <programme start="20261204000000 +0000" stop="20261204050000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
@@ -1126,210 +544,6 @@ Highlights of all the action from international cricket tournaments, where teams
   <programme start="20261204000000 +0000" stop="20261204040000 +0000" channel="LALIGATVBAR.es">
     <title>LALIGA TV BAR</title>
     <desc>LALIGA TV BAR</desc>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204030000 +0000" channel="Ligue1+2.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <desc lang="en">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
-    <icon src="https://iptv-epg.org/images/BHX6PCE5eXkNbQdzurxRiU6_hSWxBIcVgmjHejqDTrVcIZaDHBlnlAWCJO3YpwZ3i2KXzAqx3dOalSd38_vZrrsruw7uzxqGwpx8nZIVie9C2E5Lbg" />
-    <title lang="en">Ligue 1+ 2</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204030000 +0000" channel="Ligue1+3.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <desc lang="en">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
-    <icon src="https://iptv-epg.org/images/c1ylYblOyfMfxpVRCI6fV-qh9S6O_dtor3wtmKEplUMvth29mQFP-5KXoCL-v4CEb1Wp-MdGiRZuiD4xciNRlyyd4hxT05GAmfw9JtNP0YONF1M4OQ" />
-    <title lang="en">Ligue 1+ 3</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204030000 +0000" channel="Ligue1+4.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/DlqhsYZyJzbC_7H--qyv8onP5-nMtf3vYQaHWOvyQ058QsThrF3vhWUjc5u6onoup7WvKnarSDGP82q5lwt691-llnqh09Av9Ho14GMGxVbmdoWF7pZP" />
-    <title lang="en">Ligue 1+ 4</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204030000 +0000" channel="Ligue1+5.fr">
-    <category lang="en">Magazine sportif</category>
-    <category lang="en">Sports</category>
-    <icon src="https://iptv-epg.org/images/9nvOX4eLlxEczSpgzpZ0br3ivfyC1SM9-iZOrAZCOFxF2XwnMHsF6y-dksz6FMQXwaNq9rXgx5BUp4kK_vu3rEAlw7dYi7bSpwCli-mOd9Krc3EKf8kF" />
-    <title lang="en">Ligue 1+ 5</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204003000 +0000" channel="MUTV.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <date>2026</date>
-    <desc lang="en">Premier League: Newcastle United v Manchester United
-Wes Brown and Phil Bardsley discuss our Premier League match against Newcastle United, plus exclusive post-match interviews.</desc>
-    <icon src="https://iptv-epg.org/images/8AFOavM0iwbbyyP9BoCCx9ewdXPWj9JDnqN5nb6fLkao3hK0B810akPr-GCa93BiANfJ61kUCbrXJVLybK1jA2fZbBRpTiAnTb6vO48O9fr6VLm4fF2xfkah5oexF_xGvWU6xnbBZvKf2DZCzmAABRIRzav5Y1UF-fwVhF9U2e5pzE_t4t2a6Jpjoh8gPbE7Gj7P5zfVr06d_A0R3h8UK2Q4yhto_Vmdb10LUtn9luuuqAYe6TId5ExyDzY1mJ19Ksi-qpFFTu1eCFuTbSrJH42Fmpb6GNy0zj6dLvWrs2xB2sef_pzszK_hh9KBPFdAj_oXcu4i" />
-    <title lang="en">Match Day Review</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204060000 +0000" channel="NOVASPORT3.cz">
-    <desc lang="cs">Záznam 11. kola německé fotbalové Bundesligy.</desc>
-    <title lang="cs">Hamburger SV - Bayern Mnichov</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="NOVASPORT4.cz">
-    <desc lang="cs">(14) Sestřih utkání 14. kola španělské fotbalové ligy LaLiga EA Sports.</desc>
-    <title lang="cs">La Liga Highlights</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204030000 +0000" channel="PremierSports1.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Ice Hockey</category>
-    <date>2026</date>
-    <desc lang="en">Colorado Avalanche at Detroit Red Wings
-The Detroit Red Wings and the Colorado Avalanche do battle in this NHL regular season matchup from Little Caesars Arena.</desc>
-    <icon src="https://iptv-epg.org/images/pU0TeM2gKFtd97HaGglkNaK4MAd2X87J3GW6O6OOdpOlGMXV3psh9_0T2X5Y6MH7D8tUR0tUM1ThflRis5ukezUitOh7fZfijVHv2SWPLvY4aEpYhUqSDzJmuwff2YkTfesilmCI_1UPjyEr0QKAKgsiJ16iThlV4GzAARiktSSWiWbeU7LoybFYUifvCJTqO17EXZtbVYBwO4U20JRXO32zj_xbb9Up0y-mK8sLtgV3c3MSfTHARBt8jZjQsEH74CqrMcJ_V3YlGM6RPjyavssi-XwmZK4HuBfrsgrJa_iK2y8Eh-hEPQlysleWOmvP0QqcAJDA" />
-    <title lang="en">NHL Hockey</title>
-    <live />
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204001500 +0000" channel="SkySportsCricket.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Cricket</category>
-    <date>2022</date>
-    <desc lang="en">2013: Australia v England
-At the 2013 ICC Women's Cricket World Cup in India, revisit England's contest with Australia during the Super Six stage of the competition.</desc>
-    <icon src="https://iptv-epg.org/images/0VJgAVfNKDMkS2OUoSEL4-pm--CsBtP7gKfROBlK6qZnbb3wAB0c0wL_GeDdPpIT-tSMVz6foOLze_ph74h7rg2PE2WBM_ASUEQh1oi37Q_N4-UhKWMZ9dn2oyE7GFIGZvshpSECvKwXv3eGdlXdKsuz1XoAdX7kiJye7FU1g9IIxXaqEFGG9DBVU3vOmhnImkmIPahtj4Z13BpEenqtN4eFBFvgCRo5BrA1JqEPf5UaCoTqroC-O8iL1TnPfk3G1oqIY9zZ7ybIbiRuRxNieLpyWbDoP6os6CotwtuH9TM0Xi1EHsxafY6KtJTCVkeplqnGtz29" />
-    <title lang="en">ICC Women's World Cup Cricket</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204020000 +0000" channel="SkySportsFootball.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <date>2022</date>
-    <desc lang="en">2015: Chelsea v Tottenham Hotspur
-A chance to relive a classic encounter as Chelsea and Tottenham Hotspur meet at Wembley in the final of the 2014-15 League Cup. The sides last met at this stage in the 2007-08 final.</desc>
-    <icon src="https://iptv-epg.org/images/MAVr0RfuuWJ_-ymk10nCWVufDFPyuJHMPkFMmfJzXZ-ZksWtWW73YDrt1VU1cg3Mismxrf3yBFalTStGUy9TUUKblWe5cIeox75xR2QmyK0O5qptXnccWoYPwtZPrx_jWrykBqoTWmr7xwrhBnHN72zsUDo4srqixizHmpfLEqNbnwr4IEHDUlVZD4OSYpnhRAvYwQYady83y8sfT1CAANvxhFNZsDP1Wazd1UZosQU2qm43CTH5nf52RWLFtUw4dYSG7wMJGzhcjXK-li65KfGtc3gQ4i-c9ZXzsjCJUliq0aVuzA1a05o9frtcw46__XH2588v" />
-    <title lang="en">EFL Cup Retro</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="SkySportsGolf.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Golf</category>
-    <date>2026</date>
-    <desc lang="en">Day 1: Highlights
-Day one of the DP World Tour's Capital.com Australian Open, held at Kingston Heath Golf Club in Melbourne. Rasmus Neergaard-Petersen reigns as champion.</desc>
-    <icon src="https://iptv-epg.org/images/Nn8fU0gT5eZaz0qygSBvQ2_V7gxFR01uL2_qvBS3HH5EFbfxq-kWMqeSP5Zzmd0SrXosGzBQrrUwWhr_GrRpq7aBE6GbkgJRp_Fuv4EK3JG36VokjvmXu8yoZseXJ2ii5-6s5_Z57AISVyRQgOii1qRoyRxvHHkMZIbcKtkUUpxDxODwb1t-cxdQRw8vtHYf9Ap7PvyT-uWiEbm8D5g8goojGc1obcFJctoVCPTleewMbvF84wu0Oit877NcQc5RzwqSclYzocd-4YcPpW8BK2vmxy6dC8YgxAes8l0YN8ISyZRmGypuNbktu5YZSKI4k7z_k6QZ" />
-    <title lang="en">Australian Open, DP World Tour Golf</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204051500 +0000" channel="SkySportsMainEvent.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">American Football</category>
-    <date>2026</date>
-    <desc lang="en">Kansas City Chiefs at Los Angeles Rams
-Los Angeles Rams and the Kansas City Chiefs launch week 13 of the 2026 NFL season with a match-up at SoFi Stadium. The 8-3 Chiefs fell to AFC leaders Buffalo last week.</desc>
-    <icon src="https://iptv-epg.org/images/dtiHNrFN1IeovvBGX9sAxj0ZwpTuEDe2B2IpiIGDIE2LYOp7Y8W4laVw_vc7gu62QqNG2rOH2husYwa6ccdaY108Rde2ExAdZ3JHJvFEWBjG8FqBwrMZzTIvRKiuCH0b8OhKOp1pqCsygf99EuwAniSyIBTGxjTKomZtwdK-9d-Dwx8c31f_ueRRgLxH41jMm6xOyicRGCliwfbEvoVb_JD_K9aw26-DzsihBfbRmar8AjDQDeOxjGdebvN33emiI1djdIHLShT02EO7h-ZJCFHMs0CCStc4_78fRKt0PEOF_iwsWPs7V2qtS0p_zu0frlWv7d8c" />
-    <title lang="en">NFL Football</title>
-    <live />
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204001500 +0000" channel="SkySportsMix.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Interview</category>
-    <date>2017</date>
-    <desc lang="en">S1 E29 — Christine Ohuruogu
-British athlete and Olympic gold medallist Christine Ohuruogu speaks about the individuals who have inspired her over the course of her life.</desc>
-    <episode-num>S1 E29</episode-num>
-    <icon src="https://iptv-epg.org/images/b3ihoO1HxXY1Wih7HxEQWrO-I0vC3O_iL6idMBjJgYWyP6IdQWg9-UOraTRCh1Ym2KIz4N1j2RK4hPpufT3aUBt-sx6wZFEXmU7xduYnsPBc3s-5FIT7IWLtNmJoOL9p-M9ZOq2eWMUxBOW0HBMYVMll0ZVeGEwRbjT4dLMCT768Pgc-8l0a1rkACh74ThpjUODX9OTHDNHFdUpLr6aBRBQBejciO6NuOUMW6s6imBUWGN7E3b_xuUeeGbFjflQSa1Hy6oYiGoWg2muqZ4M1RbPxQjjdXanyUOMv3XVGZgm_G-ZwGXCgT02v8PPt8xs3rIY7Xl7m" />
-    <title lang="en">My Icon</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="SkySportsNews.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Sports Talk</category>
-    <desc lang="en">Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers.</desc>
-    <icon src="https://iptv-epg.org/images/7HP9Ya2bV2ttbQDFTizzu6coTTO-PHeu6I0YpmqIjKTA3Xs_eP3RtuSvzggJjwTpLw752kEhRpK4mVrh8h_sW3Fz0u2IJYxXjgdarrqd1k77WPoOMGmjt7Ho55OcA_nkJL5WmTwTvkTL9lPbiDomcLGMleQtVvWW6qrBoqGCxX6Ome-zM0x1gqOI30emu3mCw3o1ImwNw0-vkPCTATTQeHeijsZuxRQj-wH26yBII5xGQhz4mWXmaMxmIz485Gblm1X4k3Elo0BqxTUWSMvwMFS5AfLusDViBviize9TCSVfHATYIuiKmwSnY5Womsb8-urLpe1U1MfcPcCcOwe0_pcM" />
-    <title lang="en">Sky Sports News</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="SkySportsTennis.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Tennis</category>
-    <date>2023</date>
-    <desc lang="en">2005: Roger Federer v Andre Agassi
-In the twilight of his career, Andre Agassi defied expectations by reaching the final at the 2005 US Open, coming up against Roger Federer. The American would go on to retire a year later.</desc>
-    <icon src="https://iptv-epg.org/images/jV93xH7dw4slC-McKNBHwEOb2S2B_jumd9PnEgZ2zTrnGTEVAEEcukoEBEp0pubMdSel9VG0N0gUBs1OOLBHqFyuna8IZe1Jjd7VKYAcQO6eytmutNuwjdTSLTOw-oL8VUv0PmmAexxAb_WFhyTT9QCsIOsbqs2JWgV8Q5rtsoIAUoA5wX931VrZ2qGf8Kxjrswo-AElrN8-65ZlU_4Ztz8vVaK0Kk0P09qU8hjhjQR-mbwsZWK9oID-Z8VW_HPZw3DSF1wpio9CRf2Eh7vgNWA-41h8M8Y4c6mF8ITxp02O-uKKtgU2Tt-xuZhS6RQNU8G6TwcI" />
-    <title lang="en">US Open Tennis Classic Matches</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204003000 +0000" channel="TNTSports1.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Triathlon</category>
-    <date>2026</date>
-    <desc lang="en">Dubai
-Highlights from the Dubai T100 Triathlon, featuring a scenic coastal course at Al Mamzar.</desc>
-    <icon src="https://iptv-epg.org/images/-XHd-t4dpQzcftL9r9E13ZAnYbWlyWFLieAWrFvF5yOkEaRw2tOex_s7TjrDx0-tNecGtVw1XudAR9pZRsDK8nESwEGZ6ptziJgc3NUtcDdk8Qw5HyDtl6VVDOXT_0yHhWYkdj1i0aN7EFWUCGhTejVqNnR5DIN_0kbc_f50kORiorCsqHsgQkgXdAevLfyVpP_2Rag8cw7q9siIHbrBl44lUj3KRdYmuvuJ8CcKQjAPkodThFPMG5i7l3aU_ttUzl0gCwDip9dsGLYG6JVOOZJVITcSBTsONw6xtU6y7tjwNyxCKCt6qE2caHoOrAHYkyumR_ML" />
-    <title lang="en">T100 Triathlon World Tour</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204003000 +0000" channel="TNTSports3.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Baseball</category>
-    <date>2014</date>
-    <desc lang="en">E7 — The Most Unbreakable Records We Ever Saw
-This episode of MLB Ultimate Lineup looks at the most unbreakable records we ever saw.</desc>
-    <episode-num>E7</episode-num>
-    <icon src="https://iptv-epg.org/images/JddoX_oZJqSGvxI98f_x_JTaXQ_SbAUc8F1w2DbGpvoK0r9hEtr26Una_ygY2BB-XELHHEJYMhqNFbP8l6VYisI_QgQnFC6X1epc7_AtRmuCd31SdB7k7lMYj4ATjv2kfn9bhgyPA_A_rYKsuXYsrB_nKcCwVyZF1zWW0-X5GEgD7cKI1r5jw8RFfZ46IHVUQ6jfDDMlugqgfdXAvq3aUwdQZCjZFnTMjsMG2pYqITBgR5uWJtEtNnh8RRMGqiLv8RsXi7iC70S-m_8LrhU1dbb56nVsRSoC_GCuJSucc-lKAeuR7S7otAzgLCTEjypc7XvQE_jI" />
-    <title lang="en">MLB Ultimate Lineup</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204003000 +0000" channel="TNTSports4.uk">
-    <category lang="en">Sports</category>
-    <category lang="en">Cricket</category>
-    <date>2026</date>
-    <desc lang="en">Gulf Giants v Abu Dhabi Knight Riders
-Highlights from the International League T20, a 20-over cricket tournament in the United Arab Emirates.</desc>
-    <icon src="https://iptv-epg.org/images/ULZNLM1BwfXcePR1CTI3vn77m0mualRF6NNY3pQx2jthJsVWo4KHBO9MBIG7_lQYADPwrtqFeUwcr1nm7FlmaDeZFRziLiYInk70O-EYrc9zWFrIsKNtUnt5k6Jhp_LOLL10EzbgdbllmQsniaOYbncd60yOZuOdAGKHGd89iTrQWeDDEYyxwHTBJJjbsBtSDPonE9bue-3Sg7cMFAmHdcxOAemXLIZaR_eEmDFTUwufxAoZUk1EomNoM5saOrZuZKncvj-kticSbiGjtOR-TYUv20VO9ww6qfZjUw4Gn2thbmMI76SkXE-EJD8fT6H3-re1IzuM" />
-    <title lang="en">International League T20</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204060000 +0000" channel="TNTSportsUltimate.uk">
-    <category lang="en">Entertainment</category>
-    <desc lang="en">This is TNT Sports Ultimate; the home of the Champions League, Europa League, Premier League and Gallagher Premiership in stunning 4K.</desc>
-    <icon src="https://iptv-epg.org/images/5P2uqwuxFsOzZPew7p9iNTtnBee12hAQ2AlP3LKiVf4BW9GNLZYN9Y12uSpupZh64u_Glu3wQxRpz6JJ8OzIglCA0tbxyGWz99Cpnv0a7Y2E6T9OOvAmqZAMM5iCt5pRdoq0PofoUAGhq4vWUcrf_3O9XikLjn7OUAEiIGjVeXU9NZdATMzeSYUQvMhVEbn8QN8U4NQ8oPV2wYTMG6y0ZNwPiEE7Qk3iKA14AIjnBjuE6SP8Vp8UtDLzpSV-wgcBr7m3vHIplQpsdrLaLDYTOj5sjH23ShB1oeaCvP2O6xMn8GbxbNBuWLtkeZ-9HDDPD-WbetNUkfr09P50axG0FW4" />
-    <title lang="en">This is TNT Sports Ultimate</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="Willow2.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">ODI Tri-Series 2026: Pakistan vs England - 2nd Match
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="WillowSports.us">
-    <category lang="en">Cricket</category>
-    <category lang="en">Series</category>
-    <category>Sports</category>
-    <desc lang="en">South Africa vs Bangladesh - 1st Test, Day 5
-Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
-    <icon src="https://iptv-epg.org/images/scpQ9rzLQmlQIpjKzjbkSPMJH6f16YQSSALkBAbhnvFiHqAnhz_8XoYhwhDGyXhaZwJe62bxoFGltMZsTLp1Ix5UO1S5KetPd0uDq3CM5Ws" />
-    <previously-shown />
-    <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204040000 +0000" channel="beINSPORTSMAX5.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204040000 +0000" channel="beINSPORTSMAX6.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204040000 +0000" channel="beINSPORTSMAX7.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204040000 +0000" channel="beINSPORTSMAX8.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204040000 +0000" channel="beINSPORTSMAX9.fr">
-    <category lang="fr">Magazine sportif</category>
-    <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
-    <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204040000 +0000" channel="blueSport4Live.ch">
-    <category lang="de">Sports</category>
-    <title lang="de">blue Sport 4 Live</title>
   </programme>
   <programme start="20261204000500 +0000" stop="20261204030500 +0000" channel="NOVASPORT1.cz">
     <desc lang="cs">Přímý přenos utkání zámořské hokejové ligy NHL (v přest.: NHL News).</desc>
@@ -1366,10 +580,6 @@ Gary Neville joins former teammate Teddy Sheringham to look back at the career o
     <episode-num>S5 E1</episode-num>
     <icon src="https://iptv-epg.org/images/vhbEUkM_xcjlYJJaWHKqEEnXtBMt0lg-I9Lwi6G4_xaQSU-CjjXQyI83Lepip_FXiMwJGqco85wR9HmulPYUwsrJBQKvP0GQzOfIZj2uXecGwlyzrxI5AFi40J3h1h90JtD1fa0bKbY0Yq7n70wNpQQUTaiBGcL0MaNv9RH-vtXIX8h2rvunWQV-4srvJkihsuaB2rOCInziAoZSRRpQ47sqDZkTwbn0ojvZD2VLZ0vnpbbLjJW0seJsMi6n2oc4YmxtMZLB-rdaTkG8ZiIPpraTK3ywGDZFvmFigoCPybtg8yvx64vXdAfAlfWW3S9Q6Dbx2x0x" />
     <title lang="en">Gary Neville's Soccer Box</title>
-  </programme>
-  <programme start="20261204002500 +0000" stop="20261204005500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid - Siniaková - McNally, 3. kolo</title>
-    <desc>WTA 1000 Madrid - Siniaková - McNally, 3. kolo</desc>
   </programme>
   <programme start="20261204002500 +0000" stop="20261204005500 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
@@ -1515,10 +725,6 @@ Verslag van de wedstrijd Crystal Palace - Real Sociedad, gespeeld in de competit
     <icon src="https://iptv-epg.org/images/7PCSzXLfmJoCMxMLZKEPxkLHTPd22DhF4aF9iOVDknZYt_vZOivA-1-W8VGVlfuw2gCM1v1qIVb75Qq5S5-YbbyhIDWoT-Fgmhe3d4Akl9VtRK3T1GnmkaYGwPJtkWCBmUCiAaPtwCAlIMGhG0ymiX9xDpdeYBBNISpSI6ElZsbrhvHwXJcrNl1x6bVOiy3Ar8shgMKXLkCSV2XsgEsfBaZP67wsKppIrEoZiJSnbu5TmsoCxHKN1kar2MQ36XIs9N5AI9wSpUADyFpHr9lo7qMwp5EPiRDhzhMTXSTnnwoM0FNs-I4" />
     <title lang="nl">UEFA Europa League</title>
   </programme>
-  <programme start="20261204005500 +0000" stop="20261204023500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Sierra - Plíšková, osmifinále</title>
-    <desc>WTA 1000 Madrid: Sierra - Plíšková, osmifinále</desc>
-  </programme>
   <programme start="20261204005500 +0000" stop="20261204024500 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
     <category lang="es">Sports</category>
@@ -1533,30 +739,6 @@ Verslag van de wedstrijd Crystal Palace - Real Sociedad, gespeeld in de competit
 Join Sky F1's leading voices as they discuss the top stories coming out of media day in the build-up to the Abu Dhabi Grand Prix.</desc>
     <icon src="https://iptv-epg.org/images/Nd1l92US47vwF7T1sWS_hlEoMMHKgEeFJf-7_g2N5P57MsfXg_bH8XsMbekdVU8Er0kfU7A0kRe2SnR48F2t6mL6YVaXGxhqXhX51DX0NXzuXXaGgqoe1wfPlrfoGECx0kGLNyqXKm1Fl60gFvu2iEj8brWdb3wx7vcbyvS6FT_FkgJeBvhsv8k7wh7-b_xhGEb__w-Ub1bbEXR9AkoqA1DC6njH7i6spO6TECPSN1cKBgMCG8DH1A0yzRVwWghDE9Bb9pc3DhPkPlw4QJFbGQgA2GyOUZo44nBInIxNw83hMVzFurIZB1fIBYr5Kb9uU5E-PwqM" />
     <title lang="en">Formula 1</title>
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261204010000 +0000" stop="20261204013000 +0000" channel="MUTV.uk">
     <category lang="en">Sports</category>
@@ -1764,30 +946,6 @@ Featuring all the action and highlights from Formula 1 racing.</desc>
     <desc lang="nl">Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.</desc>
     <icon src="https://iptv-epg.org/images/aFl8TDXvLA1KSFIfyDVhCoz_kPhH2GrdoexZoprOSM6nrf4zSsbIfCvvSx4kerpQH18H2t4Fn8_VaXG5S957_IZAuU7ZMOdvZeBlytLUjlohYMZMSrW_5vdUC6r91gXLoASkpMTk0ksAAXWI_Z02UH0YJqqPGi1SUgmXEUN5qo7KQOm6r1EPy5ibgYYm11BgXSGElEKnQJIVHenkT2aOV5RPpVfbvmSl6ZJ00StJ9x7xHeUHqVsLIcZwRDlREYjOZJ3zTMdrSWo2HSDpmyyJSTjpQHAh2RvWhliSKxvqxIJ7-g7ZOCLS0gZQE8Xfv6KPVw" />
     <title lang="nl">Play Sports</title>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204050000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204050000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204050000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204050000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204050000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204050000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261204020000 +0000" stop="20261204021500 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
@@ -2015,10 +1173,6 @@ Highlights of all the action from international cricket tournaments, where teams
     <icon src="https://iptv-epg.org/images/hk4j4pBFSU5U06Ck4vlSBYOp97MpW8cNKzh5--Je622cf-2DsmyOG5sR6qBLVmAZAU5fp-4L1RwDJGU84atP-FjW9XJm683NRR8lBr4IcRA" />
     <previously-shown />
     <title lang="en">Cricket Highlights</title>
-  </programme>
-  <programme start="20261204023500 +0000" stop="20261204050000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Nosková - Gauff, osmifinále</title>
-    <desc>WTA 1000 Madrid: Nosková - Gauff, osmifinále</desc>
   </programme>
   <programme start="20261204023700 +0000" stop="20261204053500 +0000" channel="PlaySports3.be">
     <category lang="nl">Sport</category>
@@ -2550,34 +1704,6 @@ Professional fighters from around the globe compete against each other in a prom
     <desc lang="es">M+ LALIGA 3.</desc>
     <icon src="https://iptv-epg.org/images/_Us6dvAmRL3ylfeQEprtFLO4TF2QDo_MP41N5StpKSpnM9PZloKxA7g12igtjaqc8IaHM65KaGkIqVUilx5nx8bB4J0uaLLn0_Fy9X7m8258ncJwdqw-iC9eF4s" />
     <title lang="es">M+ LALIGA 3</title>
-  </programme>
-  <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Siniaková - McNally, 3. kolo</title>
-    <desc>WTA 1000 Madrid: Siniaková - McNally, 3. kolo</desc>
-  </programme>
-  <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261204050000 +0000" stop="20261204060800 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
@@ -3665,34 +2791,6 @@ A review of the second Test between New Zealand and India at Hagley Oval in Chri
     <title>Football : Premier League</title>
     <desc>Football. Premier League. 13e journéeFootball : Premier League.</desc>
   </programme>
-  <programme start="20261204080000 +0000" stop="20261204103000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Plíšková - Mertens, 3. kolo</title>
-    <desc>WTA 1000 Madrid: Plíšková - Mertens, 3. kolo</desc>
-  </programme>
-  <programme start="20261204080000 +0000" stop="20261204110000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204080000 +0000" stop="20261204110000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204080000 +0000" stop="20261204110000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204080000 +0000" stop="20261204110000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204080000 +0000" stop="20261204110000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204080000 +0000" stop="20261204110000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
   <programme start="20261204080000 +0000" stop="20261204103000 +0000" channel="LALIGATVBAR.es">
     <title>LALIGA TV BAR</title>
     <desc>LALIGA TV BAR</desc>
@@ -4593,10 +3691,6 @@ The women's 7.5km sprint opens the World Cup weekend in Hochfilzen, deep in Tyro
     <icon src="https://iptv-epg.org/images/GAqNxgcwzpfeiAI25173uFMRMdSW1IYGAQMFrqaLyk_DJFi-_ZIa8_4RgMlDCFQkSYJVMMoIpvQHm5hP5LUoPoo06sWxjGuBWG7S0uiz4Fr8zXFIK6OR" />
     <title lang="en">Ma super Ligue 1</title>
   </programme>
-  <programme start="20261204103000 +0000" stop="20261204121000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Sabalenka - Cristian, 3. kolo</title>
-    <desc>WTA 1000 Madrid: Sabalenka - Cristian, 3. kolo</desc>
-  </programme>
   <programme start="20261204103000 +0000" stop="20261204110000 +0000" channel="LALIGATVBAR.es">
     <title>Tiempo de revisión</title>
     <desc>Análisis en profundidad de jugadas de Primera y Segunda División por parte del Comité Técnico de Árbitros.</desc>
@@ -4745,30 +3839,6 @@ The F2 grid take to the track for the season's final qualifying session at Yas M
     <icon src="https://iptv-epg.org/images/74BdK88-PbbupNDyeXtSBhJ0iWU3JxoXRY92LI-XVGtdwydoO5cvxKkZDaIegbzNREvMZiCGygqzV3GMDEbgPBYgCDYxvx3S6JHs0vibS2XIsLlH7zhbUOpqmODr9lyVd5-E9oi-T8_HSGcAyJaUP9tz02aUS2UK_ZEYoW-OyjKMvqhfzvr4jMEozW7j-L5dDA-vZ7ltdB55MIpamWEbLgpg5TUZuC2EWJyHRcBeQavqIlg6ZcxAihien9HWogJIMtzYaP-E5e2fh9RG20ofTWBBpJRdRHMp8LZqLBwd5bJBzO21ONG8UJv-E2aoXSBvHhWbQLEY" />
     <title lang="en">FIA Formula 2 Championship</title>
     <live />
-  </programme>
-  <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261204110000 +0000" stop="20261204120000 +0000" channel="LALIGATVBAR.es">
     <title>Sorteo Copa Del Rey</title>
@@ -5331,10 +4401,6 @@ Highlights of all the action from international cricket tournaments, where teams
     <desc lang="cs">Záznam utkání o 11. místo mezinárodního ragbyového turnaje Nations Championship 2026.</desc>
     <title lang="cs">Itálie - Fidži</title>
   </programme>
-  <programme start="20261204121000 +0000" stop="20261204140500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Samson - Bondar, 3. kolo</title>
-    <desc>WTA 1000 Madrid: Samson - Bondar, 3. kolo</desc>
-  </programme>
   <programme start="20261204121000 +0000" stop="20261204121500 +0000" channel="SkySportsF1.uk">
     <category lang="en">Sports</category>
     <category lang="en">Motorsport</category>
@@ -5796,30 +4862,6 @@ Run two of the women's skeleton at the Innsbruck World Cup, as the sliders take 
     <icon src="https://iptv-epg.org/images/Z55rKyOY2djOeI5BskBW9CtLqJVGRh1ajKzAPCX_jQNfKllb1-7OcqHgBq9cedFkQr_GBvSd06HUTxpn-Lr9UbwqABpfpqwE2uY55BQE9SuiQrjilHaLdpPBkanXGbqBOIdv" />
     <title lang="es">Informe Plus+. Canito. El ídolo rebelde</title>
   </programme>
-  <programme start="20261204140000 +0000" stop="20261204170000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204140000 +0000" stop="20261204170000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204140000 +0000" stop="20261204170000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204140000 +0000" stop="20261204170000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204140000 +0000" stop="20261204170000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204140000 +0000" stop="20261204170000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
   <programme start="20261204140000 +0000" stop="20261204160000 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga</title>
     <desc>El campeonato de la regularidad del fútbol español vuelve a contar con una colección de estrellas. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
@@ -5961,10 +5003,6 @@ Highlights of all the action from international cricket tournaments, where teams
   <programme start="20261204140000 +0000" stop="20261204180000 +0000" channel="blueSport5Live.ch">
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 5 Live</title>
-  </programme>
-  <programme start="20261204140500 +0000" stop="20261204154500 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Sierra - Plíšková, osmifinále</title>
-    <desc>WTA 1000 Madrid: Sierra - Plíšková, osmifinále</desc>
   </programme>
   <programme start="20261204140500 +0000" stop="20261204143000 +0000" channel="Ligue1+.fr">
     <category lang="en">Magazine sportif</category>
@@ -6189,11 +5227,6 @@ La previa de cada jornada de LaLiga. Además, el espacio se complementa con entr
     <icon src="https://iptv-epg.org/images/_eAtT_9dgB1MOnzD1SEpF4bwB0H_hs_6eW_4C9l8L7xbkAHtDOqQAWrGArnlb_WSDczqbs92XjsexU4TsUxsTR9_svI5r1EdMfI6FbEJlyJlDYfsi6dLkxVXXvM" />
     <title lang="es">LALIGA Show (T26/27)</title>
   </programme>
-  <programme start="20261204150000 +0000" stop="20261204160000 +0000" channel="LALIGATVBAR2.es">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
   <programme start="20261204150000 +0000" stop="20261204164500 +0000" channel="Ligue1+2.fr">
     <category lang="en">Magazine sportif</category>
     <category lang="en">Sports</category>
@@ -6385,10 +5418,6 @@ Blackburn Rovers play host to Charlton Athletic at Ewood Park in the Sky Bet Cha
     <desc lang="cs">Záznam utkání o 7. místo mezinárodního ragbyového turnaje Nations Championship 2026.</desc>
     <title lang="cs">Skotsko - Argentina</title>
   </programme>
-  <programme start="20261204154500 +0000" stop="20261204181000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Nosková - Gauff, osmifinále</title>
-    <desc>WTA 1000 Madrid: Nosková - Gauff, osmifinále</desc>
-  </programme>
   <programme start="20261204154500 +0000" stop="20261204161500 +0000" channel="NOVASPORT3.cz">
     <desc lang="cs">(18) Sestřih utkání anglických fotbalových lig EFL.</desc>
     <title lang="cs">EFL Highlights</title>
@@ -6405,11 +5434,6 @@ Birmingham City play host to Bolton at St Andrew's in the Sky Bet Championship.<
   <programme start="20261204160000 +0000" stop="20261204180000 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga</title>
     <desc>El campeonato de la regularidad del fútbol español vuelve a contar con una colección de estrellas. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
-  </programme>
-  <programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="LALIGATVBAR2.es">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261204160000 +0000" stop="20261204163000 +0000" channel="MUTV.uk">
     <category lang="en">Sports</category>
@@ -6728,35 +5752,6 @@ Retransmission d'un match du championnat de Turquie de football, appelé Süper 
     <icon src="https://iptv-epg.org/images/Ecqtw1AZ4vi4gDKtVaD1XeDdre6TYsrtSmkd76gJyHdMJXfTnf9aEn_6xchmD_XiuNNLzOf20pUnS51tZKCz76nY1Hj6WsZZjIL2D1kKTSA8e3ZBIiMG" />
     <title lang="fr">Football : Süper Lig</title>
     <live />
-  </programme>
-  <programme start="20261204170000 +0000" stop="20261204200000 +0000" channel="CANAL+ Sport 3 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204170000 +0000" stop="20261204200000 +0000" channel="CANAL+ Sport 4 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204170000 +0000" stop="20261204200000 +0000" channel="CANAL+ Sport 5 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204170000 +0000" stop="20261204200000 +0000" channel="CANAL+ Sport 6 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204170000 +0000" stop="20261204200000 +0000" channel="CANAL+ Sport 7 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204170000 +0000" stop="20261204200000 +0000" channel="CANAL+ Sport 8 HD.sk">
-    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
-    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
-  </programme>
-  <programme start="20261204170000 +0000" stop="20261204180000 +0000" channel="LALIGATVBAR2.es">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261204170000 +0000" stop="20261204171500 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
@@ -7101,11 +6096,6 @@ Run two of the men's downhill at the FIS Alpine Skiing World Cup in Beaver Creek
     <title>LaLiga Show</title>
     <desc>La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.</desc>
   </programme>
-  <programme start="20261204180000 +0000" stop="20261204190000 +0000" channel="LALIGATVBAR2.es">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
   <programme start="20261204180000 +0000" stop="20261204190000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -7270,10 +6260,6 @@ Hoogtepunten en samenvattingen van de wedstrijden uit de Duitse Bundesliga.</des
     <episode-num>E11</episode-num>
     <icon src="https://iptv-epg.org/images/-7__pS65JRDIGIw0p1biqx23S89bSNxH9K66HZmedD_WeiDISQ2yoqw4B9gIdfjaiOtGQUx_OfXfyS44w_WjkY4M-ZwRElWauZJB5raFziyMUwi6lGAnoQGhZuThhtv9ePkELGK_lo11TtwUQUDeCTX_yZjyT_P4viziFaYk9wr4jKVtr-fFWXYun3zyiWrDPSYGoNMiBWVQvwPK4MHJeR3g9R_6dw_lWK8JAjv7aLEzVRG8ohtxiAxWK4wdc7hRAoObUOJk3NS45x17VSv4BoLlDlG04FRRLNuP-yNweueEXYW0Bag" />
     <title lang="nl">Bundesliga Highlights</title>
-  </programme>
-  <programme start="20261204181000 +0000" stop="20261204202000 +0000" channel="CANAL+ Sport 2 HD.sk">
-    <title>WTA 1000 Madrid: Potapova - Rybakina, osmifinále</title>
-    <desc>WTA 1000 Madrid: Potapova - Rybakina, osmifinále</desc>
   </programme>
   <programme start="20261204181000 +0000" stop="20261204181200 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
@@ -7578,11 +6564,6 @@ Nieuws over de Duitse eerste divisie: de Bundesliga.</desc>
   <programme start="20261204190000 +0000" stop="20261204210000 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga</title>
     <desc>El campeonato de la regularidad del fútbol español vuelve a contar con una colección de estrellas. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
-  </programme>
-  <programme start="20261204190000 +0000" stop="20261204200000 +0000" channel="LALIGATVBAR2.es">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261204190000 +0000" stop="20261204200000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
@@ -7994,11 +6975,6 @@ Vanuit het Stade Joseph Marien in Vorst, België.</desc>
     <title>Oyonnax / Grenoble</title>
     <desc>Rugby. Pro D2. 13e journéeOyonnax / Grenoble.</desc>
   </programme>
-  <programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="LALIGATVBAR2.es">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
   <programme start="20261204200000 +0000" stop="20261204220000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -8131,11 +7107,6 @@ Revisit a standout match from yesterday's action at the ATP Finals in Turin.</de
   <programme start="20261204210000 +0000" stop="20261204213000 +0000" channel="LALIGATVBAR.es">
     <title>Post LaLiga EA Sports</title>
     <desc>Todos los detalles del postpartido de LaLiga Santander.</desc>
-  </programme>
-  <programme start="20261204210000 +0000" stop="20261204220000 +0000" channel="LALIGATVBAR2.es">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261204210000 +0000" stop="20261205000000 +0000" channel="Ligue1+2.fr">
     <category lang="en">Magazine sportif</category>
@@ -8346,11 +7317,6 @@ Vanuit het Hill Dickinson Stadium in Liverpool, Engeland.</desc>
   <programme start="20261204220000 +0000" stop="20261205000000 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga</title>
     <desc>El campeonato de la regularidad del fútbol español vuelve a contar con una colección de estrellas. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
-  </programme>
-  <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="LALIGATVBAR2.es">
-    <title>No Data</title>
-    <desc>https://iptv-epg.org/help</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
@@ -18007,6 +16973,34 @@ Die Spieltags-Highlights der Premier League in kompakter Form.</desc>
     <icon src="https://iptv-epg.org/images/PyIdxUQF0mX_28H2OW0wJGSnxkZ-pVEyZsg20bf3RKwmwtbQ-LeVx_2xI7Zll9JJge4D07b1cvcfIv49GVgwvbE1nNEIL5q5NVH6vH_PdeZOZuGNyEQVmT5l2-iF7zl8jKjzcPmbE06EDiC8xcEuDOjlA0sfPE8" />
     <title lang="de">PL: Highlights Samstag, 14. Spieltag</title>
   </programme>
+  <programme start="20261206050000 +0000" stop="20261206070500 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 1000 Madrid: Siniaková, Townsend - M. Andreeva, Shnaider, finále čtyřhry</title>
+    <desc>WTA 1000 Madrid: Siniaková, Townsend - M. Andreeva, Shnaider, finále čtyřhry</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206080000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206080000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206080000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206080000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206080000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206080000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
   <programme start="20261206050000 +0000" stop="20261206064500 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
     <desc>La Premier League sur Canal+.</desc>
@@ -18888,6 +17882,10 @@ Highlights of all the action from international cricket tournaments, where teams
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 4 Live</title>
   </programme>
+  <programme start="20261206070500 +0000" stop="20261206090000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 1000 Řím: Ostapenko - Cirstea, 1. čtvrtfinále</title>
+    <desc>WTA 1000 Řím: Ostapenko - Cirstea, 1. čtvrtfinále</desc>
+  </programme>
   <programme start="20261206071500 +0000" stop="20261206091000 +0000" channel="NOVASPORT5.cz">
     <desc lang="cs">Záznam 13. kola nejvyšší francouzské fotbalové ligy Ligue 1 McDonald's.</desc>
     <title lang="cs">Lille OSC - AJ Auxerre</title>
@@ -19045,6 +18043,30 @@ Action from the men's super G at the FIS Alpine Skiing World Cup in Beaver Creek
 Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.</desc>
     <icon src="https://iptv-epg.org/images/SOC6RgNs-a_V5Bk0rDZoNFb2IreUiPcBPDYM6s4cqBk9Gyy5SosAsqqjOUMrpeGTphQoin4L-DzXOxaq29DXJVvqg2XWNtkgQiBnW_acDmLDxifbMzeyT-4CdPw1w6HL7zPhBH38thUHHF57diJfcDPRXND2pII5qQgaTKg43p6YlOWPNXVxTU0re72yi4k7AID5WoW55qXkM0ecydCASpbjbyqcS3uTbB-iSIPb4LT9qA81pbtQCcjjq9ggoDbAg9lq0Cu1sGU-EuTqclNKInDm6lfKOG8XG5BOISSC7bdfMYlMoZA" />
     <title lang="nl">MotoGP</title>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206110000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206110000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206110000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206110000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206110000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206110000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261206080000 +0000" stop="20261206082800 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
@@ -19362,6 +18384,10 @@ Golfer Michael Campbell discusses the individuals that have inspired him over th
     <desc lang="es">Laurie Cunningham llegó al Real Madrid como el fichaje más caro de su historia a finales de los 70. Tenía un talento y unas condiciones físicas excepcionales, pero un pisotón quebró un dedo de su pie y también su carrera. Cunningham, que creció en Londres dentro de una familia de inmigrantes jamaicanos, fue uno de los primeros jugadores negros que destacó en Inglaterra, donde se enfrentó a un racismo descarnado. Esta es la poco conocida historia de un apasionado de la moda y el baile, de una leyenda del Rayo Vallecano, que terminó su vida en un accidente de tráfico del que se cumplieron 35 años en julio pasado.</desc>
     <icon src="https://iptv-epg.org/images/yFv-K1zUAv2BCez-yYtJIvlv-wu9EWOHqFZjASXI59aK4jy2HhUBEeapJNomMmeF0faVZxyGpxAddTwcgbkeLwp6-GD5GDzY0TRpOjRK2PwIIyQdmQrz44bpmqknvz91nTtb" />
     <title lang="es">Informe Plus+. Laurie Cunningham. Un estilo diferente</title>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206114000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 1000 Řím: Gauff - M. Andreeva, 2. čtvrtfinále</title>
+    <desc>WTA 1000 Řím: Gauff - M. Andreeva, 2. čtvrtfinále</desc>
   </programme>
   <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga</title>
@@ -20021,6 +19047,30 @@ Ted Kravitz is live as he gathers reaction from inside the paddock and reviews a
     <icon src="https://iptv-epg.org/images/t0Dzw3jnfAbygyh9pFfTFvQTvqGEDnWNghlcSlfs2OpXdxW7ZESOHWkX_QkIPMFyCkBVUBDYBIQZTE6CTK8qwJ3U491ThwpaA39aUngq06KDkzRpV5xIZ2Uky0wQIkejJbcnKQpo-oSGrc9mJj8raHaEjPWtrZBGxgXBEu3fuasiVgOD_FRbG1W3-_rk3_dBz1iiMZoYeeEw8h4wW-bJRZYN3yqT1oNK4wN8CjvE4o5LJNFjC6-ZQTQTTrY9RtGQfULQM2p8dRxqUSR00_HKl_HTsPClFJgGhw_yFq_FU2n1ni_J0t-WbP3xahbGIviLVLKDgbwh" />
     <title lang="en">Ted's Notebook</title>
   </programme>
+  <programme start="20261206110000 +0000" stop="20261206140000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206135500 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206140000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206140000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206140000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206140000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
   <programme start="20261206110000 +0000" stop="20261206120000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -20303,6 +19353,10 @@ In the pre-match build-up to Super Sunday, stay up to speed with all the latest 
 Highlights from the second round of the Emirates FA Cup.</desc>
     <icon src="https://iptv-epg.org/images/RZtXD5YmD9yn6SriaUbY6r4lmHG63XNZn69y1PumGu4p2sKlK2EPiWSXj-R0VUQM2a8NylYNVZTspcwLvOadMs2UTQTF-52xTakzAgws1TIrP-BQX0H2-z8jp9t4D4iub13ENmwJMDugrArT0YS6f-GLKbeqovhTYs3OCXn_CL3fCSMm6blR0h4Sv6xHc_uXkszXIYP6eKG19vy5B_hj4LJ_3BpCKkh8rzTEZz2TDEmAGSCUHVGR0v8Dv3JfuXHsJHlXMmp4pujzCPl4CTAGiIxWEdDUpVCwPH_enjzKpdp3PojAkhuImk5qmdjPP1t_FwsJlR6K" />
     <title lang="en">FA Cup Football</title>
+  </programme>
+  <programme start="20261206114000 +0000" stop="20261206142000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 1000 Řím: Rybakina - Svitolina, 4. čtvrtfinále</title>
+    <desc>WTA 1000 Řím: Rybakina - Svitolina, 4. čtvrtfinále</desc>
   </programme>
   <programme start="20261206114000 +0000" stop="20261206124000 +0000" channel="PlaySports3.be">
     <category lang="nl">Sport</category>
@@ -20928,6 +19982,10 @@ The best bits from TNT Sports over the last week, including exclusive interviews
     <title lang="de">Live PL: Newcastle United - AFC Sunderland, 14. Spieltag</title>
     <live />
   </programme>
+  <programme start="20261206135500 +0000" stop="20261206175500 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>PL: Everton - Fulham</title>
+    <desc>PL: Everton - Fulham</desc>
+  </programme>
   <programme start="20261206135500 +0000" stop="20261206142500 +0000" channel="NOVASPORT2.cz">
     <desc lang="cs">Dokument o extrémních sportech.</desc>
     <title lang="cs">Queen &amp; King of the Court</title>
@@ -20941,6 +19999,26 @@ The best bits from TNT Sports over the last week, including exclusive interviews
 Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.</desc>
     <icon src="https://iptv-epg.org/images/KFDNVOwahua4M3FOPuNY7f3-t9qF3b0vimVwR4PT0Pqt4BlKP5AuXHwC1aCivS84oIf-xAos7yzT1h7NSY7XHIDE6ZHgG35oF8fbRsJgre6EYBCnOdm9tpRZh8aSKnnj9la_Lr2n07BqZaAo42bM5exnw-VrtXlXlnb_IZf0_bHVaJsaMy2m8lS21gvrTZyWZjZ7AhGvh-t7RAfjLiSc16wCHubYhQ1e8Q4MEv-w_5Vj1bh8CyPHiJtj5Z3np7s2S4h4-VphGFP5neOf9VG3ts3HV1Ia7FN-XfCf5_s6hnvGxvfaI9s" />
     <title lang="nl">Premier League</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206170000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206170000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206170000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206170000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206170000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261206140000 +0000" stop="20261206150000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -21060,6 +20138,10 @@ Previa Liga Española. 1ª División.</desc>
     <icon src="https://iptv-epg.org/images/IjnY7hwAkxahijHQwe4JulBwqdR5Cyfgk1EXp79wJ3yYzw2MtVx6oYn1dvfebekt-Y58Fh_9ouINN5XtRdcqcaMrkZXAbn273uBugzef4yE51BHj" />
     <title lang="es">La Casa del Fútbol Previa (T26/27)</title>
     <live />
+  </programme>
+  <programme start="20261206142000 +0000" stop="20261206160000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 1000 Řím: Cirstea - Gauff, 1. semifinále</title>
+    <desc>WTA 1000 Řím: Cirstea - Gauff, 1. semifinále</desc>
   </programme>
   <programme start="20261206142000 +0000" stop="20261206145500 +0000" channel="NOVASPORT1.cz">
     <desc lang="cs">(45) Světová série pokeru z Bratislavy.</desc>
@@ -21514,6 +20596,10 @@ Retransmission d'un match du championnat de Turquie de football, appelé Süper 
     <title lang="fr">Football : Süper Lig</title>
     <live />
   </programme>
+  <programme start="20261206160000 +0000" stop="20261206183500 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 1000 Řím: Swiatek - Svitolina, 2. semifinále</title>
+    <desc>WTA 1000 Řím: Swiatek - Svitolina, 2. semifinále</desc>
+  </programme>
   <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>https://iptv-epg.org/help</desc>
@@ -21832,6 +20918,26 @@ Retransmission de matchs de l'Euro féminin de handball.</desc>
     <icon src="https://iptv-epg.org/images/QIDYKcWLVY6ivJ1NPsgUMzZfh6EpZ3VCbGzI-bDYazJ_6Ni7csNJAIf9Gex72xkfIEvzX9mp0s9Vu2qXmIBwJK0OVeVUaIKCQHmxrtYLkQwblPd2NVL9" />
     <title lang="fr">Handball : Euro féminin</title>
     <new />
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206200000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206200000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206200000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206200000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206200000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -22209,9 +21315,17 @@ We catch up with Finley McAllister, the United youngster currently enjoying a su
     <icon src="https://iptv-epg.org/images/v8vf3KJsFNgE83F4HU7WN0q5g2OJt45-bgo5V-bFSkOwlFY3K76_0tCRYIGEOH7i7THyg6wgDB-og-7P5ndHzBQkqXvtww0_CadI5m_mC2W9JYdLn68r" />
     <title lang="en">Joao Neves, maître à penser</title>
   </programme>
+  <programme start="20261206175500 +0000" stop="20261206180000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>PL - Everton - Fulham</title>
+    <desc>PL - Everton - Fulham</desc>
+  </programme>
   <programme start="20261206175500 +0000" stop="20261206212000 +0000" channel="NOVASPORT6.cz">
     <desc lang="cs">Přímý přenos 13. kola nejvyšší profesionální ligy amerického fotbalu NFL.</desc>
     <title lang="cs">NFL</title>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261206180000 +0000" stop="20261206190000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -22438,6 +21552,10 @@ Highlights of all the action from international cricket tournaments, where teams
     <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
     <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+  </programme>
+  <programme start="20261206183500 +0000" stop="20261206214000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 1000 Řím: Gauff - Svitolina, finále</title>
+    <desc>WTA 1000 Řím: Gauff - Svitolina, finále</desc>
   </programme>
   <programme start="20261206183500 +0000" stop="20261206190000 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
@@ -22860,6 +21978,30 @@ Atlético de Madrid and Real Betis meet in this LALIGA encounter at the Riyadh A
 Ted Kravitz is live following the Abu Dhabi Grand Prix, as he shares his thoughts on the race while gathering reaction from the paddock.</desc>
     <icon src="https://iptv-epg.org/images/VugS3p5FCjXCwcR-02_sCH7yq1frFT0FI6Af_4rj7evZXoiYWHIvQdSwEAprpgQ3Z9hi6vLGARPqkzU5pzb1-ne4ANBq70EpbgZQzJMXvg_gJNVK0EGiM1qz_gOp0BpIZBWyVzZhGkbY-qwsC1bxv8hXlUKWSUEP81PsEorq2w2jR6pSwcz4k13pXuzz_Mk1ftMFfvA_gxm-NQGMQ2k497Wxgz5SzIQtFcmCmSZIoekh3peh--g9H2XbKh-husfY483-ITb6G_k1UCHBgDtHRYZaOevzdz4h-EqgGlNqsOEJmrMM0JH2R6QBb38bFDFPie2XvuIV" />
     <title lang="en">Ted's Notebook</title>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206230000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206230000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206230000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206230000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206230000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206230000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -23346,6 +22488,10 @@ On Saturday Night Football, Brentford play host to Manchester City at the Gtech 
     <icon src="https://iptv-epg.org/images/N9Um0L38dMHGSMFTO9YI6QXKg1vE4wSIvz8wbcgIleOYKSiciVt0csKrxvoPflMSkn-Kh2iXisKuwU9ACIVULhvbJfUZ7GPuXwYKht2JUISI1wqNde8CrvV9R3pNR17Ol8kh_bJQNEJH18cmBvBbk6ZcBZFJNRY8vM-K8ywfGwCjVzSchAwj9FOKn2Wz_chFKmlaVVzFmMX82SbHdjz_u4wGU1EF3HiUcLS6K3nYvxqShGHcU0taUtap1H2JQidCrv80bToY5GQnzP8fEenMYTyWhHICX-3BmlKkMuNnQYq5ZEcpczjMdvKtUSx3DL4nPTBG3Ddk59dEZOceNLQggBA" />
     <title lang="en">Indian Wells Memories</title>
   </programme>
+  <programme start="20261206214000 +0000" stop="20261207014000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 1000 Řím: Cirstea - Gauff, 1. semifinále</title>
+    <desc>WTA 1000 Řím: Cirstea - Gauff, 1. semifinále</desc>
+  </programme>
   <programme start="20261206214500 +0000" stop="20261206220000 +0000" channel="SkySportsTennis.uk">
     <category lang="en">Sports</category>
     <category lang="en">Tennis</category>
@@ -23630,6 +22776,30 @@ Verslag van de wedstrijd Celta de Vigo - Bournemouth, gespeeld in de competitief
     <desc lang="de">Gezeigt wird dieses Mal das legendäre Duell FC Arsenal gegen Tottenham Hotspur von 2008.</desc>
     <icon src="https://iptv-epg.org/images/m3Be6gnCKx315ov6p5Cgz8YoCJqi7OnREV6aSVcGx_NGUWBeY-JVK-JhOXZnVPawdlcJ0miQvhfqxeQkoT4m3qil7n5lBbupO7ktqfLR5VN7SUCVuW-bivQxfOMeIixNQ7JOXbgfSdAF2PHyDxTTCRY8u_bQpFM" />
     <title lang="de">PL: Greatest Games: FC Arsenal - Tottenham Hotspur (2008)</title>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207020000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207020000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207020000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207020000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207020000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207020000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -24423,6 +23593,10 @@ Highlights from day two of the 2026 bp Adelaide Grand Final.</desc>
     <icon src="https://iptv-epg.org/images/hqokIl6pEOQ2vxv7UmrAQAWJqhtCL18z0FcGqQyyrdIR0fOZ_nIBtbnxwVR8H5DsyZhlCzPsShiXbj6FDkC1v72qh2Kuake3L6FMW8b020uyhRyqGPTxxqapS4zQ1Z0252oWqneeaIHNzs684qHEGVzJmpASZYarhZiXvdi0f3RVUE0htSmBYlXarATCqeZPVTecWbLEXLiEmmNlaCz1k1qVojNZhW9kYurUXhkTYCjzBRX5-17H_z_i6J15aiwak8miX2yJruH0YLKMrpXb4SEmBXAsWpc_9utBPz3W7j-T15fkFGF7Cha9Th7AW-GXdyOvNIvA" />
     <title lang="en">Australia Championship Supercars</title>
   </programme>
+  <programme start="20261207014000 +0000" stop="20261207023000 +0000" channel="CANAL+ Sport 2 HD.sk">
+    <title>WTA 1000 Řím - Cirstea - Gauff, 1. semifinále</title>
+    <desc>WTA 1000 Řím - Cirstea - Gauff, 1. semifinále</desc>
+  </programme>
   <programme start="20261207014500 +0000" stop="20261207020000 +0000" channel="SkySportsFootball.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -24431,6 +23605,30 @@ Highlights from day two of the 2026 bp Adelaide Grand Final.</desc>
 Cardiff City play host to Lincoln City at the Cardiff City Stadium in the Sky Bet Championship.</desc>
     <icon src="https://iptv-epg.org/images/FvZTsQOcipYmkhoWGvM-R0CtHTmzJGDKvrA8_ZSeyMYQWVUY_wCHPv4xHhu-dQyBVHT_Z84BSHofDbxNG6xoXmgZjjQtFKQOsjqsfcq7mH05ydqwMFpSM48otVqm6NF5eKQ0E3BofH318FO5TMqlUKv5xnRms1558GJoZkoE3qiIbvSMcXmdle_72m4hfNzr_V9cQgY5TXnuLwoPQ2EV2aNEh75xfaQ9Azh1-sT6I_K6rX5dI6BY8SqQ9aXmxCTYRqszBc70v92jaVSH2bv6Zg-515ObPdfEH7bllqUjHFLW0KJxGggWMBMj-lK3QFHlj6LBf9gX" />
     <title lang="en">EFL Championship</title>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207050000 +0000" channel="CANAL+ Sport 3 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207050000 +0000" channel="CANAL+ Sport 4 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207050000 +0000" channel="CANAL+ Sport 5 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207050000 +0000" channel="CANAL+ Sport 6 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207050000 +0000" channel="CANAL+ Sport 7 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207050000 +0000" channel="CANAL+ Sport 8 HD.sk">
+    <title>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</title>
+    <desc>CANAL+ Sport - přestávka ve vysílání - Přestávka ve vysílání</desc>
   </programme>
   <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -28475,6 +27673,11 @@ Vanuit het Stadium of Light in Sunderland, Engeland.</desc>
     <icon src="https://iptv-epg.org/images/4jBEt6i-79Q33NtPpAu-X98Kf5sSDpET0ac0uP_BILXgQLbrC_3WpLE987V6CFcA3I8uVDjjc922rUVU8mRdqMQ91Xzk1h7_cSCkz33wX31FDa2_AOLYtw-LkoijF0U81ryH8eSYzVmJt52lAUGSTqKwZ2gy9dhIGr-oUKjM8Bqfh2vMvLHG75T9q-RTOXWbYOODXsJkKqWxnI_T19j7_YxvO-dmilKOQzxOSulJ2qCXVV4RE1yL0jsoA0dS6Xfbtl53-Iu7htCw7hc15-oMjE0j9IwH39dAl4ACv6kcsc-0__iXitQ" />
     <title lang="nl">Premier League</title>
   </programme>
+  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="LALIGATVBAR2.es">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
   <programme start="20261207150000 +0000" stop="20261207180000 +0000" channel="Ligue1+3.fr">
     <category lang="en">Magazine sportif</category>
     <category lang="en">Sports</category>
@@ -28763,6 +27966,11 @@ The Hundred is a professional franchise 100-ball cricket tournament involving ei
     <icon src="https://iptv-epg.org/images/i3mRFWQ5HXEYGpYO7JXvKJdqvUtpffDxK14ahF2-nLqWkVqDi-FGs9BPxxdGXokVPIpTgLC0W-70OY4xCg7OJZ17XTcR8r5izaqS_vvLGposEvSFLzFB" />
     <title lang="en">Best of Ligue 1</title>
   </programme>
+  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="LALIGATVBAR2.es">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
   <programme start="20261207160000 +0000" stop="20261207164500 +0000" channel="LFCTV.uk">
     <category lang="en">Football</category>
     <category>Sports</category>
@@ -29004,6 +28212,11 @@ Enjoy a selection of memorable goals scored by Dominik Szoboszlai.</desc>
 Cardiff City play host to Lincoln City at the Cardiff City Stadium in the Sky Bet Championship.</desc>
     <icon src="https://iptv-epg.org/images/KrNi8Rdt0Ed770CciS7ko9AFVYGJquS7dhj1ZI2mWI0k1TpBEnZLVbK_rKn89nMgxoluICd9FI1L7sCXPjp1haBXpwN4L1-Rpkh2VwyB-kuO6ev1wdMqNZHcX7rTFLiCnx196DNdhI8o9jtZcmkEmAeyLeINepyM3WUdAg2TGTSu627ptCyExn8Vu4GitWnXCD8dfyT7EEYwh6YrTxLbQK08whyCU3TJFM_VtDo934dINWNnOEOJgVvYosshKd9FPX8C-DNgjY1otttStbpg2L_ked7z7JJNbAvyAEaPkJvi9n57yq276DOZUccR6lHWOxY1lD-X" />
     <title lang="en">EFL Championship</title>
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="LALIGATVBAR2.es">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261207170000 +0000" stop="20261207171500 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
@@ -29328,6 +28541,11 @@ Retransmission de matchs de l'Euro féminin de handball.</desc>
     <desc lang="en">Les 30 plus beaux buts en Ligue 1 de Mamadou Niang.</desc>
     <icon src="https://iptv-epg.org/images/6yiwn5AOxTYdmvEOyHu1LmWMlxjq77lYnPC4_q-Grb-Lb-B35HLAgCnt-gTYtAlp_WJb6SL7hgoDG9S2hvo27ZuZkooZ0NL86CtJ6MvP6qQ_4lTyx2LX" />
     <title lang="en">Best of Ligue 1</title>
+  </programme>
+  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="LALIGATVBAR2.es">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261207180000 +0000" stop="20261207183000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
@@ -29716,6 +28934,11 @@ El riojano Pedro Escobal fue defensa y capitán del Real Madrid y acudió a unos
     <desc lang="cs">(13) Sestřih utkání 13. kola nejvyšší francouzské fotbalové ligy Ligue 1 McDonald's.</desc>
     <title lang="cs">Ligue 1 Highlights</title>
   </programme>
+  <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="LALIGATVBAR2.es">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
   <programme start="20261207190000 +0000" stop="20261207194500 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -30049,6 +29272,11 @@ Sevilla and Málaga go head-to-head in this LALIGA encounter from the Ramón Sá
     <title lang="en">LaLiga</title>
     <live />
   </programme>
+  <programme start="20261207200000 +0000" stop="20261207210000 +0000" channel="LALIGATVBAR2.es">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
   <programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -30302,6 +29530,11 @@ Highlights of all the action from international cricket tournaments, where teams
     <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
     <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+  </programme>
+  <programme start="20261207210000 +0000" stop="20261207220000 +0000" channel="LALIGATVBAR2.es">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261207210000 +0000" stop="20261208000000 +0000" channel="Ligue1+3.fr">
     <category lang="en">Magazine sportif</category>
@@ -30592,6 +29825,11 @@ Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.</desc>
 Vanuit de Planet Group arena in Gent, België.</desc>
     <icon src="https://iptv-epg.org/images/ol9fDEbJqHnwX0aE3_BYAK-R_Yr-yRIrNeZA0Xvdfs8YRgDrMvPwU6ZQbW5XJzIfAxD4Nj2chWNMYfArNKNPzumUDRe774p_5I_b0hhXsL90SF5sAf7E9ASj5AOYBvnVeT6kW0rg5nyKbOvjey1zNu-FXlhrqo908oSvUePrW4TmSdfC3Imzw0Zhogfue7jntQGSvIJ61-FFCEvrAQtNt2aS6lwJaXRM64tZ5xJW_eDKWSuB3iqDFgg0TLXwYK9ePZZ9HivGnR46BI4mdsE2Pw6Qk0Os4TT0o-CkyW6mbifa2Zifdk4" />
     <title lang="nl">UEFA Conference League</title>
+  </programme>
+  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="LALIGATVBAR2.es">
+    <title>No Data</title>
+    <desc>https://iptv-epg.org/help</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261207220000 +0000" stop="20261207223000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
