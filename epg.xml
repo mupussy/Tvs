@@ -4366,7 +4366,7 @@ The men tackle the iconic Camel Humps on the Saslong as Val Gardena stages its c
     <icon src="https://iptv-epg.org/images/HfmkX3Jwbi5Wy5f1JA5PTxL9M84Y2pNvJvmA-xzvN1NZ7vMPLly3BXqDkpemijNvhl1rRLGepbe2vO2V_oW0T3miEaQLyCpQivIvEP9RKoteXL_PBA_OEfScgY2W88wO8HP1dtQHfh9LXDD-NnnmI-W-ZPzwoT0" />
     <title lang="de">PL: 90in30: BRI - EVE, 15. Spieltag</title>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219110300 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219110000 +0000" stop="20261219110400 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
     <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
@@ -4509,12 +4509,12 @@ Highlights of all the action from international cricket tournaments, where teams
     <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
   </programme>
-  <programme start="20261219110300 +0000" stop="20261219110400 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219110400 +0000" stop="20261219110500 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
     <sub-title>16e journée</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
-  <programme start="20261219110400 +0000" stop="20261219115700 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219110500 +0000" stop="20261219115700 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Premier League Review</title>
     <sub-title>15e journée</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
@@ -4933,7 +4933,7 @@ Verslag van de races gereden in de UCI wereldbeker veldrijden.</desc>
     <sub-title>16e journée</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
-  <programme start="20261219122500 +0000" stop="20261219143500 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219122500 +0000" stop="20261219143600 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Brentford / Newcastle United</title>
     <sub-title>Football. Premier League. 16e journée.</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
@@ -5400,7 +5400,7 @@ On the final day of first-round matches, Dave Chisnall battles Lisa Ashton, Dann
     <title lang="en">PDC World Darts Championship</title>
     <live />
   </programme>
-  <programme start="20261219143500 +0000" stop="20261219145900 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219143600 +0000" stop="20261219145900 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Match of ze Day</title>
     <episode-num system="xmltv_ns">24..</episode-num>
   </programme>
@@ -5462,7 +5462,7 @@ Vanuit het Vitality Stadium in Bournemouth, Engeland.</desc>
     <title lang="nl">Premier League</title>
   </programme>
   <programme start="20261219145900 +0000" stop="20261219170200 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Football : Premier League</title>
+    <title>Multiplex</title>
     <sub-title>Football. Premier League. 16e journée.</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
@@ -6264,7 +6264,7 @@ Bidding to bounce back from a pair of Bundesliga defeats, RB Leipzig take on a t
     <title lang="es">LALIGA EA SPORTS (T26/27): CA Osasuna - Villarreal CF</title>
     <live />
   </programme>
-  <programme start="20261219172500 +0000" stop="20261219192900 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219172500 +0000" stop="20261219193000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Liverpool / Tottenham Hotspur</title>
     <sub-title>Football. Premier League. 16e journée.</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
@@ -6775,7 +6775,7 @@ In The Ballroom beleef je de Premier League vanaf de eerste rij, gewoon vanuit j
     <icon src="https://iptv-epg.org/images/YffetOaahI4OifVx6c-_Pa-ZqQKG0Sy6pj5bvvDAmseoJOLco3uVgtd40SHyEhD_7YeS4NFseyFpCbC_Taui-uAcVpHyOy07EVsgcrPykwxidSSZUyu8xLmGXGASaOnu73-VvyZe4wGxfQ0Q0SatqBLFKcq3FRf5rRA5z7ik3-0WL9-vc71kjxbBlmxTTwehFGw1BYq0QXvVWJqgwb22vOTBqOnFJgnsAGCEnmd0xg6ZiHlRZoVz8sNStfeGh0nJJ_VxeszpkmX7o8-dCFzcbehGd1d7zhbOssk1be_PAk9cA_RGfQe92aJuGpoXrS8ZAw" />
     <title lang="nl">Play Sports</title>
   </programme>
-  <programme start="20261219192900 +0000" stop="20261219193100 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219193000 +0000" stop="20261219193100 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
     <sub-title>16e journée</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
@@ -6855,7 +6855,7 @@ Action from cricket matches around the world.</desc>
     <title lang="en">Cricket Review</title>
     <live />
   </programme>
-  <programme start="20261219193100 +0000" stop="20261219211200 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219193100 +0000" stop="20261219211300 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Leeds / Fulham</title>
     <sub-title>Football. Premier League. 16e journée.</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
@@ -7368,12 +7368,12 @@ Highlights of all the action from international cricket tournaments, where teams
     <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDgw_IsADpT-e9gGeIUDK7C1Zt-HCqQZgZFkF_Wdc3-OwgO6Z95-NcdHGIdj-0-AauFnCsZLTcFaPPcIQcnSehl5nhEwU8ecJh6qpO7" />
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
   </programme>
-  <programme start="20261219211200 +0000" stop="20261219211400 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219211300 +0000" stop="20261219211400 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Sommaire Premier League</title>
     <sub-title>16e journée</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
-  <programme start="20261219211400 +0000" stop="20261219225500 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261219211400 +0000" stop="20261219225600 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Bournemouth / Coventry City</title>
     <sub-title>Football. Premier League. 16e journée.</sub-title>
     <episode-num system="xmltv_ns">2025..</episode-num>
@@ -7791,17 +7791,22 @@ With round seven of the 2026 British GT Championship emanating from Derby, catch
     <icon src="https://iptv-epg.org/images/NASCkaZI_1mH5z2pUq7bAG9IhGl5QiwMGM8etfIuj0jAE-BkNt5RvTVmLpl_yAxOWkugT8Dgz_Xq8gcPUEXVoYLZar6_GvENkZznxi0K9YZeDWHOyYmg_IjzzSvh6iFU5keBEF2JVf5j4CzZDB29fY-UIMmwkjvi5WtvrrFrEbRMqOT8nm45-hqg9oBHk3XiqVL8Y0lpO9ZUjNT45nSu3JgcIZ91abmW0-n4j7TARMpJuU92yRiBvvqLu2_R6MbBNvLr5bzEyw7kxlHNU9xzc7MKO0c9o0LxmVDMYsBR0G5t_I8i_vaSv_2Tzd5AMg9d79ydl30_Ag6U3e7gZLXm49o" />
     <title lang="en">Indian Wells Memories</title>
   </programme>
-  <programme start="20261219225500 +0000" stop="20261219225700 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Sommaire Premier League</title>
-    <sub-title>16e journée</sub-title>
-    <episode-num system="xmltv_ns">2025..</episode-num>
-  </programme>
   <programme start="20261219225500 +0000" stop="20261219231500 +0000" channel="Ligue1+.fr">
     <category lang="en">Magazine sportif</category>
     <category lang="en">Sports</category>
     <desc lang="en">Après-match du multiplex de la Journée 15 du Championnat de France de Ligue 3 2026/27.</desc>
     <icon src="https://iptv-epg.org/images/nad8OGgTwIRy7dXXzt2JXF6QCDauQ1EqGG9Bq-k2wQ6oMlgKilwZCDsFwFQ0_sv9TUWV1OzXIDbUHiVYN8NIMHmSSzpQUkDGExeawF3dTsL4P5oMglEO" />
     <title lang="en">Ligue 3 : Après-match</title>
+  </programme>
+  <programme start="20261219225600 +0000" stop="20261219225700 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261219225700 +0000" stop="20261220003900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Manchester City / Hull City</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261219225900 +0000" stop="20261219231900 +0000" channel="CanalPlusSport.fr">
     <title>Golf : Trophée des abonnés Canal</title>
@@ -8506,6 +8511,16 @@ Diffusion d'un match de NCAA, le championnat universitaire de football américai
     <sub-title>Doc. Sport</sub-title>
     <desc>Ils s'appellent Léo, Naïm, Stelio, Axel, Matthias, Tiago, Timothée,... Ce sont peut-être les futures stars de la Ligue 1. En attendant, ils poursuivent leur formation chez les moins de 16 ans de l'Olympique Lyonnais. Pendant une semaine, ces jeunes footballeurs ont découvert le Sénégal. Entre plongée dans une nouvelle culture et péripéties sportives, récit d'un voyage inoubliable.</desc>
   </programme>
+  <programme start="20261220003900 +0000" stop="20261220004000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261220004000 +0000" stop="20261220022200 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Liverpool / Tottenham Hotspur</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261220004500 +0000" stop="20261220010000 +0000" channel="SkySportsFootball.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -8921,6 +8936,10 @@ Die Spieltags-Highlights der Premier League in kompakter Form.</desc>
     <episode-num>S2026</episode-num>
     <icon src="https://iptv-epg.org/images/PyIdxUQF0mX_28H2OW0wJGSnxkZ-pVEyZsg20bf3RKwmwtbQ-LeVx_2xI7Zll9JJge4D07b1cvcfIv49GVgwvbE1nNEIL5q5NVH6vH_PdeZOZuGNyEQVmT5l2-iF7zl8jKjzcPmbE06EDiC8xcEuDOjlA0sfPE8" />
     <title lang="de">PL: Highlights Samstag, 16. Spieltag</title>
+  </programme>
+  <programme start="20261220022200 +0000" stop="20261220050000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
@@ -9525,6 +9544,10 @@ Action from the last 16 of the 36 Vegas Mixed Pairs as teenage sensation Jaden B
     <desc lang="en">Former England rugby union captain and World Cup winner Lewis Moody opens up about his battle with the muscle-wasting condition motor neurone disease.</desc>
     <icon src="https://iptv-epg.org/images/rp1TdpNbeynoLToEi8Q2owZnWZJuxWuiD2QR0Ot9HQnMqF9BfXZZOCfWVhDHDNDTyeSNrHgD1yeUlR949wJbrzms8jn6Xd_Q1JiIokvYI5bMvOnypkDSytpecaM2y8JViwTcvaTxhszCaOHBD25fJIx37lfGSYVx4rWRWfVkf9TYUvvBGkX1D2MzcbK2rVL1iOOLz22UcmDum1HU4_UL9WXP4vQ1LcLkdSEZ0E1zwTFq0v1p1O_voTV5v6nusrAqrcp6uAvjGKIK25w4qT2cUzSdNMLCKH-jyYoIPN3xi2R1oNB6loXIr9ZZEfZh9ExpFj_a6QqJbuCZdRmGXidPIqQ" />
     <title lang="en">Lewis Moody v MND</title>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220064600 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -10170,6 +10193,16 @@ Enjoy the greatest Premier League game for each of the league's 47 clubs, as vot
     <icon src="https://iptv-epg.org/images/sDEkqmdEYEz8C6HYkQC3slbLJmmxN51ENQAX7dkvnRZ9Im5uqxMpTsmWg3EOZW53f-ol1EFH4zsb4S_VjHNVq2aK5bnPYHhdbMcFq92bUaJ8DKEn8fb9SCFZUNSRL78PnfD68vXyfBSSeExJJJTTLzeHuAtsgyOk9N_J2N4rMtoUOLiCZqnA9OId-ReYCJPGy0YSBCrnXnjI5GR-6mDVk5vQ_SvwtF0x0gct0ESgC9cXZunh-loZyunmXUr6pe7Sbt-B9HX-fSIYimDrgBo-5EtHX8JptJ8St7iWNXhK3iFp9gEI_tR2PR4d1bSVxXBeslSem9UI" />
     <title lang="en">Premier League Fan's Vote</title>
   </programme>
+  <programme start="20261220064600 +0000" stop="20261220064800 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261220064800 +0000" stop="20261220082900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Bournemouth / Coventry City</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261220065000 +0000" stop="20261220070000 +0000" channel="Ligue1+.fr">
     <category lang="en">Documentaire sportif</category>
     <category lang="en">Sports</category>
@@ -10789,6 +10822,11 @@ Vanuit het Etihad Stadium in Manchester, Engeland.</desc>
     <sub-title>Top 14 12e Journée</sub-title>
     <desc>Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.</desc>
   </programme>
+  <programme start="20261220082900 +0000" stop="20261220083100 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga Rookies</title>
     <desc>Los debutantes en LaLiga EA Sports se presentan ante el gran público. Los novatos quieren dejar atrás la timidez para entrar por todo lo alto en la máxima categoría del fútbol español.</desc>
@@ -10851,6 +10889,11 @@ The second and final run of the men's singles at the Yanqing National Sliding Ce
     <icon src="https://iptv-epg.org/images/WaldnBbzq1FZ0zh0nQKxl4RRj6m8bp4rpLEIehrWSSg0tpfAWTPSWBqk-IUI2mWyJRcCVA6DAPk6MOuVNAm1HlZV_MofyJg-UjZ66KtqKfs0pfuonekA0-oAg-i_FlMuqC_K-sGByfXwzU3-8qUDijZ0rThJTbYmY7TB7EhBDuSnZrZsb4cIkkVE0LXe-GrdoHlGt2tKvPYoBEfe9PATSIjht0DtJXraqhbOye0xsVApLDkTiknmJyzYCXHum9eaSDXSrPDPQBsz1rHU3nAKGAD6mQmtEF6AvPYNGHkgYwYOxr2xsM3tlnDgl_-dhZGUh5CgWcqB" />
     <title lang="en">FIL Luge World Cup</title>
     <live />
+  </programme>
+  <programme start="20261220083100 +0000" stop="20261220101300 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Leeds / Fulham</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261220084200 +0000" stop="20261220090200 +0000" channel="Ligue1+.fr">
     <category lang="en">Magazine sportif</category>
@@ -11282,6 +11325,16 @@ Die Spieltags-Highlights der Premier League in kompakter Form.</desc>
 Vanuit het Emirates Stadium in Londen, Engeland.</desc>
     <icon src="https://iptv-epg.org/images/14q2tfg7EX3ka5oXsOkD-7qjJLzeVQgzZc8sgDIHjwh-ujxz45CZMu67zkyYe61MereaZVfsRReH5rj4FxFkHHYzePvYoztJRcTAfxYJrd6VfFyRmOpi3j2NkModqeBF6vY3d7K4BSIpLixFJEPWJxRTZ5SfEdw_DjZzMAwJ3H9lFopeQ_bkFeqUbIThdhf8X_mu3XiXupCqXYW-I5fIfjdTjjC9d82mTPiZzqVCByfeuS0QvyDffbmSOHtRwRx0o3I1X2Fc_jramalEOJxhtao2LSPd_rRCTfRIkyOPRyaJebXJH5s" />
     <title lang="nl">Premier League</title>
+  </programme>
+  <programme start="20261220101300 +0000" stop="20261220101400 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261220101400 +0000" stop="20261220115600 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Manchester City / Hull City</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261220101500 +0000" stop="20261220111100 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
@@ -11855,6 +11908,16 @@ Vanuit het Volksparkstadion in Hamburg, Duitsland.</desc>
     <desc lang="cs">(11) Magazín ze světa motorsportu.</desc>
     <title lang="cs">Racing magazine</title>
   </programme>
+  <programme start="20261220115600 +0000" stop="20261220115700 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261220115700 +0000" stop="20261220133900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Liverpool / Tottenham Hotspur</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261220120000 +0000" stop="20261220141500 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga</title>
     <desc>El campeonato de la regularidad del fútbol español vuelve a contar con una colección de estrellas. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
@@ -12364,6 +12427,11 @@ Courses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditio
     <sub-title>Top 14 12e Journée</sub-title>
     <desc>En déplacement en Auvergne, Montpellier veut confirmer son statut de prétendant au Top 6, et entend bien venir chercher les points de la victoire à Clermont.</desc>
   </programme>
+  <programme start="20261220133900 +0000" stop="20261220134000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261220133900 +0000" stop="20261220134000 +0000" channel="PlaySports1.be">
     <category lang="nl">Sport</category>
     <category lang="nl">Voetbal</category>
@@ -12371,6 +12439,10 @@ Courses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditio
     <desc lang="nl">Geert De Vlieger trekt met wielrenner en fervent Newcastle-fan Florian Vermeersch naar de Tyne-Wear Derby. Van een fietstocht en een Brown Ale in de pub tot de kolkende sfeer op St James' Park en de bittere ontgoocheling na de clash met Sunderland.</desc>
     <icon src="https://iptv-epg.org/images/KVV_srzbwYIej0r_Fnu-vCc_dXtgghWuA3dMjXs7JBQaha1opMjzNQU_Yqx-poFKAFWstxD7i1KvEmSiuHs22XvEcgY9jSN3sqfHDWHvRnfh2CTukZmBc_2Hnb9anHxGzB8en31NXHxTv-RCGufZkmI85UogCQ7YZvu3ay8JvS9C3HtWx1wEKdMWneA7rHvSnvp4bhHxOlS_Pa1YCOpE0f_QOA-yGO_HhdShxpg4OukI7m39NYKpY_zM_CNp1RtCi1lwjGi37F6DYcB63fU42QxmsEgRECXhNZsqdmeQ061d4ilDmmCxf5fMOQFR_DDfwg" />
     <title lang="nl">Florian Vermeersch, als Geordie naar de Tyne-Wear Derby</title>
+  </programme>
+  <programme start="20261220134000 +0000" stop="20261220135900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Match of ze Day</title>
+    <episode-num system="xmltv_ns">24..</episode-num>
   </programme>
   <programme start="20261220134000 +0000" stop="20261220135500 +0000" channel="PlaySports1.be">
     <category lang="nl">Sport</category>
@@ -12424,6 +12496,11 @@ Vanuit het American Express Community Stadium in Brighton and Hove, East Sussex,
 Vanuit het Stadium of Light in Sunderland, Engeland.</desc>
     <icon src="https://iptv-epg.org/images/0ABWz3RVNejuyZbpf1fYVgk55dqWl0Kc8o2XQPX9qhqbesXAczm2XXaNoXbkuU_5zdAZs65GuACBZp9GqYw6wLeAyP8yKcX7lp8MnyjdJhnAVE2oPJ3ds5pgedhANOez-4D3fQ-P72FTMXSNiZGVBeUmRlmyTtBcVRSQimo6Qnh3mZXQmgf4ImDNWdUHMMBovUOqkWu49iDNchcY8jGSSU1XgEg-2JFyJdvcA7CTiLNZ3QEQvhLhWWuxNOCnES1kLZSw4RPLStUzvG2w5hVG1s4ACJCUANfyiE_l_RIrYEBpY50esbs" />
     <title lang="nl">Premier League</title>
+  </programme>
+  <programme start="20261220135900 +0000" stop="20261220161000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Multiplex</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -13101,6 +13178,11 @@ Highlights of all the action from international cricket tournaments, where teams
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 5 Live</title>
   </programme>
+  <programme start="20261220161000 +0000" stop="20261220163000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>The Match</title>
+    <sub-title>Lancement Arsenal / Manchester United</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261220161500 +0000" stop="20261220163000 +0000" channel="SkySportsCricket.uk">
     <category lang="en">Sports</category>
     <category lang="en">Cricket</category>
@@ -13175,6 +13257,11 @@ Courses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditio
 Vanuit het Emirates Stadium in Londen, Engeland.</desc>
     <icon src="https://iptv-epg.org/images/2G7TD_YYolaef2CCDxOW0XMW-fTsbGhk_jAJPa4JuPuk2zf8ChsmqauVUO5N3eBACUk0rvB475oHaltRDytt1E_NWoqwS53DMkw-VOHWExE9r1vMnaEbwdV__s-b6gkUBb2zXk2EYKcO-FOxMFbLIlSkiupPO245HtRXRsMqKcXcP-1oWl-DGZmGE-3ZoRPieL6wgdo-zJvLD73uiiuVE90FjH0zKv5zdnu1iY5pTGCA12G_uZsb3Ap7egR9OEI2Lr553oWpZWGYVokeDrtS-EIvd2pi_8HncnT1-c4SgrYGyNYnhnw" />
     <title lang="nl">Premier League</title>
+  </programme>
+  <programme start="20261220163000 +0000" stop="20261220182500 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Arsenal / Manchester United</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261220163000 +0000" stop="20261220183000 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga</title>
@@ -13805,6 +13892,11 @@ Highlights from Lusail as Britain's Samuel Dickinson took on defending champion 
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 3 Live</title>
   </programme>
+  <programme start="20261220182500 +0000" stop="20261220182700 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>The Match</title>
+    <sub-title>Débrief Arsenal / Manchester United</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261220182500 +0000" stop="20261220184500 +0000" channel="PlaySports1.be">
     <category lang="nl">Sport</category>
     <category lang="nl">Voetbal</category>
@@ -13829,6 +13921,11 @@ In The Premier Show zetten Ruben Van Gucht en Caro Houbreghts elke zondag de moo
 Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.</desc>
     <icon src="https://iptv-epg.org/images/Vn6avd-FoCQIGfqvyPpb_Irvp8rakyonCjGtP9yw1oqsMunVqyrozR7ZUMfwee8obwZ2bhTtjD2jRfspYpYMB_NNHxPeNC1_MLJwBXaq9hn-C7FMsaaT_8_Ro4sU-YyzHtiUDiFTi1V2rXXrDuCR_vZVRk7zalJw7aIxNnJmN5rVfIBWWhnqQgv3UGpFLUqn0UIgocoPGGL-TkLOVhXW_t_qr2ALPHDwr8x6v-KlaITxEYGpzAD6K8brTcus7I3j69AekRA71JWQkEVeUi26P6lgA2-z18NhvNx7sp1ePvMZAVKAyKI" />
     <title lang="nl">Bundesliga</title>
+  </programme>
+  <programme start="20261220182700 +0000" stop="20261220200900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Brighton &amp; Hove Albion / Ipswich Town</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261220183000 +0000" stop="20261220213000 +0000" channel="CanalPlusSport.fr">
     <title>2e jour</title>
@@ -14442,6 +14539,16 @@ Diffusion d'un match de NCAA, le championnat universitaire américain de Basket-
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 5 Live</title>
   </programme>
+  <programme start="20261220200900 +0000" stop="20261220201000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261220201000 +0000" stop="20261220215200 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Arsenal / Manchester United</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261220201500 +0000" stop="20261220203500 +0000" channel="NOVASPORT1.cz">
     <desc lang="cs">Přehled nejdůležitějších sportovních událostí doma i ve světě. Aktuální reportáže a Borec na konec.</desc>
     <title lang="cs">Sportovní noviny</title>
@@ -14826,6 +14933,16 @@ After Georgia Plimmer's maiden ODI century earned a 1-0 lead, Melie Kerr's New Z
     <icon src="https://iptv-epg.org/images/hjoym2EY-HTJAM2bgTMp6pRC06WonhxnyhXC2FUXwMf2DNStfaJWmdmhcwUoV_Zk9Cbi0Pipuw1z0zS6xPa_Tu3WWbRECByLDUah2qKff6mngFdchAK7FaoG_EnCkB20baxPK_BPVuCbXrUl6XBsE93pcvt0ZqexDkkRf1dli0U1Rk-LJcplQsa9en4AxroMTTNgfym6QdCTRN-6vB8elRxWezQ_WGew9MFM5Css2qacmp1M6QsUsbGYds_E6BRbPmoVEE-xnwkHJX9VjeLn5SkoSlYImguFheSnfk2D5BNQXEVLq10KbvQKHOoVxwoXsdI-BbR0" />
     <title lang="en">Women's One-Day International Cricket</title>
     <live />
+  </programme>
+  <programme start="20261220215200 +0000" stop="20261220215400 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261220215400 +0000" stop="20261220233500 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Nottingham Forest / Everton</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga</title>
@@ -15354,6 +15471,16 @@ Coverage of cyclo-cross competition as riders battle across challenging off-road
     <title lang="en">UCI Cyclo-Cross World Cup</title>
     <live />
   </programme>
+  <programme start="20261220233500 +0000" stop="20261220233700 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261220233700 +0000" stop="20261221012100 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sunderland / Crystal Palace</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261220234500 +0000" stop="20261221000000 +0000" channel="SkySportsCricket.uk">
     <category lang="en">Sports</category>
     <category lang="en">Cricket</category>
@@ -15873,6 +16000,10 @@ Giuliano Simeone es el protagonista de esta nueva entrega de Universo Valdano. U
     <episode-num>S9</episode-num>
     <icon src="https://iptv-epg.org/images/YTdoZ9ySaNh_s-qHlngTGWdV9813jLOqM5CNzPQzRUuyDG2n4J7PlQJ0Hh86HBLvyOrO9kMxrnh76ffu5p3stuTJOuUnhV55L60JIPiiuABxEw7iN8viCK7HXEv3xfxGrmv8WMwl" />
     <title lang="es">Universo Valdano</title>
+  </programme>
+  <programme start="20261221012100 +0000" stop="20261221050000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="PremierSports2.uk">
     <category lang="en">Sports</category>
@@ -16703,6 +16834,10 @@ A match-up from week 14 of the 2026 NFL season.</desc>
     <icon src="https://iptv-epg.org/images/ICcUra0aixpuCJE6kcABLShOM9mtVSczIRi5dcAdonq--8jrE4R9o6iOuxd61mNeaGv5VPY1HVpXKLc0GiJ7th_6QNVP-okROKKV97LAbn7JggRgvOz9E2bbcFZ5nVNs0Eexcq1J2lgqCxF473G42fXE2W0I12i5zHLywRWBInIn3B5l7YuOpK4_M5FizyjLqQay79yxgOVUUR7Vn3Ne3TvzU66eVauvbB-hMo_mclvwHlxsFYrvriFSrIx5l1VPdwRKjKhVUMI6pfUAGG5E9ZgNPkXTZtTK7oWYuzlkgAi4o4yo3_SGwG6rw23FuThXJe53Uc-UJIpOh6PqO7XMOMM" />
     <title lang="en">The Match That Changed Tennis</title>
   </programme>
+  <programme start="20261221050000 +0000" stop="20261221060100 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
@@ -17182,6 +17317,16 @@ Highlights of all the action from international cricket tournaments, where teams
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 2 Live</title>
   </programme>
+  <programme start="20261221060100 +0000" stop="20261221060300 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261221060300 +0000" stop="20261221074400 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Brighton &amp; Hove Albion / Ipswich Town</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261221060500 +0000" stop="20261221074500 +0000" channel="NOVASPORT1.cz">
     <desc lang="cs">Záznam utkání severoamerické profesionální ligy ženského ledního hokeje PWHL.</desc>
     <title lang="cs">Toronto Sceptres - San Jose Sea Lions</title>
@@ -17628,6 +17773,11 @@ Action from Paris-Roubaix, a one-day race in France.</desc>
     <icon src="https://iptv-epg.org/images/GAqNxgcwzpfeiAI25173uFMRMdSW1IYGAQMFrqaLyk_DJFi-_ZIa8_4RgMlDCFQkSYJVMMoIpvQHm5hP5LUoPoo06sWxjGuBWG7S0uiz4Fr8zXFIK6OR" />
     <title lang="en">Ma super Ligue 1</title>
   </programme>
+  <programme start="20261221074400 +0000" stop="20261221074600 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261221074500 +0000" stop="20261221093000 +0000" channel="NOVASPORT1.cz">
     <desc lang="cs">Záznam utkání zámořské hokejové ligy NHL.</desc>
     <title lang="cs">New Jersey Devils - Boston Bruins</title>
@@ -17649,6 +17799,11 @@ West Brom play host to Sheffield United at the Hawthorns in the Sky Bet Champion
 At the Utilita Bowl in Southampton, Southern Brave and Welsh Fire open their Men's Hundred campaigns.</desc>
     <icon src="https://iptv-epg.org/images/AHoXqe8_8e0sNZIO_YFLNLmug0OoFhKmBe8XrEIvnszXOQDryMPS_WQC2qUX9BVzEkN8JPuJfpXOfAOmexfdwYqEkkQt4Ho5TJRGez_Pg1FOlVyYS4rbYQpDTgkf_sJrLdvWi4xjL-aDc4S01NW55PhzmRre5fQlv7yJNelAB-lsY80s2OYre1eQMfTqhe5GJ4hQn7CgZYIDgN_xutFk4KWXhXAw614yvq37X70iDPyxFYcw0a7RJeu5hHF1fhX7w6MxAbhUDPKC6hdW3GjiVFDZnVsGJays8rFPvS05rsEcl8CukdovpxIvToApzdkalCtAxbYj" />
     <title lang="en">The Hundred</title>
+  </programme>
+  <programme start="20261221074600 +0000" stop="20261221092800 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Nottingham Forest / Everton</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="LALIGATVBAR.es">
     <title>LaLiga</title>
@@ -18108,6 +18263,16 @@ The reigning Scottish Premiership champions Celtic travel to face Aberdeen.</des
     <desc lang="en">Ma Super Ligue 1 - Saison 2 Episode 12.</desc>
     <icon src="https://iptv-epg.org/images/GAqNxgcwzpfeiAI25173uFMRMdSW1IYGAQMFrqaLyk_DJFi-_ZIa8_4RgMlDCFQkSYJVMMoIpvQHm5hP5LUoPoo06sWxjGuBWG7S0uiz4Fr8zXFIK6OR" />
     <title lang="en">Ma super Ligue 1</title>
+  </programme>
+  <programme start="20261221092800 +0000" stop="20261221092900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261221092900 +0000" stop="20261221111100 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sunderland / Crystal Palace</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261221093000 +0000" stop="20261221113000 +0000" channel="NOVASPORT1.cz">
     <desc lang="cs">Záznam utkání zámořské hokejové ligy NHL.</desc>
@@ -18611,6 +18776,16 @@ Highlights of all the action from international cricket tournaments, where teams
     <sub-title>Top 14 : Nouvelles Règles, Résumés Et Classement Serré Avec L'arbitre Raynal</sub-title>
     <desc>Le Canal Rugby Club met à l'honneur le Top 14, des reportages "inside" et des interviews de personnalités du rugby afin de décrypter les enjeux et résultats de chaque journée.</desc>
   </programme>
+  <programme start="20261221111100 +0000" stop="20261221111200 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261221111200 +0000" stop="20261221125400 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Bournemouth / Coventry City</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261221111500 +0000" stop="20261221114500 +0000" channel="SkySportPremierLeague.de">
     <category lang="de">Sport</category>
     <category>Sports</category>
@@ -19053,6 +19228,16 @@ A look back at the best of Training Day as sporting stars - including Joe Cole, 
 Highlights from some of the most exciting men's cycling races of the season, including the Tour of Portugal and the Tour of Abruzzo.</desc>
     <icon src="https://iptv-epg.org/images/uyNKlg849yywokPgdJ5a4Zc2F5Z3e6UxhEU6WBKJHBLHeEjxGSRUS3_lJkatTuIkoa39NU8P842lwV7ngKsV7897aNaJOAGd-vv9tnh_6g2CmT8scIMcz0oQsPxfpsVWPQRb02FQH_6I2L-rGvY_9E6zISwgAIubhQhSNMO8al4YTeO2vsJS2FZWDWNNsFC3A_baCaV0Hig54viymJP0ssYx7mA5Aj8vAznWEwkRExpCZExamk4N1I_AsJJcjKXrinCTMsVU2FiDKH_e6Zp-ZASZL3f0TH5kLWxRcgM2EPi6NNGNfLRhu62UjtkLpbXRcGOSppRL" />
     <title lang="en">UCI Continental Circuits</title>
+  </programme>
+  <programme start="20261221125400 +0000" stop="20261221125500 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261221125500 +0000" stop="20261221143700 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Leeds / Fulham</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
@@ -19536,6 +19721,16 @@ A look at the best action from the 2026 MLB World Series between Milwaukee Brewe
     <episode-num>E230</episode-num>
     <icon src="https://iptv-epg.org/images/NamhGSYYJnqe-VmnM1KINwbaINoT4EsfGc0BCXaPN3IuiiQCcB_Yy8e4FUXoC2IBoCWkz8_KW6VKShic84IBd4waaGx66a2V1SrMZ_fs-maO0qcL_WyYFmmc6_gqx0dgBF4bhKiqo_s_QHK0P1fJz7RyUISuNQYfuj0ZeQY9HCCMNK8C-cwvLwKVXqEozNk_pstbUZcXM6wC0pa12p5IHIdCPKH1hOMQDv5HBciugdk0tSVpQbmxJm9hun4bwcTze9HZDgssp8FD9NdVrGQyanyz9LOCCb7sqGGa7pX5T3P7IxD2_8pXJoMmqRd8kWOP5d8PcNbe" />
     <title lang="en">Major League Baseball</title>
+  </programme>
+  <programme start="20261221143700 +0000" stop="20261221143800 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261221143800 +0000" stop="20261221162000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Manchester City / Hull City</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261221144800 +0000" stop="20261221154500 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
@@ -20084,6 +20279,16 @@ A look back at the 2003/04 UEFA Champions League group stage tie between Inter M
     <icon src="https://iptv-epg.org/images/G8RI67FizrzFJwo4F86mQ1Gpnxh9BqYnJIhgIXfOI9k8wFwZf3pbYsoH5C3dyAxlYYnNt8t734J0G2FKbWblFipbmLybJDgZdK0W1J1n6VT8v1DVuiHWXWcHfzrgwlUYNeiuYwducNIQiKaDYTTkNkfwwZa4wCgpkeMST4BPZcMZpmEksvGKAU1I8ZuEwbUeKR17u7PaMoym6PEpiDSF6fjaBapE-EAfTJIEm2t3dWsp7BII0qmdAZAPGtgktrhiYolE0f3Mree91ObVuBr_rs0TKEnDk9lHLKaZ1pGSjwCYtXwebd52LWAbhLsj2-6lRiU5cHZa" />
     <title lang="en">UEFA Champions League Classics</title>
   </programme>
+  <programme start="20261221162000 +0000" stop="20261221162100 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261221162100 +0000" stop="20261221180300 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Brentford / Newcastle United</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261221163000 +0000" stop="20261221164500 +0000" channel="LFCTV.uk">
     <category lang="en">Sports</category>
     <category lang="en">Football</category>
@@ -20534,6 +20739,11 @@ A clash between Leigh Leopards and St Helens during the final round of the Betfr
     <icon src="https://iptv-epg.org/images/RC4Jax1BmcTcN8xkcRYEGeEWUAQoca73o4tU68SCnO8317WWEmedYMmNEp63-P4RhX9XwJwOqmsGBtKM3GAhNLL2yXbk63Xn0771qKYB0DAVkqFpbiwkxH84GM0XIE8-Qq6Mk7Nv2WU69myOFkqrYD04HexDhftSb--l8mEIjQShc1gYbY8UUpmgNvy0Ce-V9spAuX93D99ldCGOZ98j7StJJS80ZFWYIBvRVWpvy4cztkiAidVvKB68LxxCcGwyzreq6oEz7MrB0Mz5Avc5vd_uKlg98hbLdcrMq4NOpFOeRok9y1MhYzf59CZ1N87V3IohuaQy" />
     <title lang="en">Super League Rugby</title>
   </programme>
+  <programme start="20261221173800 +0000" stop="20261221192400 +0000" channel="CanalPlusSport.fr">
+    <title>ASM Clermont / Montpellier</title>
+    <sub-title>Top 14 12e Journée</sub-title>
+    <desc>En déplacement en Auvergne, Montpellier veut confirmer son statut de prétendant au Top 6, et entend bien venir chercher les points de la victoire à Clermont.</desc>
+  </programme>
   <programme start="20261221174000 +0000" stop="20261221181000 +0000" channel="M+LaLigaTV.es">
     <category lang="es">Deportes</category>
     <category lang="es">Sports</category>
@@ -20814,6 +21024,16 @@ Highlights of all the action from international cricket tournaments, where teams
   <programme start="20261221180000 +0000" stop="20261221220000 +0000" channel="blueSport2Live.ch">
     <category lang="de">Sports</category>
     <title lang="de">blue Sport 2 Live</title>
+  </programme>
+  <programme start="20261221180300 +0000" stop="20261221180400 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261221180400 +0000" stop="20261221194600 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Liverpool / Tottenham Hotspur</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
   </programme>
   <programme start="20261221180500 +0000" stop="20261221182000 +0000" channel="SkySportPremierLeague.de">
     <category lang="de">Sport</category>
@@ -21165,6 +21385,11 @@ Steven Gerrard joins Neil Mellor to analyse the action and talk through the stat
     <icon src="https://iptv-epg.org/images/HfmkX3Jwbi5Wy5f1JA5PTxL9M84Y2pNvJvmA-xzvN1NZ7vMPLly3BXqDkpemijNvhl1rRLGepbe2vO2V_oW0T3miEaQLyCpQivIvEP9RKoteXL_PBA_OEfScgY2W88wO8HP1dtQHfh9LXDD-NnnmI-W-ZPzwoT0" />
     <title lang="de">PL: 90in30: ARS - MUN, 16. Spieltag</title>
   </programme>
+  <programme start="20261221192400 +0000" stop="20261221200000 +0000" channel="CanalPlusSport.fr">
+    <title>Canal Rugby Club</title>
+    <sub-title>Top 14 : Toulon Affronte Bordeaux Bègles Avec Le Retour Des Internationaux</sub-title>
+    <desc>Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission propose encore plus d'immersion en direct des terrains chaque week-end et plus de reportages inside et d'interviews de personnalités du rugby afin de décrypter les enjeux et résultats de chaque journée.</desc>
+  </programme>
   <programme start="20261221192700 +0000" stop="20261221195500 +0000" channel="PlaySports1.be">
     <category lang="nl">Docu</category>
     <category lang="nl">Voetbal</category>
@@ -21234,6 +21459,15 @@ Action from the annual show jumping series that brings together the top 30 rider
     <title lang="en">Global Champions Tour</title>
     <live />
   </programme>
+  <programme start="20261221194600 +0000" stop="20261221194700 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>16e journée</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
+  <programme start="20261221194700 +0000" stop="20261221195500 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Match of ze Day</title>
+    <episode-num system="xmltv_ns">24..</episode-num>
+  </programme>
   <programme start="20261221195000 +0000" stop="20261221200000 +0000" channel="Ligue1+.fr">
     <category lang="en">Documentaire</category>
     <category lang="en">Sports</category>
@@ -21259,6 +21493,11 @@ Verslag van de wedstrijd Atalanta - Mjällby AIF, gespeeld in de competitiefase 
     <title lang="de">Live PL: FC Chelsea - Aston Villa, 16. Spieltag</title>
     <live />
   </programme>
+  <programme start="20261221195500 +0000" stop="20261221215700 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Chelsea / Aston Villa</title>
+    <sub-title>Football. Premier League. 16e journée.</sub-title>
+    <episode-num system="xmltv_ns">2025..</episode-num>
+  </programme>
   <programme start="20261221195500 +0000" stop="20261221220500 +0000" channel="NOVASPORT4.cz">
     <desc lang="cs">Přímý přenos 17. kola španělské fotbalové ligy LaLiga EA Sports.</desc>
     <title lang="cs">Athletic Bilbao - Real Betis</title>
@@ -21282,6 +21521,11 @@ Athletic Club and Real Betis face off in this LALIGA matchup from San Mamés.</d
     <icon src="https://iptv-epg.org/images/3w4ALpW3yBeRxK9yaTk80DGl_ESAG6XcL8TWF9kChW9QyL-G6jb8K_BXxAterTmCI1vHWd0liVL29n3buLi5vAxM6TWtsj2kbAYo0ZTWb4oK9RA6bfIO8iYINghaPRlQ6-wOe_gY7xSDQjWduP0o44z3zC2tYoBkPF4jfLAgAMa8vahvtDpqVmKSWNvQhtSh0I1Hvs88lxVS18X6scd5S0-wk37RJowotXIASOMsKhpOWZ6TWDGgelC2HDWLTt8rDch3F275k26CpMhlU-jZ9tw1tyJ9X5ltht-vnxoFtnOpXDr_95SwXgx4GN-kTmFvUMj-OjHJ" />
     <title lang="en">LaLiga</title>
     <live />
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221214400 +0000" channel="CanalPlusSport.fr">
+    <title>Bordeaux-Bègles / Pau</title>
+    <sub-title>Top 14 12e Journée</sub-title>
+    <desc>L'Union Bordeaux-Bègles quitte son antre habituel de Chaban-Delmas pour investir le Stade Atlantique de Bordeaux Métropole, à l'occasion de ce choc de fin d'année contre Pau.</desc>
   </programme>
   <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="LALIGATVBAR2.es">
     <title>No Data</title>
