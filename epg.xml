@@ -1849,10 +1849,6 @@
     <title>La Premier League sur Canal+</title>
     <desc>La Premier League sur Canal+.</desc>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="LALIGATVBAR.es">
-    <title>LALIGA TV BAR</title>
-    <desc>LALIGA TV BAR</desc>
-  </programme>
   <programme start="20261225000000 +0000" stop="20261225004500 +0000" channel="LFCTV.uk">
     <title>Press Box</title>
     <desc>Members of the local press pack discuss all things LFC and debate some of the current wider issues in football.</desc>
@@ -2454,10 +2450,6 @@
   <programme start="20261225035000 +0000" stop="20261225060000 +0000" channel="NOVASPORT2.cz">
     <title lang="cs">Liverpool FC - AFC Bournemouth</title>
     <desc lang="cs">Záznam fotbalového utkání čtvrtfinále anglického Ligového poháru Carabao Cup.</desc>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225080000 +0000" channel="LALIGATVBAR.es">
-    <title>LALIGA TV BAR</title>
-    <desc>LALIGA TV BAR</desc>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225044500 +0000" channel="LFCTV.uk">
     <title>Press Box</title>
@@ -3189,10 +3181,6 @@
     <title>La Premier League sur Canal+</title>
     <desc>La Premier League sur Canal+.</desc>
   </programme>
-  <programme start="20261225080000 +0000" stop="20261225120000 +0000" channel="LALIGATVBAR.es">
-    <title>LALIGA TV BAR</title>
-    <desc>LALIGA TV BAR</desc>
-  </programme>
   <programme start="20261225080000 +0000" stop="20261225084500 +0000" channel="LFCTV.uk">
     <title>Retro Review Show - The Gary Mac derby</title>
     <desc>Gary McAllister joins Neil Mellor to analyse the action and talk through the stats from the 2001 Premier League derby at Goodison Park.</desc>
@@ -3923,10 +3911,6 @@
     <title lang="cs">EURONASCAR - Grand Prix Španělska (1. závod V8GP)</title>
     <desc lang="cs">Záznam 1. závodu EURONASCAR V8GP z Valencie.</desc>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225160000 +0000" channel="LALIGATVBAR.es">
-    <title>LALIGA TV BAR</title>
-    <desc>LALIGA TV BAR</desc>
-  </programme>
   <programme start="20261225120000 +0000" stop="20261225120800 +0000" channel="Ligue1+.fr">
     <title lang="en">Best of Ligue 1</title>
     <desc lang="en">Retrouvez les 20 plus beaux buts de David Trezeguet en Ligue 1 McDonald's.</desc>
@@ -4609,10 +4593,6 @@
   <programme start="20261225160000 +0000" stop="20261225200000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
     <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225200000 +0000" channel="LALIGATVBAR.es">
-    <title>LALIGA TV BAR</title>
-    <desc>LALIGA TV BAR</desc>
   </programme>
   <programme start="20261225160000 +0000" stop="20261225180500 +0000" channel="MUTV.uk">
     <title>U18s Replayed 26/27</title>
@@ -5305,10 +5285,6 @@
     <title>Intérieur sport Evénement</title>
     <sub-title>Isack Hadjar : Le Facteur X</sub-title>
     <desc>Intérieur sport propose de s'immerger dans le quotidien des sportifs de haut niveau, que ce soit lors de leur préparation aux grands événements ou en pleine compétition.</desc>
-  </programme>
-  <programme start="20261225200000 +0000" stop="20261226000000 +0000" channel="LALIGATVBAR.es">
-    <title>LALIGA TV BAR</title>
-    <desc>LALIGA TV BAR</desc>
   </programme>
   <programme start="20261225200000 +0000" stop="20261225220000 +0000" channel="NOVASPORT3.cz">
     <title lang="cs">1. FC Norimberk - VfL Osnabrück</title>
@@ -11020,6 +10996,10 @@
     <sub-title>Football. Premier League. 17e journée</sub-title>
     <desc>Fulham / Brighton &amp; Hove Albion.</desc>
   </programme>
+  <programme start="20261227083000 +0000" stop="20261227123000 +0000" channel="LALIGATVBAR.es">
+    <title>Torneo Internacional LaLiga FC Futures</title>
+    <desc>El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
+  </programme>
   <programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="SkySportPremierLeague.de">
     <title lang="de">PL: PL Stories (Kevin Keegan)</title>
     <desc lang="de">Vom furchtlosen Stürmer zu einer der inspirierendsten Persönlichkeiten des englischen Fußballs - das ist die Geschichte von Kevin Keegan. Seine Spielerkarriere bei Liverpool, Hamburg und der englischen Nationalmannschaft wird nachgezeichnet.</desc>
@@ -11522,6 +11502,10 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/GZ4Fu7j9fkxhxiArDeY_H55p3kmFl6YDu2euA6xGC4fGSJAWJUpv4iuYKCw4Jf3tGF18PGHvIBZS178pb4ZfRTfEqcBxZGL5DZP4KvV_uFEhH6XaI31c4iyb8rRn5lR5Qf83ftkketFjelYqK4nDSwEufpu4n0THvNs60DHv1_vG7Jl5bQkqCdxR5VXGJXdZhabtpruHM9plxpZPIZl7mOznyNsT2526tYXAMoPfZUezamVaKNjyVWlvLIvlX4pmsBWS8jb4GQLH5BFXZf2Gs87YT4BhNtjwJgFl6UXDtTm5qZ50k40" />
   </programme>
+  <programme start="20261227123000 +0000" stop="20261227150000 +0000" channel="LALIGATVBAR.es">
+    <title>Un día como comentarista de LaLiga</title>
+    <desc>Los narradores y comentaristas de LALIGA comparten anécdotas y curiosidades de su profesión.</desc>
+  </programme>
   <programme start="20261227123000 +0000" stop="20261227163000 +0000" channel="NOVASPORT2.cz">
     <title lang="cs">World Darts Championship 2027</title>
     <desc lang="cs">Přímý přenos Mistrovství světa v šipkách (Londýn, Velká Británie).</desc>
@@ -11702,6 +11686,10 @@
     <title>Perpignan / Lyon</title>
     <sub-title>Top 14 13e Journée</sub-title>
     <desc>Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227190000 +0000" channel="LALIGATVBAR.es">
+    <title>Torneo Internacional LaLiga FC Futures</title>
+    <desc>El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional. En esta edición tan especial, los partidos se disputan en el Estadio de Gran Canaria.</desc>
   </programme>
   <programme start="20261227150000 +0000" stop="20261227180000 +0000" channel="Ligue1+2.fr">
     <title lang="en">Ligue 1+ 2</title>
@@ -12128,6 +12116,10 @@
     <icon src="https://iptv-epg.org/images/lK8q7Ar8Ir_CU6WP9Abo2X_SBzZO-S-S2lFzgtx7CRs7TWXSnOkyo4mf_2NJs8V0fXPW7vZ0CKkO91COHwLy5BJmIqHKaQyaz30FopTIBD9Ozxjc" />
     <episode-num system="onscreen">S2026</episode-num>
   </programme>
+  <programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="LALIGATVBAR.es">
+    <title>LaLiga Rookies</title>
+    <desc>Los debutantes en LaLiga EA Sports se presentan ante el gran público. Los novatos quieren dejar atrás la timidez para entrar por todo lo alto en la máxima categoría del fútbol español.</desc>
+  </programme>
   <programme start="20261227190500 +0000" stop="20261227230500 +0000" channel="NOVASPORT2.cz">
     <title lang="cs">World Darts Championship 2027</title>
     <desc lang="cs">Přímý přenos Mistrovství světa v šipkách (Londýn, Velká Británie).</desc>
@@ -12141,6 +12133,10 @@
     <category lang="nl">Voetbal</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/ehK7h0ogbEV_h2yBdBigLMXFbari34qyAJ_gvYhhGEn35uSTNYQgYnEsUZYmrX77OExmYJYp2ZJy6a9bmcbEuUNVyw5hF0Thu5cgUzRyWOoam9IizuIRj48l13P-_dOpWwmHawBffUFZrWwYflpeAxVlarP-4Q7UMcBVCl1H2sD5hmhBm1RaUxYv0D9upVzSZ5AmyVdX-NwuaJBVKDiM6vzHjJ3Zew7Vv6vyOaMruGTQANM9eVloa-GepUgjt1F9Zsuih7aP5w98b-ABCZHy9yqcC8KjiEkgYPLgnlRBT1hysE1Y7_U" />
+  </programme>
+  <programme start="20261227193000 +0000" stop="20261227213000 +0000" channel="LALIGATVBAR.es">
+    <title>LaLiga</title>
+    <desc>El campeonato de la regularidad del fútbol español vuelve a contar con una colección de estrellas. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
   </programme>
   <programme start="20261227193000 +0000" stop="20261227215000 +0000" channel="M+LaLigaTV.es">
     <title lang="es">LALIGA EA SPORTS (T26/27): FC Barcelona - Real Sociedad</title>
@@ -12290,6 +12286,10 @@
     <title lang="cs">Kansas City Chiefs - San Francisco 49ers</title>
     <desc lang="cs">Přímý přenos 16. kola nejvyšší profesionální ligy amerického fotbalu NFL.</desc>
   </programme>
+  <programme start="20261227213000 +0000" stop="20261227220000 +0000" channel="LALIGATVBAR.es">
+    <title>Tiempo de revisión</title>
+    <desc>Análisis en profundidad de jugadas de Primera y Segunda División por parte del Comité Técnico de Árbitros.</desc>
+  </programme>
   <programme start="20261227213000 +0000" stop="20261227214000 +0000" channel="NOVASPORT1.cz">
     <title lang="cs">Run Aréna</title>
     <desc lang="cs">(13) Magazín o tom nejzajímavějším ze světa běhu.</desc>
@@ -12342,6 +12342,10 @@
   <programme start="20261227215500 +0000" stop="20261227220500 +0000" channel="NOVASPORT1.cz">
     <title lang="cs">Sportovní noviny</title>
     <desc lang="cs">Přehled nejdůležitějších sportovních událostí doma i ve světě. Aktuální reportáže a Borec na konec.</desc>
+  </programme>
+  <programme start="20261227220000 +0000" stop="20261228000000 +0000" channel="LALIGATVBAR.es">
+    <title>LaLiga</title>
+    <desc>El campeonato de la regularidad del fútbol español vuelve a contar con una colección de estrellas. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título. El Barcelona defiende corona.</desc>
   </programme>
   <programme start="20261227220000 +0000" stop="20261228000000 +0000" channel="NOVASPORT4.cz">
     <title lang="cs">Borussia Dortmund - Villarreal CF</title>
@@ -12477,6 +12481,10 @@
     <category lang="de">Sport</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/6SZFB2QBOrUxZdMLrJGpMbn6ALC9LIDwWJ4ZeZzgzmBe44qJER_ozD4VCeveDoUV8JHz7jGvIKaqv5569KTZ_Esl5tjAEtEdGZa0sYzkGWiqtArC7pDbsYgUktvg2xpg0gAx6Z0xhEaIcS2WwzeTqpjtiYFn7sY" />
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228040000 +0000" channel="LALIGATVBAR.es">
+    <title>LALIGA TV BAR</title>
+    <desc>LALIGA TV BAR</desc>
   </programme>
   <programme start="20261228000000 +0000" stop="20261228030000 +0000" channel="Ligue1+2.fr">
     <title lang="en">Ligue 1+ 2</title>
@@ -12694,6 +12702,10 @@
     <category lang="en">Documentaire sportif</category>
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/HaX0pu0qViwOnNzqfUUhuCQpnmPB46HoN_FkzxFeA66Gw7awc60c0n7Aqmt85iCsWpXoKN_BuvEmfDaFFdXdMrMQ79xoey9mDHNl9Sui8p7C02Xh9zmD" />
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228080000 +0000" channel="LALIGATVBAR.es">
+    <title>LALIGA TV BAR</title>
+    <desc>LALIGA TV BAR</desc>
   </programme>
   <programme start="20261228040000 +0000" stop="20261228080000 +0000" channel="beINSPORTSMAX6.fr">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
@@ -12973,6 +12985,10 @@
     <category lang="de">Sport</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/sSomNDneT-GzFILhxRHuia0_9b1G_yVrzi-P6RckXwMxnihKKLMMuIPA_LcCY8BgjtKH5xX1zjV_wDdKVHtH7N8zfsN7ZmurJPW8uKzzfMZKyfDDSI3JENz_wWXDqdLncvPFMV8DxhNt724lspMp3JKNY0zg6H4" />
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="LALIGATVBAR.es">
+    <title>Resúmenes LaLiga EA Sports</title>
+    <desc>Cada semana, los 20 equipos de la Primera División pelean en una de las categorías más igualadas del fútbol mundial. Este espacio repasa los encuentros que se disputan cada jornada en LaLiga.</desc>
   </programme>
   <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="NOVASPORT3.cz">
     <title lang="cs">SC Freiburg - RB Lipsko</title>
