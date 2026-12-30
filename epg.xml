@@ -425,39 +425,6 @@
     <display-name>ESPN+ 6 [1080p]</display-name>
     <icon src="https://m.media-amazon.com/images/I/41lChb5Q+KL.png" />
   </channel>
-  <programme start="20261228003800 +0000" stop="20261228022000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Aston Villa / Leeds</title>
-    <sub-title>Football. Premier League. 17e journée</sub-title>
-    <desc>Aston Villa / Leeds.</desc>
-  </programme>
-  <programme start="20261228022000 +0000" stop="20261228050000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228080000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261228080000 +0000" stop="20261228110000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261228110000 +0000" stop="20261228160000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261228160000 +0000" stop="20261228200000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261228200000 +0000" stop="20261228220000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
-  <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
-  </programme>
   <programme start="20261228230000 +0000" stop="20261229110000 +0000" channel="M+LaLigaTV3.es">
     <title lang="es">M+ LALIGA 3</title>
     <desc lang="es">M+ LALIGA 3.</desc>
@@ -540,11 +507,6 @@
     <desc lang="fr">beIN SPORTS, le plus grand des spectacles.</desc>
     <category lang="fr">Magazine sportif</category>
     <icon src="https://iptv-epg.org/images/xi2HXQdD_Q4ifcDg-VuJuHjXB2QKFgLX2Q_9laNU22ySeblQPcJSF8v46QhgDKcD1QK11MQo0agdVgigen-J_px6AH0s4QJxssp11CAowAaPVCWivPSW" />
-  </programme>
-  <programme start="20261229002000 +0000" stop="20261229061800 +0000" channel="CanalPlusSport.fr">
-    <title>Fin des programmes</title>
-    <sub-title>Divers</sub-title>
-    <desc>Fermeture de l'antenne à la fin des diffusions de la journée.</desc>
   </programme>
   <programme start="20261229010000 +0000" stop="20261229080000 +0000" channel="M+LaLigaTV2.es">
     <title lang="es">M+ LALIGA 2</title>
@@ -739,11 +701,6 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/sSomNDneT-GzFILhk7SWFMycgSpmya4WwtixppdhjB68-V2bTQ5-sgAAXmyUDR7d5VMnkIYG_u9HR5cskE_oPCAM7xRnjRfgnnqXKAFxh_wm7a6OYPULGxJSTfCapFNuYPeRrPyArG35Fh8SlTLFiF9EzCVR7Dc" />
   </programme>
-  <programme start="20261229061800 +0000" stop="20261229075300 +0000" channel="CanalPlusSport.fr">
-    <title>Histoire de champions rugby</title>
-    <sub-title>Emission Du 16 Avr. 2026</sub-title>
-    <desc>Histoire de champions rugby revisite les grandes figures et les moments marquants du rugby, en retraçant les parcours, exploits et épisodes qui ont façonné la légende de l'ovalie.</desc>
-  </programme>
   <programme start="20261229063000 +0000" stop="20261229064500 +0000" channel="SkySportPremierLeague.de">
     <title lang="de">EFL: Highlights XXL: Wolverhampton Wanderers - Swansea City, 23. Spieltag</title>
     <desc lang="de">Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL.</desc>
@@ -826,11 +783,6 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/eN6xfI7fMgfbZGoSAToljBPCh4SOuklGCtBNX5FIaOd_4jT9V7ZWVGxcNaA23OmKni0nSh_yzMvtlgsM1nt8UCI2Epejkl9nDH74J_UExHV9vRokG53hSmo8TpPTzwFTfa_hOyQzfIc1qPbYGBwIvnmXv8WVj-I" />
     <episode-num system="onscreen">S6 E20</episode-num>
-  </programme>
-  <programme start="20261229075300 +0000" stop="20261229093600 +0000" channel="CanalPlusSport.fr">
-    <title>Racing 92 / Stade Français Paris</title>
-    <sub-title>Top 14 13e Journée</sub-title>
-    <desc>Ce derby marque le tout dernier match du Racing 92 à la Plenitude Arena, son enceinte de Nanterre depuis 2017. Les deux voisins parisiens occupent la deuxième moitié de tableau et chercheront à relancer leur saison. Au coude-à-coude au classement, les deux équipes ont besoin de points pour rester au contact des places qualificatives pour les phases finales et éviter de s'enliser dans le bas de tableau.</desc>
   </programme>
   <programme start="20261229075900 +0000" stop="20261229082200 +0000" channel="Ligue1+.fr">
     <title lang="en">Ma super Ligue 1</title>
@@ -989,11 +941,6 @@
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/GAqNxgcwzpfeiAI2pd0nlbVye6X9ma1Q4hBuIe1hBSEEE8R_mRLWOhxFxKa4TKgrB6CdibNr9BIXqgm3SYLtk46zy_kX5g80H-O1b3YIZpI2CHOZMMPr" />
   </programme>
-  <programme start="20261229093600 +0000" stop="20261229102800 +0000" channel="CanalPlusSport.fr">
-    <title>Canal Rugby Club</title>
-    <sub-title>Boxing Day Top 14 : Résultats, Jack Willis Et Le Choc Toulouse Toulon</sub-title>
-    <desc>Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission propose encore plus d'immersion en direct des terrains chaque week-end et plus de reportages inside et d'interviews de personnalités du rugby afin de décrypter les enjeux et résultats de chaque journée.</desc>
-  </programme>
   <programme start="20261229094500 +0000" stop="20261229095500 +0000" channel="SkySportPremierLeague.de">
     <title lang="de">PL: Under the Skin: Coventry City</title>
     <desc lang="de">Der Blick hinter die Kulissen der Premier-League-Klubs: Under the Skin beleuchtet das Geschehen im Inneren der Vereine.</desc>
@@ -1040,11 +987,6 @@
     <category lang="es">Deportes</category>
     <category lang="es">Sports</category>
     <icon src="https://iptv-epg.org/images/kmtO55VrI7lnyBkPknw79FoLpvduksjpYgD15pBMSKzBxdyncDVVGdO7t1Onm0wdEPzHwmo8YtmCHIN0UZH8LOA4MbSYHE0uDWIp32OtoRYyo5OoUJ0QFK8agpEHx3xf-TaI" />
-  </programme>
-  <programme start="20261229102800 +0000" stop="20261229120200 +0000" channel="CanalPlusSport.fr">
-    <title>Toulouse / Toulon</title>
-    <sub-title>Top 14 13e Journée</sub-title>
-    <desc>L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin de la phase aller du championnat.</desc>
   </programme>
   <programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="SkySportPremierLeague.de">
     <title lang="de">PL: PL Stories (Granit Xhaka)</title>
@@ -1173,16 +1115,6 @@
     <title lang="de">blue Sport 5 Live</title>
     <category lang="de">Sports</category>
   </programme>
-  <programme start="20261229120200 +0000" stop="20261229123000 +0000" channel="CanalPlusSport.fr">
-    <title>Canal Rugby Club le débrief</title>
-    <sub-title>Toulouse S'impose Face À Toulon Avec Bonus Lors Du Boxing Day</sub-title>
-    <desc>Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des statistiques ainsi que tous les résultats et toutes les réactions à chaud des joueurs et des coachs sont passés en revue dans le magazine consacré au ballon ovale et au championnat de France Top 14.</desc>
-  </programme>
-  <programme start="20261229123000 +0000" stop="20261229142200 +0000" channel="CanalPlusSport.fr">
-    <title>L'année Golf 2026 : Coups doubles</title>
-    <sub-title>Doc. Sport</sub-title>
-    <desc>Retour sur une année 2026 riche en émotions sur les parcours de golf dans le monde. Ce documentaire revient sur les moments forts de la saison, les victoires marquantes et les exploits des meilleurs joueurs du circuit. Une rétrospective qui permettra de revivre les grands moments de la saison, et les grandes histoires qui ont ponctué l'actualité du golf international.</desc>
-  </programme>
   <programme start="20261229123000 +0000" stop="20261229130000 +0000" channel="SkySportPremierLeague.de">
     <title lang="de">PL: 90in30: NEW - MCI, 17. Spieltag</title>
     <desc lang="de">90 Minuten in 30 Minuten: Das Topspiel der Premier League in komprimierter Form.</desc>
@@ -1252,11 +1184,6 @@
     <title lang="de">blue Sport 2 Live</title>
     <category lang="de">Sports</category>
   </programme>
-  <programme start="20261229142200 +0000" stop="20261229145400 +0000" channel="CanalPlusSport.fr">
-    <title>Hors limites</title>
-    <sub-title>1re Année De Hors Limites. Partie 2</sub-title>
-    <desc>Une mission dédiée aux grands rendez-vous du golf mondial, avec des analyses, des images marquantes et les coulisses des compétitions majeures.</desc>
-  </programme>
   <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="SkySportPremierLeague.de">
     <title lang="de">EFL: Highlights, 21. Spieltag</title>
     <sub-title lang="de">League Two, 21. Spieltag</sub-title>
@@ -1271,11 +1198,6 @@
     <desc lang="es">El Antequera, tras eliminar al Levante, se mide a un Villarreal que llega después de seis victorias consecutivas en todas las competiciones. En juego, una plaza a octavos de final.</desc>
     <category lang="es">Deportes</category>
     <category lang="es">Sports</category>
-  </programme>
-  <programme start="20261229145400 +0000" stop="20261229161000 +0000" channel="CanalPlusSport.fr">
-    <title>Little Big Fred</title>
-    <sub-title>Doc. Sport</sub-title>
-    <desc>Frédéric Weis a passé sa vie entière sous les projecteurs, avant d’être aspiré par ses ténèbres intérieures. Joueur de basket de 2m17 au talent précoce, médaillé d'argent olympique en 2000, il renonce pourtant à la NBA. Un monde trop grand pour lui et ses démons intimes. Car la découverte de l’autisme de son fils est un choc qui l’entraine dans une spirale autodestructrice. Un personnage touchant et singulier qui lève le voile, sans tabou, sur sa quête d’acceptation et de reconstruction.</desc>
   </programme>
   <programme start="20261229150000 +0000" stop="20261229180000 +0000" channel="Ligue1+2.fr">
     <title lang="en">Ligue 1+ 2</title>
@@ -1397,11 +1319,6 @@
     <title lang="de">blue Sport 5 Live</title>
     <category lang="de">Sports</category>
   </programme>
-  <programme start="20261229161000 +0000" stop="20261229175700 +0000" channel="CanalPlusSport.fr">
-    <title>Montpellier / Bayonne</title>
-    <sub-title>Top 14 13e Journée</sub-title>
-    <desc>.</desc>
-  </programme>
   <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="SkySportPremierLeague.de">
     <title lang="de">PL: PL Rewind: Dimitar Berbatov (Man United 2010/11)</title>
     <desc lang="de">Dimitar Berbatov war für Manchester United ein echter Torjäger. Wir blicken auf die besten Szenen des bulgarischen Angreifers.</desc>
@@ -1463,11 +1380,6 @@
     <category lang="en">Documentaire sportif</category>
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/jWXw-uwKpG0pIR7aT6q8_vSgDEQ0WaXfvVmzjnfGKmPX61XLEZkraYt9gLHA5nocD7J0rbteAlJuRFVit-SbxoWGCkrMeMRJxDfnww041ZRL0X7X2ooi" />
-  </programme>
-  <programme start="20261229175700 +0000" stop="20261229193600 +0000" channel="CanalPlusSport.fr">
-    <title>Toulouse / Toulon</title>
-    <sub-title>Top 14 13e Journée</sub-title>
-    <desc>L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin de la phase aller du championnat.</desc>
   </programme>
   <programme start="20261229175700 +0000" stop="20261229180000 +0000" channel="Ligue1+.fr">
     <title lang="en">Joueurs de légende</title>
@@ -1617,11 +1529,6 @@
     <date>2026</date>
     <category lang="de">Sports</category>
   </programme>
-  <programme start="20261229193600 +0000" stop="20261229200000 +0000" channel="CanalPlusSport.fr">
-    <title>Fractionné Rugby</title>
-    <sub-title>Emission Du 22 Déc. 2026</sub-title>
-    <desc>Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritables émotions sous leurs impressionnantes carapaces. Découvres des belles histoires liées au monde de l'ovalie dans ce magazine consacré à ce sport.</desc>
-  </programme>
   <programme start="20261229194000 +0000" stop="20261229200000 +0000" channel="WillowSports.us">
     <title lang="en">Cricket Filler</title>
     <desc lang="en">Filler cricket programming.</desc>
@@ -1642,11 +1549,6 @@
   <programme start="20261229195500 +0000" stop="20261229201000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>Plateau sport</title>
     <desc>Plateau sport.</desc>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229213300 +0000" channel="CanalPlusSport.fr">
-    <title>Siya Kolisi, un destin sud-africain</title>
-    <sub-title>Doc. Sport</sub-title>
-    <desc>Ce documentaire raconte l'histoire du premier capitaine noir sud-africain de rugby, qui a mené l'équipe nationale sud-africaine vers la victoire à la Coupe du monde de rugby en 2019, contribuant ainsi à unifier le pays. Siya Kolisi évoque les divers défis auxquels il a dû faire face depuis ses modestes débuts jusqu'à devenir le premier capitaine africain noir des Springboks.</desc>
   </programme>
   <programme start="20261229200000 +0000" stop="20261229215000 +0000" channel="M+LaLigaTV.es">
     <title lang="es">Copa del Rey Mapfre (T26/27): Reus - Real Sociedad</title>
@@ -1818,11 +1720,6 @@
     
       <value>TV-PG</value>
     </rating>
-  </programme>
-  <programme start="20261229213300 +0000" stop="20261229232400 +0000" channel="CanalPlusSport.fr">
-    <title>L'odyssée du Top 14</title>
-    <sub-title>Doc. Sport</sub-title>
-    <desc>En août 1995, le rugby vivait une révolution avec le passage au professionnalisme. Aujourd'hui, le championnat de France de rugby, désormais célèbre sous l'appellation Top14, est devenu une compétition de référence dans le monde. Des figures marquantes de ces trente dernières années comme Dan Carter, Serge Blanco ou Antoine Dupont témoignent de l'évolution de ce championnat en commentant des archives.</desc>
   </programme>
   <programme start="20261229215000 +0000" stop="20261229230500 +0000" channel="M+LaLigaTV.es">
     <title lang="es">Universo Valdano </title>
@@ -2005,11 +1902,6 @@
     <title>Alisson: My Story</title>
     <desc>We are in Rome for the second part of our exclusive documentary, learning how Alisson fought to establish himself in the Italian capital and in Jürgen Klopp's Liverpool plans.</desc>
   </programme>
-  <programme start="20261229232400 +0000" stop="20261230012400 +0000" channel="CanalPlusSport.fr">
-    <title>Racing 92 / Stade Français Paris</title>
-    <sub-title>Top 14 13e Journée</sub-title>
-    <desc>Ce derby marque le tout dernier match du Racing 92 à la Plenitude Arena, son enceinte de Nanterre depuis 2017. Les deux voisins parisiens occupent la deuxième moitié de tableau et chercheront à relancer leur saison. Au coude-à-coude au classement, les deux équipes ont besoin de points pour rester au contact des places qualificatives pour les phases finales et éviter de s'enliser dans le bas de tableau.</desc>
-  </programme>
   <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="MUTV.uk">
     <title>PL: United v Sunderland 00/01</title>
     <desc>United Archives 9/9/00. A stand out Paul Scholes performance helps United sink Sunderland at Old Trafford.</desc>
@@ -2032,10 +1924,6 @@
     <category lang="en">Documentaire sportif</category>
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/veN165iGmakfo2uwfDj4z6_ga3A16E1PfLcixTydwEL87sc4ocC5aXlB5rTFxzj0c7G4QhaTB8VPN-JXEVyJG12K6ygZhJRLkcOhSlEBFOdwtIltIbTj" />
-  </programme>
-  <programme start="20261230000000 +0000" stop="20261230050000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261230000000 +0000" stop="20261230040000 +0000" channel="LALIGATVBAR.es">
     <title>LALIGA TV BAR</title>
@@ -2198,6 +2086,16 @@
     <title lang="de">blue Sport 5 Live</title>
     <category lang="de">Sports</category>
   </programme>
+  <programme start="20261230000300 +0000" stop="20261230000400 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
+  <programme start="20261230000400 +0000" stop="20261230014600 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Tottenham / Brighton &amp; Hove Albion</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Tottenham / Brighton &amp; Hove Albion.</desc>
+  </programme>
   <programme start="20261230000500 +0000" stop="20261230020500 +0000" channel="NOVASPORT1.cz">
     <title lang="cs">Anaheim Ducks - Colorado Avalanche</title>
     <desc lang="cs">Záznam utkání zámořské hokejové ligy NHL.</desc>
@@ -2353,7 +2251,7 @@
     <icon src="https://iptv-epg.org/images/VfwleXvWwC709ZQPV4-W64MiATgyXc-vr2JjhnhE60d7RdPzkcTD8MNKAQqAPdSvyMWwzAIZPKE-khqogjP1q5CywifvGalFRv2ZPmEABt3xNbz-" />
     <episode-num system="onscreen">S2019</episode-num>
   </programme>
-  <programme start="20261230012400 +0000" stop="20261230061000 +0000" channel="CanalPlusSport.fr">
+  <programme start="20261230012400 +0000" stop="20261230060900 +0000" channel="CanalPlusSport.fr">
     <title>Fin des programmes</title>
     <sub-title>Divers</sub-title>
     <desc>Fermeture de l'antenne à la fin des diffusions de la journée.</desc>
@@ -2384,6 +2282,10 @@
     <category lang="nl">Sport</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/rtwLCpKJib9_SwFjDzaxZynK19jFqBmrajEoE-8UhEzkx2WqmsM5e97W7cLgHWIFXTPRLxARwDreQJSXU6E-L35UseVbVW4YBIPvcm6A27ZexWRByF2sJyi8BRu4g92ndhpQejHYizltqAV85ZRTrFDcYm6znr3HahlNOYOK50IwS6nQH4xn6RfThQcorp8aTS9Wb62hz26XMSi_dAWfQCltFgwmHC3hS__oLcdQG0R0lHW7OpcG8LNWFJltFlHuqpZl71K4KOod43N9fTbbpTsnEjNBJq1K29jfBXbPPk6BjdHiZasZKXgA-e0k" />
+  </programme>
+  <programme start="20261230014600 +0000" stop="20261230050000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261230015000 +0000" stop="20261230020000 +0000" channel="Ligue1+.fr">
     <title lang="en">Patrick Videira, incassable</title>
@@ -3151,7 +3053,7 @@
     <title lang="cs">Exeter Chiefs - Saracens</title>
     <desc lang="cs">Záznam ragbyového utkání 8. kola anglického Premiership Rugby.</desc>
   </programme>
-  <programme start="20261230061000 +0000" stop="20261230074100 +0000" channel="CanalPlusSport.fr">
+  <programme start="20261230060900 +0000" stop="20261230074100 +0000" channel="CanalPlusSport.fr">
     <title>Sail GP : L'année 2026</title>
     <sub-title>Mag. Sport</sub-title>
     <desc>Créé en 2019, SAIL GP est l'une des compétitions les plus rapides et technologiques du monde de la voile. Il réunit chaque année, sur plusieurs étapes autour du globe, des équipes nationales (France, Australie, Nouvelle-Zélande, Suisse, USA, etc.), qui s'affrontent sur des catamarans volants F50 capables de dépasser les 100 km/h.</desc>
@@ -4018,7 +3920,7 @@
     <title lang="cs">MXGP Nizozemsko</title>
     <desc lang="cs">Záznam druhého závodu Mistrovství světa v motokrosu MXGP z Nizozemska.</desc>
   </programme>
-  <programme start="20261230110000 +0000" stop="20261230160000 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261230110000 +0000" stop="20261230135900 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
     <desc>La Premier League sur Canal+.</desc>
   </programme>
@@ -4634,6 +4536,16 @@
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/NklNQDyMkjngj3Y_o3euJKCOYXQMarHCWROHUvp0ruk25rtP0ZpA4Rx0m-iE8tn-MYPKEtHh-rP-jly2kAQj2VgoeoZQduqEyPGxnXO2_bbD2evp_h8J" />
   </programme>
+  <programme start="20261230135900 +0000" stop="20261230140000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230154200 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Hull City / Leeds</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Hull City / Leeds.</desc>
+  </programme>
   <programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="MUTV.uk">
     <title>PL: United v Sunderland 12/13</title>
     <desc>United Archives 15/12/12. Struggling Sunderland provided the opposition as United looked to build on their derby day success the previous weekend.</desc>
@@ -4973,6 +4885,16 @@
     <title lang="cs">BCROSS RUN CHAMPIONSHIP II. - MČR 2026</title>
     <desc lang="cs">Finále sezóny 2026 a mistrovství České republiky v hybridním fitness závodění.</desc>
   </programme>
+  <programme start="20261230154200 +0000" stop="20261230154300 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
+  <programme start="20261230154300 +0000" stop="20261230172500 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Tottenham / Brighton &amp; Hove Albion</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Tottenham / Brighton &amp; Hove Albion.</desc>
+  </programme>
   <programme start="20261230154500 +0000" stop="20261230164500 +0000" channel="NOVASPORT6.cz">
     <title lang="cs">UFC Main Event: Du Plessis vs. Strickland 2</title>
   </programme>
@@ -5003,10 +4925,6 @@
     
       <value>TV-PG</value>
     </rating>
-  </programme>
-  <programme start="20261230160000 +0000" stop="20261230192700 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261230160000 +0000" stop="20261230200000 +0000" channel="LALIGATVBAR.es">
     <title>LALIGA TV BAR</title>
@@ -5351,6 +5269,16 @@
   <programme start="20261230171500 +0000" stop="20261230173000 +0000" channel="SkySportsFootball.uk">
     <title>EFL 26/27: Middlesbrough v Bolton</title>
     <desc>Middlesbrough play host to Bolton Wanderers at the Riverside Stadium in the Sky Bet Championship.</desc>
+  </programme>
+  <programme start="20261230172500 +0000" stop="20261230172700 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
+  <programme start="20261230172700 +0000" stop="20261230190900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Everton / Manchester City</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Everton / Manchester City.</desc>
   </programme>
   <programme start="20261230173000 +0000" stop="20261230192000 +0000" channel="CanalPlusSport.fr">
     <title>Coeurs de lions</title>
@@ -5709,6 +5637,15 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/ew9NEJwoUYsYP6jlUJ1QxaI5I_85aXRWAAjy_PIPZEhNRsR6ESYpl7Q04hPfQbvPOLFgqiPIyF2opz8uJI6y3rPeA7urvTv5IzzaGeJ1z-o2NX_o0VzpGGNAu_qZMIY51KZEy4t4UMn_dSqao9nb6VUuJ3WFZ7epvBwgjxfsz-pWnfYqcApP8d2aC41yk8sQMRqbA0Cawuf0fcme-qzc5ufxU80bKM_hsgFljF8zQMn1cSUdzEA-IkZO2i8j4p7J3qQknYc9W_qW-YLeFUAK9GU-dGPnA77odVxYQ-tQQLZRzA" />
   </programme>
+  <programme start="20261230190900 +0000" stop="20261230191000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
+  <programme start="20261230191000 +0000" stop="20261230192900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Plateau sport</title>
+    <desc>Plateau sport.</desc>
+  </programme>
   <programme start="20261230191000 +0000" stop="20261230194000 +0000" channel="WillowSports.us">
     <title lang="en">Cricket Review</title>
     <sub-title lang="en">South Africa Women vs India Women: 3rd T20I</sub-title>
@@ -5765,10 +5702,10 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/QLhC5HhyrwDvVbSfLdRshLaPf6rckPJbgUUbvSgJ14oUHx4yMCneKvmfKovzi1l9_prZcTjK1xxZ1_yFZpsJDXdRX8HB183dGJA1hUKZkbPnBr9JKpZF_JjdXFU86JOtzxt_xG5evxCg3IkZiETpRspaH4y9ZWY5FoBdf3bpSvb9Jb0OhB5jdR79DW5ckUsv_-4M_TayKhf0xVtiX3yz8_6b2n7uJapS6lCexdBVq0D4VhIfbJMaABF4sAtYrpDAOb6X3GQ-mzw7ehQlu8LcPtJcgRokOVpZFa1nzqezmsEoFA" />
   </programme>
-  <programme start="20261230192700 +0000" stop="20261230195400 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Premier League Preview</title>
-    <sub-title>18e journée</sub-title>
-    <desc>Premier League Preview.</desc>
+  <programme start="20261230192900 +0000" stop="20261230223000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>The Multiplex</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>The Multiplex.</desc>
   </programme>
   <programme start="20261230193000 +0000" stop="20261230213000 +0000" channel="MUTV.uk">
     <title>Matchday Live: Radio commentary</title>
@@ -5810,15 +5747,6 @@
     <category lang="en">Documentaire sportif</category>
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/LXlfw5bElh13YTj_vJBiDzmlUVuiHeXvuPJ1bFsE1EfFO-n_rLs2oAHzzeC1kehvgJhnUqhZX3sCgN33bl85WInhopG7XbL_DhTtgW-dMAk15hT8z8Uf" />
-  </programme>
-  <programme start="20261230195400 +0000" stop="20261230195500 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Sommaire Premier League</title>
-    <sub-title>18e journée</sub-title>
-    <desc>Sommaire Premier League.</desc>
-  </programme>
-  <programme start="20261230195500 +0000" stop="20261230201000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Plateau sport</title>
-    <desc>Plateau sport.</desc>
   </programme>
   <programme start="20261230195600 +0000" stop="20261230200000 +0000" channel="Ligue1+.fr">
     <title lang="en">Amine Gouiri, l'interview évènement</title>
@@ -5927,11 +5855,6 @@
   <programme start="20261230200500 +0000" stop="20261230220000 +0000" channel="NOVASPORT1.cz">
     <title lang="cs">Harlequins - Northampton Saints</title>
     <desc lang="cs">Záznam ragbyového utkání 8. kola anglického Premiership Rugby.</desc>
-  </programme>
-  <programme start="20261230201000 +0000" stop="20261230221000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Everton / Manchester City</title>
-    <sub-title>Football. Premier League. 18e journée</sub-title>
-    <desc>Everton / Manchester City.</desc>
   </programme>
   <programme start="20261230201000 +0000" stop="20261230221000 +0000" channel="PlaySports2.be">
     <title lang="nl">Premier League</title>
@@ -6183,10 +6106,6 @@
     <title lang="cs">NHL News</title>
     <desc lang="cs">Hokejové zpravodajství z NHL.</desc>
   </programme>
-  <programme start="20261230221000 +0000" stop="20261230222000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Plateau sport</title>
-    <desc>Plateau sport.</desc>
-  </programme>
   <programme start="20261230221000 +0000" stop="20261230230000 +0000" channel="PlaySports2.be">
     <title lang="nl">Play Sports</title>
     <desc lang="nl">Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.</desc>
@@ -6234,19 +6153,9 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/PuyxXSnq9RzJaGllMw648Y3L5FAfdo-H90HIjZlIGlUww_ISNBUbJ9vckOR4UX-qkzigm00cpnglZHiKoG9IxyWGI0487nPsPbEquPTXvHQoqqvxmNzLWPLJtSkznPHNf6qoDDBYfN2vwGJWr3I1t9pxNoanLM-yCBS_zfcU9XFncpRxb23Izie-_uJr0RheDnRjleP8Un1SsRgArsyZr5KQ4J9Dan_i_MgdLG88XG0lHJDtApELxWhvNTB00sp8XRdT8QkXtrNVNcEdtSiyWPC3BfqDeYeirLNoPUacAPVBhQ" />
   </programme>
-  <programme start="20261230222000 +0000" stop="20261230222100 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Sommaire Premier League</title>
-    <sub-title>18e journée</sub-title>
-    <desc>Sommaire Premier League.</desc>
-  </programme>
   <programme start="20261230222000 +0000" stop="20261231000500 +0000" channel="NOVASPORT1.cz">
     <title lang="cs">Colorado Avalanche - St. Louis Blues</title>
     <desc lang="cs">Záznam utkání zámořské hokejové ligy NHL.</desc>
-  </programme>
-  <programme start="20261230222100 +0000" stop="20261230230000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Hull City / Leeds</title>
-    <sub-title>Football. Premier League. 18e journée</sub-title>
-    <desc>Hull City / Leeds.</desc>
   </programme>
   <programme start="20261230222100 +0000" stop="20261230235500 +0000" channel="PlaySports4.be">
     <title lang="nl">Hockey Pro League</title>
@@ -6256,6 +6165,11 @@
     <category lang="nl">Hockey</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/Zz_fBswidLsy42hnU6Oav1VECXfbVm9_dKvJ-xwv1DdLTop_0XKWszmO8M5lPPRvwZhbkfLvvJa9XHtoXsIoFpBj3Z23VznOFaV99378vshXdwus09qBFP5BJVQ4VrmmW8VWvDSwme3Z3QjZrreWDOSJJxTAxwSJH76pTbhxV5waFuUwxw03JRtpQGZ5Jf7m-V6KXadsOZpNbE1On6gi5bvbiJFbyXqrPb5DM3w7XE46NvckQBN92PztZvz88Il2YlfMJGVR0gzIbwaaq-HZRoAjG0R9cfxbHA9eDT9rVMQGPg" />
+  </programme>
+  <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Fulham / Arsenal</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Fulham / Arsenal.</desc>
   </programme>
   <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="MUTV.uk">
     <title>Premier League Highlights 26/27</title>
@@ -6687,6 +6601,11 @@
     <title lang="de">blue Sport 5 Live</title>
     <category lang="de">Sports</category>
   </programme>
+  <programme start="20261231000300 +0000" stop="20261231000400 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
   <programme start="20261231000300 +0000" stop="20261231015200 +0000" channel="PlaySports1.be">
     <title lang="nl">Premier League</title>
     <sub-title lang="nl">Sunderland - Crystal Palace</sub-title>
@@ -6697,14 +6616,14 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/lvW_kI9DLZtF62ehfTjldAcecZqyszaoVGyXaQOvXI5TiBgKL41gZ2bTdb6Gnt5ffB32231pLHpC04iN3Cmt-zPjkg8hjDfBB8JaujfRAm-JrU4jGWMMwnimHeX9uFyHs8bD907spa6l3Y4ywWI8shLLlcnWlMOpuH5aUrgeyMCuFYK46wT99PzaQnwTzNBM7NRWI7e1ZoNjlWaSy4L--b_uLjvestPfrPLF2RzhG0uQ2axzcfSb1ZxgYNG_gFWA4oCsuRZpi-y-3Hgppl-rQQCrVtXWkMlpqp9QOlvXbZ9Ejg" />
   </programme>
+  <programme start="20261231000400 +0000" stop="20261231014600 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Tottenham / Brighton &amp; Hove Albion</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Tottenham / Brighton &amp; Hove Albion.</desc>
+  </programme>
   <programme start="20261231000500 +0000" stop="20261231003500 +0000" channel="NOVASPORT1.cz">
     <title lang="cs">Magazín Muaythai</title>
     <desc lang="cs">(4) Pořad o dění v thajském boxu nejen v České republice.</desc>
-  </programme>
-  <programme start="20261231001400 +0000" stop="20261231015600 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Manchester United / Sunderland</title>
-    <sub-title>Football. Premier League. 18e journée</sub-title>
-    <desc>Manchester United / Sunderland.</desc>
   </programme>
   <programme start="20261231001500 +0000" stop="20261231003000 +0000" channel="SkySportsFootball.uk">
     <title>EFL 26/27: Swansea City v QPR</title>
@@ -6722,7 +6641,7 @@
     <title>Indian Wells Memories</title>
     <desc>Take a trip down memory lane on the ATP Tour with a look at Indian Wells.</desc>
   </programme>
-  <programme start="20261231001600 +0000" stop="20261231062000 +0000" channel="CanalPlusSport.fr">
+  <programme start="20261231001600 +0000" stop="20261231064100 +0000" channel="CanalPlusSport.fr">
     <title>Fin des programmes</title>
     <sub-title>Divers</sub-title>
     <desc>Fermeture de l'antenne à la fin des diffusions de la journée.</desc>
@@ -6906,6 +6825,10 @@
     <title>PL: Newcastle v Nott'm Forest Hlts</title>
     <desc>Newcastle United play host to Nottingham Forest at St James' Park in the Premier League.</desc>
   </programme>
+  <programme start="20261231014600 +0000" stop="20261231050000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
   <programme start="20261231014800 +0000" stop="20261231020100 +0000" channel="Ligue1+.fr">
     <title lang="en">Club profile</title>
     <category lang="en">Magazine sportif</category>
@@ -6918,10 +6841,6 @@
     <category lang="nl">Sport</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/t71d6wU0he6YXQnJCEeO_XJ-PF51FUeWyKTy2779nXmFdypntzQx9H6s1UUqoc9d4hjDww4WsoXO2bN4Vacc_NXbN9PoJ8RDsH8Yy9uyOmVnzF4PYhpweR3kyldcQfHjUJS0oJWtPhhPB7f8U9o7EL2v1Lp-jxgK1qJ1SgjKoj6s-I69k0ba0S-GqEslISgn8iD87IMAsgH0mMqxQiGfGl1VtxbxB32gsX2j31E5lroczIN17Kh94st0HKt58cNFxafvfK6s0o2pgzkmS_-oTHb75HPhyqA9KwZTLB-Yhf8suweKE6jBiL9hoket" />
-  </programme>
-  <programme start="20261231015600 +0000" stop="20261231050000 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>La Premier League sur Canal+</title>
-    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261231020000 +0000" stop="20261231031500 +0000" channel="LFCTV.uk">
     <title>Flags and Banners: The Art of LFC</title>
@@ -7402,7 +7321,7 @@
     <title>Darts Gold: Anderson v Harvey</title>
     <desc>A chance to relive some classic darts action. Here, back at the 1999 PDC World Darts Championship, Bob Anderson takes on Jamie Harvey.</desc>
   </programme>
-  <programme start="20261231050000 +0000" stop="20261231060100 +0000" channel="CanalPlusPremierLeague.fr">
+  <programme start="20261231050000 +0000" stop="20261231080000 +0000" channel="CanalPlusPremierLeague.fr">
     <title>La Premier League sur Canal+</title>
     <desc>La Premier League sur Canal+.</desc>
   </programme>
@@ -7739,11 +7658,6 @@
     <title lang="de">blue Sport 2 Live</title>
     <category lang="de">Sports</category>
   </programme>
-  <programme start="20261231060100 +0000" stop="20261231074400 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Crystal Palace / Bournemouth</title>
-    <sub-title>Football. Premier League. 18e journée</sub-title>
-    <desc>Crystal Palace / Bournemouth.</desc>
-  </programme>
   <programme start="20261231060500 +0000" stop="20261231074500 +0000" channel="NOVASPORT1.cz">
     <title lang="cs">Harlequins - Northampton Saints</title>
     <desc lang="cs">Záznam ragbyového utkání 8. kola anglického Premiership Rugby.</desc>
@@ -7751,11 +7665,6 @@
   <programme start="20261231061500 +0000" stop="20261231064500 +0000" channel="SkySportsGolf.uk">
     <title>Fitz 26</title>
     <desc>Exploring their family bond, shared ambition and support system.</desc>
-  </programme>
-  <programme start="20261231062000 +0000" stop="20261231073700 +0000" channel="CanalPlusSport.fr">
-    <title>La clinique des sports</title>
-    <sub-title>Emission Du 17 Nov. 2026</sub-title>
-    <desc>Ce rendez-vous mensuel explore les liens entre performance et santé. Médecins du sport, kinésithérapeutes, préparateurs physiques et psychologues y analysent en profondeur la préparation physique et mentale, ainsi que la prévention des blessures. Expertise et expérience se rencontrent pour décrypter les mécanismes de la performance et les stratégies permettant de mieux comprendre le corps et l'esprit des sportifs.</desc>
   </programme>
   <programme start="20261231063000 +0000" stop="20261231071500 +0000" channel="LFCTV.uk">
     <title>We Are Liverpool: Robbie Keane</title>
@@ -7786,6 +7695,11 @@
   <programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="TNTSports3.uk">
     <title>Cyclo-cross: Diegem</title>
     <desc>Action from the 50th edition of the Diegem Cross, as the men's elite field brings the curtain down on the famous night race through the village under the lights.</desc>
+  </programme>
+  <programme start="20261231064100 +0000" stop="20261231075800 +0000" channel="CanalPlusSport.fr">
+    <title>La clinique des sports</title>
+    <sub-title>Emission Du 17 Nov. 2026</sub-title>
+    <desc>Ce rendez-vous mensuel explore les liens entre performance et santé. Médecins du sport, kinésithérapeutes, préparateurs physiques et psychologues y analysent en profondeur la préparation physique et mentale, ainsi que la prévention des blessures. Expertise et expérience se rencontrent pour décrypter les mécanismes de la performance et les stratégies permettant de mieux comprendre le corps et l'esprit des sportifs.</desc>
   </programme>
   <programme start="20261231064500 +0000" stop="20261231080000 +0000" channel="SkySportsGolf.uk">
     <title>2026: Tales From The Year In Golf</title>
@@ -7949,11 +7863,6 @@
     <category lang="en">Special</category>
     <icon src="https://iptv-epg.org/images/gJStwgQ29iOJa0Ebg8vjALVv2-v0Gn5A8TJ2KkrUnfWoKtf3eJ-0bhWF99cW-rnzbagHSgTSI5-id01p5ILEeVy9_5DyzrrC240rgiEDad0" />
   </programme>
-  <programme start="20261231073700 +0000" stop="20261231092200 +0000" channel="CanalPlusSport.fr">
-    <title>Toulouse / Toulon</title>
-    <sub-title>Top 14 13e Journée</sub-title>
-    <desc>L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin de la phase aller du championnat.</desc>
-  </programme>
   <programme start="20261231073900 +0000" stop="20261231092500 +0000" channel="PlaySports4.be">
     <title lang="nl">Hockey Pro League</title>
     <sub-title lang="nl">Nederland - België</sub-title>
@@ -7969,11 +7878,6 @@
     <category lang="en">Magazine sportif</category>
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/GAqNxgcwzpfeiAI2pd0nlbVye6X9ma1Q4hBuIe1hBSEEE8R_mRLWOhxFxKa4TKgrB6CdibNr9BIXqgm3SYLtk46zy_kX5g80H-O1b3YIZpI2CHOZMMPr" />
-  </programme>
-  <programme start="20261231074400 +0000" stop="20261231092800 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Manchester United / Sunderland</title>
-    <sub-title>Football. Premier League. 18e journée</sub-title>
-    <desc>Manchester United / Sunderland.</desc>
   </programme>
   <programme start="20261231074400 +0000" stop="20261231092700 +0000" channel="PlaySports1.be">
     <title lang="nl">Bundesliga</title>
@@ -8002,6 +7906,15 @@
   <programme start="20261231074500 +0000" stop="20261231080000 +0000" channel="TNTSports3.uk">
     <title>MotoGP Rewind: USA 2026</title>
     <desc>A look back at the third round of the 2026 MotoGP season at Circuit Of The Americas in Texas.</desc>
+  </programme>
+  <programme start="20261231075800 +0000" stop="20261231093200 +0000" channel="CanalPlusSport.fr">
+    <title>Toulouse / Toulon</title>
+    <sub-title>Top 14 13e Journée</sub-title>
+    <desc>L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin de la phase aller du championnat.</desc>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231110000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20261231080000 +0000" stop="20261231120000 +0000" channel="LALIGATVBAR.es">
     <title>LALIGA TV BAR</title>
@@ -8349,11 +8262,6 @@
     <title>MotoGP Rewind: Czechia 2026</title>
     <desc>We rewind to round nine of the 2026 MotoGP season and the Grand Prix of Czechia at Automotodrom Brno, as Marc Marquez looked to secure back-to-back victories.</desc>
   </programme>
-  <programme start="20261231092200 +0000" stop="20261231110900 +0000" channel="CanalPlusSport.fr">
-    <title>Castres / Bordeaux-Bègles</title>
-    <sub-title>Top 14 13e Journée</sub-title>
-    <desc>.</desc>
-  </programme>
   <programme start="20261231092500 +0000" stop="20261231105500 +0000" channel="PlaySports4.be">
     <title lang="nl">Hockey Pro League</title>
     <sub-title lang="nl">Duitsland - België</sub-title>
@@ -8372,11 +8280,6 @@
     <category lang="nl">Voetbal</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/BTEioVhTKVNZkz0_uEIy_KErQCXKdpfuI7Eq-aSvDMGQa8fKnRB-J8FYL3-SUsVtwD7KPMEXN1lpZO4mhyU0P9kSvJW92OeMKaB1bUTIJ2mAf8Ac3-ZS54IEcyj3oqWp4S3QPqVU9VLlTvmsG6ScIMc8Gk9y714DF0KM9eiS_dIrb5taokYi5rvPDVbDwoBLe4zhFl_adT4eV6xlYxcZRr7J_dv6tA68FG0mrINnqSg5TMmHadIg-HpZr_lJ5cFRHdkl2dgmTpYLcVm-Oybk8VWOokj-sMKFygkxdD6PuHJBQA" />
-  </programme>
-  <programme start="20261231092800 +0000" stop="20261231111100 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Hull City / Leeds</title>
-    <sub-title>Football. Premier League. 18e journée</sub-title>
-    <desc>Hull City / Leeds.</desc>
   </programme>
   <programme start="20261231093000 +0000" stop="20261231113000 +0000" channel="LFCTV.uk">
     <title>Aston Villa v Liverpool: The Match</title>
@@ -8417,6 +8320,11 @@
   <programme start="20261231093000 +0000" stop="20261231094500 +0000" channel="TNTSports3.uk">
     <title>MotoGP Rewind: Netherlands 2026</title>
     <desc>A look back at the 2026 MotoGP Grand Prix of Netherlands at TT Circuit Assen, where Ai Ogura became the first Japanese rider to win a premier-class race since 2004.</desc>
+  </programme>
+  <programme start="20261231093200 +0000" stop="20261231111100 +0000" channel="CanalPlusSport.fr">
+    <title>Castres / Bordeaux-Bègles</title>
+    <sub-title>Top 14 13e Journée</sub-title>
+    <desc>.</desc>
   </programme>
   <programme start="20261231093600 +0000" stop="20261231095600 +0000" channel="Ligue1+.fr">
     <title lang="en">Ma super Ligue 1</title>
@@ -8624,6 +8532,10 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/jB_BMI4wUFr6v4bOopvchzSv24eIo7IqyjNm8Y6VOHXUeMZs1YAttnUq6d0aRxVhCyBkxG29G6VA2SZhyMl8KRadVm6D6gkwbNVvAqgO7wHH6br71cXmd0kE3U_VaSB4KCPV8F-kI8DjHW8-W1RTrm-a_8S6F49qpRXDS_G0jeG07Cv2BSrF34WLy6W4BNIWLmlgITgcWkh7Qpog-syK5czXMqdES90dxknzQXSkNUhbxwRsA6T1JcbuSMVGvLKQQNMBKIzfImeHHLmNWTKuuC8qz1Jsb_XCAXXfvB8zDyBFPw" />
   </programme>
+  <programme start="20261231110000 +0000" stop="20261231135900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
   <programme start="20261231110000 +0000" stop="20261231230000 +0000" channel="M+LaLigaTV2.es">
     <title lang="es">M+ LALIGA 2</title>
     <desc lang="es">M+ LALIGA 2.</desc>
@@ -8719,19 +8631,14 @@
     <category lang="en">Special</category>
     <icon src="https://iptv-epg.org/images/gJStwgQ29iOJa0Ebg8vjALVv2-v0Gn5A8TJ2KkrUnfWoKtf3eJ-0bhWF99cW-rnzbagHSgTSI5-id01p5ILEeVy9_5DyzrrC240rgiEDad0" />
   </programme>
-  <programme start="20261231110900 +0000" stop="20261231113800 +0000" channel="CanalPlusSport.fr">
-    <title>Le jour de gloire</title>
-    <sub-title>Romain Wattel Klm Open 2017</sub-title>
-    <desc>Un golfeur se souvient du jour et des circonstances dans lesquelles il a remporté un trophée majeur sur le circuit PGA ou EPGA et il livre les anecdotes de cette journée de gloire.</desc>
-  </programme>
   <programme start="20261231111000 +0000" stop="20261231121500 +0000" channel="TNTSports5.uk">
     <title>Live: Ski Jumping Four Hills: Four Hills - Event 2</title>
     <desc>Action from the women’s HS 142 qualifying in Garmisch-Partenkirchen, the second event in the prestigious Four Hills tournament and part of the 2026/27 FIS Ski Jumping World Cup.</desc>
   </programme>
-  <programme start="20261231111100 +0000" stop="20261231125500 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Tottenham / Brighton &amp; Hove Albion</title>
-    <sub-title>Football. Premier League. 18e journée</sub-title>
-    <desc>Tottenham / Brighton &amp; Hove Albion.</desc>
+  <programme start="20261231111100 +0000" stop="20261231113900 +0000" channel="CanalPlusSport.fr">
+    <title>Le jour de gloire</title>
+    <sub-title>Romain Wattel Klm Open 2017</sub-title>
+    <desc>Un golfeur se souvient du jour et des circonstances dans lesquelles il a remporté un trophée majeur sur le circuit PGA ou EPGA et il livre les anecdotes de cette journée de gloire.</desc>
   </programme>
   <programme start="20261231111100 +0000" stop="20261231125400 +0000" channel="PlaySports1.be">
     <title lang="nl">Premier League</title>
@@ -8810,7 +8717,7 @@
     <icon src="https://iptv-epg.org/images/iuqnH6x7P12bdUNFZln-HBhRy--J0VWzocrZeRTZH29YCFwurmTzRK07Vu1UFIaf48avpuQtvGLWRk5vHJi3NhFM2aCb7WkTUwcpog87tzjSDCiqMjriPxe6YAqvkuR0qUvonpXC" />
     <episode-num system="onscreen">S9</episode-num>
   </programme>
-  <programme start="20261231113800 +0000" stop="20261231132500 +0000" channel="CanalPlusSport.fr">
+  <programme start="20261231113900 +0000" stop="20261231132600 +0000" channel="CanalPlusSport.fr">
     <title>Saison régulière - Jupiter Links / Los Angeles Golf Club</title>
     <sub-title>Tgl</sub-title>
     <desc>Après une première édition remportée par Atlanta Drive GC, emmené par Justin Thomas, Patrick Cantlay, Billy Horschel et Lucas Glover, la Tomorrow's Golf League (TGL) dispute sa deuxième saison au SoFi Center de Palm Beach Gardens. Créée par Tiger Woods et Rory McIlroy, cette compétition de golf indoor oppose six équipes composées de certains des meilleurs joueurs du monde, dans un format pensé pour le rythme et l'intensité du match.</desc>
@@ -9126,11 +9033,6 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/ueDf44YcK5RCluePbGU3hjOHHYnFUui3ee12wRd4i5fNm47AD_J0l90ktLSdrstaMIaPgIbz14YPfrtkuay2ao89us_qWq25c-sgT5Meh1ioc9oNMymbEvCZuFj13MTqLTfBrJTedCyXKBHK0AOeyKJxoda7HcYdeUBZT-SBEUG9WRkczn6dKrYNLhySb7D-MRNoTAC0GtdYw34Ptjtkydwa5KOud231UvNWDw_vAP-LulXM1SKAvQm_i2Q4UrZfX1f_ifVX292XsjFj9TBd-LZIYaXT9A02_uAsjfkHaA_KXg" />
   </programme>
-  <programme start="20261231125500 +0000" stop="20261231143800 +0000" channel="CanalPlusPremierLeague.fr">
-    <title>Everton / Manchester City</title>
-    <sub-title>Football. Premier League. 18e journée</sub-title>
-    <desc>Everton / Manchester City.</desc>
-  </programme>
   <programme start="20261231125900 +0000" stop="20261231134900 +0000" channel="PlaySports3.be">
     <title lang="nl">MIDMID TAPES</title>
     <sub-title lang="nl">Aflevering 1</sub-title>
@@ -9222,7 +9124,7 @@
     <title lang="cs">Motul Grand Prix of Valencia (závod Moto2)</title>
     <desc lang="cs">Záznam závodu třídy Moto2 (Circuit Ricardo Tormo, Valencie).</desc>
   </programme>
-  <programme start="20261231132500 +0000" stop="20261231135800 +0000" channel="CanalPlusSport.fr">
+  <programme start="20261231132600 +0000" stop="20261231135800 +0000" channel="CanalPlusSport.fr">
     <title>Kimi Antonelli : La nouvelle étoile</title>
     <sub-title>Doc. Sport</sub-title>
     <desc>À 20 ans, Kimi Antonelli est devenu en 2026 le plus jeune champion du monde de l’histoire de la Formule 1, après seulement deux saisons. Retour sur la trajectoire exceptionnelle et fulgurante de ce gamin italien, couvé par Mercedes, aussi rapide que rayonnant.</desc>
@@ -9284,6 +9186,21 @@
     <category lang="en">Magazine sportif</category>
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/lYaJ03B86w3NVDsMw7gfFd603OQZ4m-QGqlYbHirKCMt4EhugB955PohX-QWC3zQfNzcRYb0yorQO1ICEPoQlXVo4GHKJXXcFGNxY7jjL1_5yqy3sffd" />
+  </programme>
+  <programme start="20261231135800 +0000" stop="20261231152900 +0000" channel="CanalPlusSport.fr">
+    <title>Sail GP : L'année 2026</title>
+    <sub-title>Mag. Sport</sub-title>
+    <desc>Créé en 2019, SAIL GP est l'une des compétitions les plus rapides et technologiques du monde de la voile. Il réunit chaque année, sur plusieurs étapes autour du globe, des équipes nationales (France, Australie, Nouvelle-Zélande, Suisse, USA, etc.), qui s'affrontent sur des catamarans volants F50 capables de dépasser les 100 km/h.</desc>
+  </programme>
+  <programme start="20261231135900 +0000" stop="20261231140000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231154200 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Hull City / Leeds</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Hull City / Leeds.</desc>
   </programme>
   <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="LFCTV.uk">
     <title>Aston Villa v Liverpool: The Match</title>
@@ -9633,6 +9550,11 @@
     <category lang="es">Sports</category>
     <icon src="https://iptv-epg.org/images/OBQR9zWYnBbn17Ju-MY3sADg5p3i4Ed3uduhhD1LJ47dCH_DXFbon5yViFAYuxKmC0URyzp6ERYPyXNcHOJoN3D6F3uLYT1MjYqZ243AfE6402p3" />
   </programme>
+  <programme start="20261231152900 +0000" stop="20261231170300 +0000" channel="CanalPlusSport.fr">
+    <title>La clinique des sports</title>
+    <sub-title>Emission Du 21 Avr. 2026</sub-title>
+    <desc>Ce rendez-vous mensuel explore les liens entre performance et santé. Médecins du sport, kinésithérapeutes, préparateurs physiques et psychologues y analysent en profondeur la préparation physique et mentale, ainsi que la prévention des blessures. Expertise et expérience se rencontrent pour décrypter les mécanismes de la performance et les stratégies permettant de mieux comprendre le corps et l'esprit des sportifs.</desc>
+  </programme>
   <programme start="20261231153000 +0000" stop="20261231163000 +0000" channel="PremierSports1.uk">
     <title>URC in 60</title>
     <desc>Round 8</desc>
@@ -9676,6 +9598,16 @@
     <category lang="nl">Voetbal</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/g4dO8ocQYW0pcMaFMk5x475lKP0TE4Em2TsXKHTGOmDDCHCoOKi5PzW3ZoslJDOaQVbXW6m0kmrFciajVN7UTf3aJHejoxLqa9Pq8UQDp6vHDpcPDnfQhnBBvCRHIlQl2ZDyc3j3GTT6d8mbeGBY3aclH5yA2-vvaW9xfMnV4yNqbc-ykOv0vHXVyrNDaH-nk9f0yZQeagAc4_xsx8PNwJkozRZpUuwyBj_gL4Ed_6TkmH-K-r8o78kuIluUlicqbfBXw1wFObwSJ6kVFIctrGzjd_fbCyGoMvkHr-wS8UJj8A" />
+  </programme>
+  <programme start="20261231154200 +0000" stop="20261231154400 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
+  <programme start="20261231154400 +0000" stop="20261231172500 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Tottenham / Brighton &amp; Hove Albion</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Tottenham / Brighton &amp; Hove Albion.</desc>
   </programme>
   <programme start="20261231154500 +0000" stop="20261231160000 +0000" channel="SkySportsFootball.uk">
     <title>EFL 26/27: Derby v Sheffield Utd</title>
@@ -10028,6 +9960,11 @@
       <value>TV-PG</value>
     </rating>
   </programme>
+  <programme start="20261231170300 +0000" stop="20261231173400 +0000" channel="CanalPlusSport.fr">
+    <title>Fractionné</title>
+    <sub-title>Emission Du 23 Déc. 2026</sub-title>
+    <desc>Découvrez des surprenantes anecdotes et des belles histoires liées au monde du sport dans ce magazine.</desc>
+  </programme>
   <programme start="20261231170900 +0000" stop="20261231184300 +0000" channel="PlaySports4.be">
     <title lang="nl">UCI Wereldbeker Veldrijden</title>
     <sub-title lang="nl">Namen: Vrouwen</sub-title>
@@ -10063,6 +10000,16 @@
     <icon src="https://iptv-epg.org/images/QqEIQMQ89VmQu3zFJWM4_ide2DwSPVhkmeB1Bxc6p9Cg2xpbzXxuQQwBuLJQ1nICTqqoYdqb6BvNE_GQ4wB2WqB6SDQveUgh-lB-OoHXnO4Obn9deX3nEJ2Rh5sz272oMSno-wY2GIB7NkwoBmQytjbRcTgNY41KbHEgtPbQkS2dI2HinlUfl8IRCbPXuaRsywOUxah7LupYKTnvQtaJQyVLQ1QjakZdcymou5Un_ndvQL4HwbE_tp1Am-9VJyZtZDXOZ-cDwsI6Ep5VmLKpcPAdjSPvP260ZmXKxTItKWEruA" />
     <episode-num system="onscreen">S7 E10</episode-num>
   </programme>
+  <programme start="20261231172500 +0000" stop="20261231172700 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
+  <programme start="20261231172700 +0000" stop="20261231190900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Everton / Manchester City</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Everton / Manchester City.</desc>
+  </programme>
   <programme start="20261231173000 +0000" stop="20261231174500 +0000" channel="LFCTV.uk">
     <title>A Day with Isak</title>
     <desc>Join Rubi Deschamps as she spends a day with Alexander Isak.</desc>
@@ -10078,6 +10025,11 @@
   <programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="TNTSports2.uk">
     <title>Champions League Final 2006</title>
     <desc>The 2005/06 UEFA Champions League final in Paris saw Arsenal face a pre-Lionel Messi Barcelona, then under the command of Frank Rijkaard, and featuring Ronaldinho in his pomp.</desc>
+  </programme>
+  <programme start="20261231173400 +0000" stop="20261231192800 +0000" channel="CanalPlusSport.fr">
+    <title>L'année Golf 2026 : Coups doubles</title>
+    <sub-title>Doc. Sport</sub-title>
+    <desc>Retour sur une année 2026 riche en émotions sur les parcours de golf dans le monde. Ce documentaire revient sur les moments forts de la saison, les victoires marquantes et les exploits des meilleurs joueurs du circuit. Une rétrospective qui permettra de revivre les grands moments de la saison, et les grandes histoires qui ont ponctué l'actualité du golf international.</desc>
   </programme>
   <programme start="20261231174500 +0000" stop="20261231180000 +0000" channel="LFCTV.uk">
     <title>Aston Villa v Liverpool: Shortcut</title>
@@ -10434,6 +10386,11 @@
     <category lang="en">Special</category>
     <icon src="https://iptv-epg.org/images/gJStwgQ29iOJa0Ebg8vjALVv2-v0Gn5A8TJ2KkrUnfWoKtf3eJ-0bhWF99cW-rnzbagHSgTSI5-id01p5ILEeVy9_5DyzrrC240rgiEDad0" />
   </programme>
+  <programme start="20261231190900 +0000" stop="20261231191000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Sommaire Premier League</title>
+    <sub-title>18e journée</sub-title>
+    <desc>Sommaire Premier League.</desc>
+  </programme>
   <programme start="20261231190900 +0000" stop="20261231205400 +0000" channel="PlaySports3.be">
     <title lang="nl">Eredivisie</title>
     <sub-title lang="nl">PSV - PEC Zwolle</sub-title>
@@ -10444,9 +10401,23 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/DkRSVGI0laZ-qFdIJ4hyDiLGc20O4sYD9Kg1JcIR-3qimjokb_WqFFtM1eKIEORBbrQtkOs2GNNpLjY2ODBXQlDO1QJluz4XUfUeP0m-i5Zu_OsyFtwEqxyg_QnjS4FJDbml2LPss1XKSC8iVAgIXIcV8g2PrOHlRri61LDmMR6G5rMat0JfeFZ1ebQMQfRXiyLryb4Vo-X6OrKehJFtJBbX8G-H0Uxf5JNeIAASr9XRtQMxG6QNcUYqYXtaw_4vFbwyxO_oHGrquddjpmXLWzEs2Hk5xcfF5YR79HJ5k5OFPg" />
   </programme>
+  <programme start="20261231191000 +0000" stop="20261231192900 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Plateau sport</title>
+    <desc>Plateau sport.</desc>
+  </programme>
   <programme start="20261231191500 +0000" stop="20261231193000 +0000" channel="LFCTV.uk">
     <title>Goal Rush: Luis Diaz</title>
     <desc>A collection of the best Liverpool goals scored by Luis Diaz.</desc>
+  </programme>
+  <programme start="20261231192800 +0000" stop="20261231200000 +0000" channel="CanalPlusSport.fr">
+    <title>Le jour de gloire</title>
+    <sub-title>Matthieu Pavon Open D'espagne 2023</sub-title>
+    <desc>Un golfeur se souvient du jour et des circonstances dans lesquelles il a remporté un trophée majeur sur le circuit PGA ou EPGA et il livre les anecdotes de cette journée de gloire.</desc>
+  </programme>
+  <programme start="20261231192900 +0000" stop="20261231223000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>The Multiplex</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>The Multiplex.</desc>
   </programme>
   <programme start="20261231193000 +0000" stop="20261231200000 +0000" channel="LFCTV.uk">
     <title>Rush Scored Four</title>
@@ -10498,6 +10469,11 @@
     <category lang="nl">Voetbal</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/JULTs8CyPhywawEV94oWh2ygrBUkHEo3VB7YCCc4LCK52qA6OR0MvZulkAYRaNfAYwA9XFqKnPyEXgpdWJK3y5a57reZc5o0fba03aYh96qAZCT80qht_0b4K82Kzkd_z1we4Gkvw_RlLbeOJBdYuRcz9z_h1hkBmrDLOBXVk1kLq88ZMhW3AfwwPkU337I_dIk6ZQ11qZO-Xy0dW6A_ZAj6CtsSeUrEAYEQG7xTUZNvZHecAzokLBhtKCJuQ-kZfSSxeGqPFADNRHLrVfz7HsVsYkxPf3ssoHxozxcyJDhHEw" />
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231204300 +0000" channel="CanalPlusSport.fr">
+    <title>Canal Sports Quiz</title>
+    <sub-title>Années 80</sub-title>
+    <desc>Dans le Canal Sports Quiz, huit abonnés confrontent leurs connaissances, aidés à chaque fois de journalistes et consultants, sur les grands piliers du sport de Canal+ : football, rugby, F1, moto, golf, etc. Les talents Canal+ sont Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard et Guilhem Garrigues.</desc>
   </programme>
   <programme start="20261231200000 +0000" stop="20270101000000 +0000" channel="LALIGATVBAR.es">
     <title>LALIGA TV BAR</title>
@@ -10712,6 +10688,11 @@
     <title>Alpine Skiing World Cup - Women's</title>
     <desc>The women's giant slalom in Gosau is decided, as the top 30 from the morning return for the second run in Austria's Dachstein West ski area.</desc>
   </programme>
+  <programme start="20261231204300 +0000" stop="20261231212400 +0000" channel="CanalPlusSport.fr">
+    <title>Canal Sports Quiz</title>
+    <sub-title>Années 80</sub-title>
+    <desc>Dans le Canal Sports Quiz, huit abonnés confrontent leurs connaissances, aidés à chaque fois de journalistes et consultants, sur les grands piliers du sport de Canal+ : football, rugby, F1, moto, golf, etc. Les talents Canal+ sont Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard et Guilhem Garrigues.</desc>
+  </programme>
   <programme start="20261231204500 +0000" stop="20261231214500 +0000" channel="SkySportsGolf.uk">
     <title>Open Championship Film 2026</title>
     <desc>The official film of the 154th Open Championship, staged at Royal Birkdale. It was to be Ryan Fox who claimed the Claret Jug to become Champion Golfer of the Year.</desc>
@@ -10856,6 +10837,11 @@
   <programme start="20261231211500 +0000" stop="20261231213000 +0000" channel="SkySportsFootball.uk">
     <title>EFL 26/27: Middlesbrough v Bolton</title>
     <desc>Middlesbrough play host to Bolton Wanderers at the Riverside Stadium in the Sky Bet Championship.</desc>
+  </programme>
+  <programme start="20261231212400 +0000" stop="20261231220400 +0000" channel="CanalPlusSport.fr">
+    <title>Canal Sports Quiz</title>
+    <sub-title>Années 80</sub-title>
+    <desc>Dans le Canal Sports Quiz, huit abonnés confrontent leurs connaissances, aidés à chaque fois de journalistes et consultants, sur les grands piliers du sport de Canal+ : football, rugby, F1, moto, golf, etc. Les talents Canal+ sont Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard et Guilhem Garrigues.</desc>
   </programme>
   <programme start="20261231213000 +0000" stop="20261231220000 +0000" channel="MUTV.uk">
     <title>Premier League Highlights 26/27</title>
@@ -11023,9 +11009,19 @@
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/MKEiVSeLJomghDMp2VwlbB_f9hNX1t8j_YvLORqFy8_NQ2Mf2g1TC4GwBqe3EVDexi6S_C3X8LIT9vlGZYd7AbMAz-lS7rhfJUDw6e0QPXuT_1HFN9C8BzJTMDXWqgQJZjLA5wjXFe203UnRprUQRhbXXCii93MaQdn0Hdf222dBRrLjHdCyjD0etPxFxKBhVcqT_CU-H91mktV4Kmh4nSb0gPNd5ZvrdJ_MfGHgdvWSrB9FE_XoneA96nrR3J4iL4J0Fa1AME53jjs11UELG1i2_9l2MUXYWfxryOHyX0uhsw" />
   </programme>
+  <programme start="20261231220400 +0000" stop="20261231223600 +0000" channel="CanalPlusSport.fr">
+    <title>Kimi Antonelli : La nouvelle étoile</title>
+    <sub-title>Doc. Sport</sub-title>
+    <desc>À 20 ans, Kimi Antonelli est devenu en 2026 le plus jeune champion du monde de l’histoire de la Formule 1, après seulement deux saisons. Retour sur la trajectoire exceptionnelle et fulgurante de ce gamin italien, couvé par Mercedes, aussi rapide que rayonnant.</desc>
+  </programme>
   <programme start="20261231221500 +0000" stop="20261231224000 +0000" channel="NOVASPORT5.cz">
     <title lang="cs">Racing magazine</title>
     <desc lang="cs">(12) Magazín ze světa motorsportu.</desc>
+  </programme>
+  <programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>Fulham / Arsenal</title>
+    <sub-title>Football. Premier League. 18e journée</sub-title>
+    <desc>Fulham / Arsenal.</desc>
   </programme>
   <programme start="20261231223000 +0000" stop="20270101000000 +0000" channel="LFCTV.uk">
     <title>The Kop</title>
@@ -11050,6 +11046,11 @@
   <programme start="20261231223000 +0000" stop="20270101000000 +0000" channel="TNTSports3.uk">
     <title>Ultimate Pool</title>
     <desc>The Ultimate Pool 36Vegas Women's Champions League continues, as four more group winners seek qualification to Finals Night.</desc>
+  </programme>
+  <programme start="20261231223600 +0000" stop="20261231235700 +0000" channel="CanalPlusSport.fr">
+    <title>Intérieur sport Evénement</title>
+    <sub-title>Isack Hadjar : Le Facteur X</sub-title>
+    <desc>Intérieur sport propose de s'immerger dans le quotidien des sportifs de haut niveau, que ce soit lors de leur préparation aux grands événements ou en pleine compétition.</desc>
   </programme>
   <programme start="20261231223700 +0000" stop="20261231233500 +0000" channel="M+LaLigaTV.es">
     <title lang="es">Universo Valdano </title>
@@ -11185,6 +11186,10 @@
     <title lang="cs">Utah Mammoth - Colorado Avalanche</title>
     <desc lang="cs">Přímý přenos hokejového zápasu pod širým nebem NHL Winter Classic.</desc>
   </programme>
+  <programme start="20261231231400 +0000" stop="20270101000000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
   <programme start="20261231231500 +0000" stop="20261231233000 +0000" channel="SkySportsF1.uk">
     <title>Darts Gold: Priestley v Deller</title>
     <desc>A chance to relive some classic darts action. Dennis Priestley meets Keith Deller here in the opening round of the 2001 PDC World Darts Championship.</desc>
@@ -11261,6 +11266,15 @@
     <category lang="en">Documentaire sportif</category>
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/YKKANOajAlN6qD82XOUq1svpTbW3IlrvkHTY2bRZnpIcJdmewLGLLNPka7SmShmYy1HkfU19yDMbN5QTLJo7pS-lf-4MGKCEpxxfMxM-ZvGYfR-Z8JK-" />
+  </programme>
+  <programme start="20261231235700 +0000" stop="20270101005500 +0000" channel="CanalPlusSport.fr">
+    <title>Rallye WRC : L'année 2026</title>
+    <sub-title>Mag. Sports Mécaniques</sub-title>
+    <desc>Retour sur la saison 2026 du championnat du monde des rallyes, qui a couronné pour la première fois Elfyn Evans au volant de sa Toyota.</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101050000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20270101000000 +0000" stop="20270101040000 +0000" channel="LALIGATVBAR.es">
     <title>LALIGA TV BAR</title>
@@ -11456,6 +11470,11 @@
     <title>U18s Highlights 26/27</title>
     <desc>Highlights of the U18s game against Leicester City.</desc>
   </programme>
+  <programme start="20270101005500 +0000" stop="20270101013000 +0000" channel="CanalPlusSport.fr">
+    <title>Bleu, blanc, vite</title>
+    <sub-title>Made In Normandie</sub-title>
+    <desc>Quelles mécaniques se cachent derrière les résultats d'une écurie en piste ? CANAL+emmène les télespectateurs au cœur de l'écurie Alpine, pour suivre son parcours au sein du championnat du Monde de Formule 1™ 2023. Une façon de découvrir l'envers du décor de la Formule 1™ à travers des histoires d'hommes vivant un challenge sportif, technologique, stratégique et humain unique.</desc>
+  </programme>
   <programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="MUTV.uk">
     <title>Podcast</title>
     <desc>Patrick Chinazaekpere Dorgu joins Helen Evans and Quinton Fortune for our 50th episode of Inside Carrington.</desc>
@@ -11530,6 +11549,11 @@
     <category lang="es">Deportes</category>
     <category lang="es">Sports</category>
     <icon src="https://iptv-epg.org/images/UzxZuvr-E3scdZj1lCcKMVcK_ssyJ1dzImj1Oabrcn-4lXa2OBogrtCDokRVfuZ_xD61USUw5g4T0y5ec9iPlovL2XFKL9_6y4ZtPzBbJw7FmIS5ddIvyrTYu8agmkd0P0y_" />
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101020300 +0000" channel="CanalPlusSport.fr">
+    <title>Bleu, blanc, vite</title>
+    <sub-title>Revenir Dans La Course</sub-title>
+    <desc>Quelles mécaniques se cachent derrière les résultats d'une écurie en piste ? CANAL+emmène les télespectateurs au cœur de l'écurie Alpine, pour suivre son parcours au sein du championnat du Monde de Formule 1™ 2023. Une façon de découvrir l'envers du décor de la Formule 1™ à travers des histoires d'hommes vivant un challenge sportif, technologique, stratégique et humain unique.</desc>
   </programme>
   <programme start="20270101013000 +0000" stop="20270101033000 +0000" channel="MUTV.uk">
     <title>Premier League 26/27</title>
@@ -11649,6 +11673,11 @@
     <title lang="de">blue Sport 2 Live</title>
     <category lang="de">Sports</category>
   </programme>
+  <programme start="20270101020300 +0000" stop="20270101024300 +0000" channel="CanalPlusSport.fr">
+    <title>Bleu, blanc, vite</title>
+    <sub-title>Turbulences</sub-title>
+    <desc>Quelles mécaniques se cachent derrière les résultats d'une écurie en piste ? CANAL+emmène les télespectateurs au cœur de l'écurie Alpine, pour suivre son parcours au sein du championnat du Monde de Formule 1™ 2023. Une façon de découvrir l'envers du décor de la Formule 1™ à travers des histoires d'hommes vivant un challenge sportif, technologique, stratégique et humain unique.</desc>
+  </programme>
   <programme start="20270101021500 +0000" stop="20270101060000 +0000" channel="PlaySports3.be">
     <title lang="nl">Play Sports</title>
     <desc lang="nl">Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.</desc>
@@ -11699,6 +11728,11 @@
   <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="TNTSports2.uk">
     <title>Cyclo-cross: Diegem</title>
     <desc>Diegem hosts the Superprestige's final race of 2026 as the women's elite field takes on the floodlit course through the village in the series' seventh round.</desc>
+  </programme>
+  <programme start="20270101024300 +0000" stop="20270101062700 +0000" channel="CanalPlusSport.fr">
+    <title>Fin des programmes</title>
+    <sub-title>Divers</sub-title>
+    <desc>Fermeture de l'antenne à la fin des diffusions de la journée.</desc>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101060000 +0000" channel="Ligue1+2.fr">
     <title lang="en">Ligue 1+ 2</title>
@@ -12021,6 +12055,10 @@
   <programme start="20270101045500 +0000" stop="20270101060000 +0000" channel="SkySportsCricket.uk">
     <title>Live BBL Melbourne.R v Sydney.S</title>
     <desc>Melbourne Renegades face Sydney Sixers in the BBL. The two teams are both four games into the season - registering a pair of wins and defeats apiece.</desc>
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101080000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20270101050000 +0000" stop="20270101051500 +0000" channel="MUTV.uk">
     <title>U21s Highlights 26/27</title>
@@ -12353,6 +12391,11 @@
     <title>Chasing The Dream</title>
     <desc>Step behind the scenes of Formula 2 in this captivating series. Here, a look at all the action from Abu Dhabi - the climactic stop of 2026.</desc>
   </programme>
+  <programme start="20270101062700 +0000" stop="20270101071000 +0000" channel="CanalPlusSport.fr">
+    <title>Canal Sports Quiz</title>
+    <sub-title>Années 80</sub-title>
+    <desc>Dans le Canal Sports Quiz, huit abonnés confrontent leurs connaissances, aidés à chaque fois de journalistes et consultants, sur les grands piliers du sport de Canal+ : football, rugby, F1, moto, golf, etc. Les talents Canal+ sont Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard et Guilhem Garrigues.</desc>
+  </programme>
   <programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="LFCTV.uk">
     <title>The Premier League Review Show</title>
     <desc>Join Neil Mellor as he analyses the action and looks back on the stats from Liverpool's game against Aston Villa.</desc>
@@ -12482,6 +12525,11 @@
       <value>TV-PG</value>
     </rating>
   </programme>
+  <programme start="20270101071000 +0000" stop="20270101074300 +0000" channel="CanalPlusSport.fr">
+    <title>Intérieur sport</title>
+    <sub-title>Emission Du 05 Déc. 2026</sub-title>
+    <desc>Intérieur sport propose de s'immerger dans le quotidien des sportifs de haut niveau, que ce soit lors de leur préparation aux grands événements ou en pleine compétition.</desc>
+  </programme>
   <programme start="20270101071500 +0000" stop="20270101073000 +0000" channel="SkySportPremierLeague.de">
     <title lang="de">EFL: Highlights XXL: AFC Wrexham - Blackburn Rovers, 24. Spieltag</title>
     <desc lang="de">Englischer Fußball in kompakter Form: Die Highlights aus den Partien der EFL.</desc>
@@ -12546,6 +12594,11 @@
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/GAqNxgcwzpfeiAI2pd0nlbVye6X9ma1Q4hBuIe1hBSEEE8R_mRLWOhxFxKa4TKgrB6CdibNr9BIXqgm3SYLtk46zy_kX5g80H-O1b3YIZpI2CHOZMMPr" />
   </programme>
+  <programme start="20270101074300 +0000" stop="20270101092900 +0000" channel="CanalPlusSport.fr">
+    <title>Saison régulière - Jupiter Links / Los Angeles Golf Club</title>
+    <sub-title>Tgl</sub-title>
+    <desc>Après une première édition remportée par Atlanta Drive GC, emmené par Justin Thomas, Patrick Cantlay, Billy Horschel et Lucas Glover, la Tomorrow's Golf League (TGL) dispute sa deuxième saison au SoFi Center de Palm Beach Gardens. Créée par Tiger Woods et Rory McIlroy, cette compétition de golf indoor oppose six équipes composées de certains des meilleurs joueurs du monde, dans un format pensé pour le rythme et l'intensité du match.</desc>
+  </programme>
   <programme start="20270101074500 +0000" stop="20270101093000 +0000" channel="PlaySports3.be">
     <title lang="nl">Eredivisie</title>
     <sub-title lang="nl">Go Ahead Eagles - Ajax</sub-title>
@@ -12585,6 +12638,10 @@
     <category lang="nl">Voetbal</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/jW17vw89As13Vdk9xcKfSXT7gf0-QUegIy_DfhWZK_YSpzlDhrajyn_2ODOedCLMFjzDyetX7y9bvJK-i5SGuGhsOSpnoY63oOv6Ay5FsLGJDe-BDbB2uGDBt7_-YSNhQmhJ4mYqdMO-HgHMIIVFaIWfJybxMiTteIJTzU4qonGb_rUaDctYVKmnueixqaEH7UYTHD6fzwbLEnAk2_pi52kyJgXe5ABN5wdHl3xKieYFjFlEq_Umw1piXUhXapz7ltLR9ezzr_cHUjVZaSlpoOtESp7Wm-B9sBk1truR-JqNgg" />
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101110000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
   </programme>
   <programme start="20270101080000 +0000" stop="20270101120000 +0000" channel="LALIGATVBAR.es">
     <title>LALIGA TV BAR</title>
@@ -12867,6 +12924,10 @@
     <category lang="en">Sports</category>
     <icon src="https://iptv-epg.org/images/GAqNxgcwzpfeiAI2pd0nlbVye6X9ma1Q4hBuIe1hBSEEE8R_mRLWOhxFxKa4TKgrB6CdibNr9BIXqgm3SYLtk46zy_kX5g80H-O1b3YIZpI2CHOZMMPr" />
   </programme>
+  <programme start="20270101092900 +0000" stop="20270101093600 +0000" channel="CanalPlusSport.fr">
+    <title>Zapsport 360</title>
+    <desc>Le Zapsport 360 permet de retrouver toutes les images marquantes du sport des derniers jours, dans un format dynamique : résultats, compétitions du moment et séquences spectaculaires sont au rendez-vous.</desc>
+  </programme>
   <programme start="20270101093000 +0000" stop="20270101111500 +0000" channel="PlaySports3.be">
     <title lang="nl">Eredivisie</title>
     <sub-title lang="nl">PSV - PEC Zwolle</sub-title>
@@ -12880,6 +12941,11 @@
   <programme start="20270101093500 +0000" stop="20270101123000 +0000" channel="NOVASPORT2.cz">
     <title lang="cs">Baltimore Ravens - Cincinnati Bengals</title>
     <desc lang="cs">Záznam 17. kola nejvyšší profesionální ligy amerického fotbalu NFL.</desc>
+  </programme>
+  <programme start="20270101093600 +0000" stop="20270101110700 +0000" channel="CanalPlusSport.fr">
+    <title>Sail GP : L'année 2026</title>
+    <sub-title>Mag. Sport</sub-title>
+    <desc>Créé en 2019, SAIL GP est l'une des compétitions les plus rapides et technologiques du monde de la voile. Il réunit chaque année, sur plusieurs étapes autour du globe, des équipes nationales (France, Australie, Nouvelle-Zélande, Suisse, USA, etc.), qui s'affrontent sur des catamarans volants F50 capables de dépasser les 100 km/h.</desc>
   </programme>
   <programme start="20270101094400 +0000" stop="20270101100700 +0000" channel="Ligue1+.fr">
     <title lang="en">Ma super Ligue 1</title>
@@ -13033,6 +13099,10 @@
     <icon src="https://iptv-epg.org/images/j__h5H9cYvcrlgRCENKD9QDLO5_Y_Z0vYaSqPGIXxQHSK6-0rBi0hjqqRY7qtIqmJkpw5CQXEPFhcW9IuAJMFDdo2GAcoZgsnxVgRZ-A6QioX-U8bT-dxsksyCYvftJ6ny9lpRuagvic8eUKfk2ZyoGX_z0o" />
     <episode-num system="onscreen">S2026</episode-num>
   </programme>
+  <programme start="20270101110000 +0000" stop="20270101160000 +0000" channel="CanalPlusPremierLeague.fr">
+    <title>La Premier League sur Canal+</title>
+    <desc>La Premier League sur Canal+.</desc>
+  </programme>
   <programme start="20270101110000 +0000" stop="20270101230000 +0000" channel="M+LaLigaTV2.es">
     <title lang="es">M+ LALIGA 2</title>
     <desc lang="es">M+ LALIGA 2.</desc>
@@ -13083,6 +13153,11 @@
     <category lang="fr">Tennis</category>
     <category>Sports</category>
     <icon src="https://iptv-epg.org/images/L-yIqQooXV8cP2aRs8gTnrHIXhaSHPHuuJLCzcZY_mQBhYkraBN_-m5LwqJfdSI6uCM-ZQpp13oepsdxn3CUQh9nRmtBqINSYjGGpIvw7nq-hSmU-UC0" />
+  </programme>
+  <programme start="20270101110700 +0000" stop="20270101124300 +0000" channel="CanalPlusSport.fr">
+    <title>La clinique des sports</title>
+    <sub-title>Emission Du 21 Avr. 2026</sub-title>
+    <desc>Ce rendez-vous mensuel explore les liens entre performance et santé. Médecins du sport, kinésithérapeutes, préparateurs physiques et psychologues y analysent en profondeur la préparation physique et mentale, ainsi que la prévention des blessures. Expertise et expérience se rencontrent pour décrypter les mécanismes de la performance et les stratégies permettant de mieux comprendre le corps et l'esprit des sportifs.</desc>
   </programme>
   <programme start="20270101110700 +0000" stop="20270101113000 +0000" channel="Ligue1+.fr">
     <title lang="en">Ma super Ligue 1</title>
